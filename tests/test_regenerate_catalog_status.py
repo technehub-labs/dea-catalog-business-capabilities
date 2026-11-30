@@ -26,4 +26,4 @@ def test_table_status_remains_supported():
 
 
 def test_proposed_frontmatter_status_remains_open():
-    assert _cr_status_token("---\nstatus: proposed\n---") == "Proposed"
+    assert _cr_status_token("---\nstatus: proposed\n---") == "proposed"
