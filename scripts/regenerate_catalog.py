@@ -95,10 +95,17 @@ CLOSED_CR_STATUSES = frozenset(
     {"Merged", "Landed", "Applied", "Accepted", "Rejected", "Superseded", "Withdrawn"}
 )
 
-# CR metadata shapes (CR-ECF-011): bold-line (``**Status**: X``) and
+# CR metadata shapes: YAML front matter, bold-line (``**Status**: X``) and
 # table (``| **Status** | X |``).
+_STATUS_FRONTMATTER_RE = re.compile(r"^status:\s*(.+)$", re.IGNORECASE)
 _STATUS_LINE_RE = re.compile(r"^\*\*Status\*\*:\s*(.+)$")
 _STATUS_TABLE_RE = re.compile(r"^\|\s*\*\*Status\*\*\s*\|\s*(.+?)\s*\|$")
+
+
+def _normalize_cr_status(value: str) -> str:
+    token = re.split(r"[;(,]", value)[0].strip()
+    return next((status for status in CLOSED_CR_STATUSES
+                 if status.casefold() == token.casefold()), token)
 
 
 def _cr_status_token(head: str) -> str | None:
@@ -110,11 +117,22 @@ def _cr_status_token(head: str) -> str | None:
     stakeholders carrier CR-CATALOG-STRUCT-08, whose body quotes the old
     buggy condition).
     """
-    for line in head.splitlines():
+    lines = head.splitlines()
+    # The Markdown Status field is the working lifecycle status; some older
+    # CRs retain their original proposal status in front matter. Use front
+    # matter only when no Markdown status appears in the bounded file head.
+    for line in lines:
         s = line.strip()
         m = _STATUS_LINE_RE.match(s) or _STATUS_TABLE_RE.match(s)
         if m:
-            return re.split(r"[;(,]", m.group(1))[0].strip()
+            return _normalize_cr_status(m.group(1))
+    if lines and lines[0].strip() == "---":
+        for line in lines[1:]:
+            if line.strip() == "---":
+                break
+            m = _STATUS_FRONTMATTER_RE.match(line.strip())
+            if m:
+                return _normalize_cr_status(m.group(1))
     return None
 
 

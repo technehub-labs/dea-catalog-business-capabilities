@@ -19,6 +19,11 @@ release-cut procedure (gated by the pre-release CI verification contract;
 GPG-signed; documented in the prior-cut history table).
 ## [Unreleased]
 
+### CR-DEA-BC-69: Current-State Reconciliation
+
+Reconciles the current 40-capability canonical inventory with the generated catalog index; corrects the README's obsolete 29-entry current baseline, primary ECF mapping summary, and pre-admission contribution gate; makes methodology state the semantic centre of gravity and principal domain-stage relationship; and fixes CR status parsing for YAML-frontmatter records so superseded CR-DEA-BC-06 is not counted as open. CATALOG.yaml is updated to the resulting zero-open-CR count. The post-reset v1-alpha baseline remains unreleased; prior readiness reports remain historical and the current state is not assessed for release. Historical changelog entries and the withdrawn tag archive are unchanged.
+
+
 ### CR-DEA-BC-68: Candidate-Register Reconciliation
 
 The three CR-DEA-BC-13 investigation records carry their closure verdicts: epm-5fxren closed-admitted (canonical EPM, CR-DEA-BC-23), orgdesign-a7s8bf closed-admitted (canonical Organizational Design, CR-DEA-BC-14), relmgmt-nu73v9 closed-not-admitted per the Track C evidence-register verdict (abstract grouping only). Zero open investigations remain; the index's 3 candidate-state subtrees are closed investigations preserved per BC-09 section 8, not pending work. Coverage fully closed at 40 canonical.
