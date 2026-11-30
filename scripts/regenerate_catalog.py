@@ -95,8 +95,9 @@ CLOSED_CR_STATUSES = frozenset(
     {"Merged", "Landed", "Applied", "Accepted", "Rejected", "Superseded", "Withdrawn"}
 )
 
-# CR metadata shapes (CR-ECF-011): bold-line (``**Status**: X``) and
+# CR metadata shapes: YAML front matter, bold-line (``**Status**: X``) and
 # table (``| **Status** | X |``).
+_STATUS_FRONTMATTER_RE = re.compile(r"^status:\s*(.+)$", re.IGNORECASE)
 _STATUS_LINE_RE = re.compile(r"^\*\*Status\*\*:\s*(.+)$")
 _STATUS_TABLE_RE = re.compile(r"^\|\s*\*\*Status\*\*\s*\|\s*(.+?)\s*\|$")
 
@@ -110,7 +111,17 @@ def _cr_status_token(head: str) -> str | None:
     stakeholders carrier CR-CATALOG-STRUCT-08, whose body quotes the old
     buggy condition).
     """
-    for line in head.splitlines():
+    lines = head.splitlines()
+    # Parse the YAML metadata block first; the first ordinary Markdown Status
+    # line remains the fallback for legacy CRs without front matter.
+    if lines and lines[0].strip() == "---":
+        for line in lines[1:]:
+            if line.strip() == "---":
+                break
+            m = _STATUS_FRONTMATTER_RE.match(line.strip())
+            if m:
+                return re.split(r"[;(,]", m.group(1))[0].strip()
+    for line in lines:
         s = line.strip()
         m = _STATUS_LINE_RE.match(s) or _STATUS_TABLE_RE.match(s)
         if m:

@@ -1,35 +1,21 @@
-# Contributing to `dea-catalog-processes`
+# Contributing to the Business Capability Catalog
 
-Minimal. The cardinal rules govern the only contribution shape matters
-for this repository.
+Contributions are governed by the catalog method and change-control process. The catalog is populated and continues to evolve through evidence-led review.
 
-## Authorship
+## Contribution paths
 
-Every authorship-bearing field in this repository must carry
-`Emmanuel A. Otchere` (or, for org-level CFF entries, `TechNeHub Labs`).
-The string `Coder`, `Agent`, `Hermes`, `Claude`, `GPT`, `Cline`, `OpenAI`,
-`MiniMax`, `MiniMax-M3`, or any other agent/tool name is forbidden in
-any authorship-bearing field of any published artifact.
+- **Canonical admission or semantic change:** propose an indexed CR in `change-requests/`; provide the evidence ladder, distinctness and enterprise-generality analysis, primary and secondary ECF rationale, and both semantic and architectural review outcomes required by [METHODOLOGY.md](METHODOLOGY.md).
+- **Candidate or research work:** submit source evidence, retrieval notes, normalization decisions, candidate dispositions, and explicit uncertainty under [EVIDENCE.md](EVIDENCE.md). Candidate records and closed investigations remain distinguishable from canonical records.
+- **Documentation, tooling, or governance corrections:** cite the governing CR or propose one under [GOVERNANCE.md](GOVERNANCE.md). Regenerate generated artifacts with their documented scripts and include freshness evidence.
+- **Corrections and review:** identify the source of truth, affected records and views, version impact, and validation evidence.
 
-This rule is enforced by gate [32] (`scripts/check_authorship.py`,
-blocking). It is data-driven from
-`reconciliation/authorship-fields.yaml`. The full rule statement lives
-in `docs/governance/cardinal-rules.md`.
+A populated catalog does not waive admission gates. New canonical records require a change request linked in the same pull request, a complete evidence trail, review, and the CR-006 admission-linkage check. Do not infer a capability to fill an ECF cell; the ECF classifies capabilities established from enterprise evidence.
 
-If your contribution introduces a new authorship-bearing field, extend
-the registry in the same PR; the gate will block the change otherwise.
+## Pull request process
 
-## How to land work
+1. Work on a focused branch and keep historical records intact.
+2. Follow the applicable CR proposal or implementation shape in [GOVERNANCE.md](GOVERNANCE.md).
+3. Run the affected validators and regeneration checks listed by the CR.
+4. Open a pull request with scope, evidence, validation results, and unresolved decisions.
 
-1. Open a `feature/...`, `fix/...`, or `refactor/...` branch.
-2. Develop, test, commit.
-3. Open a PR; CI runs all 32 conformance gates. Address any failures
-   before requesting review.
-4. Squash-merge on approval; the branch is auto-deleted.
-
-## Cardinal-rules reference
-
-- [docs/governance/cardinal-rules.md](docs/governance/cardinal-rules.md)
-- `reconciliation/authorship-fields.yaml`
-- `scripts/check_authorship.py` (gate [32])
-- `change-requests/CR-BP-118-authorship-cardinal-rule.md`
+See [the CR index](change-requests/README.md), [the evidence standard](EVIDENCE.md), and [the DEA Architecture Framework](https://github.com/technehub-labs/dea-architecture-framework).

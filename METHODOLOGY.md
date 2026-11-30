@@ -123,11 +123,11 @@ Candidate dispositions: `accepted` / `merged` / `rejected` / `deferred` / `speci
 ## 8. ECF overlay rules
 
 1. Each canonical capability carries a **primary** ECF coordinate (`ecf.primary`: domain × stage) and may carry **secondary** coordinates (`ecf.secondary`).
-2. The primary coordinate marks the capability's **semantic center of gravity**: the ECF cell where the capability's defining work is sustained, not where its lifecycle begins (CR-DEA-BC-13, refining the pre-CR-13 "earliest initiation point" rule). Lifecycle participation in other stages is recorded honestly via `ecf.secondary`.
+2. The primary coordinate expresses the capability's **semantic centre of gravity and principal domain-stage relationship**: the ECF cell where its defining work is sustained. It is selected by the capability's meaning and principal relationship to that Domain × Stage pair, not by the earliest point in its lifecycle (CR-DEA-BC-13, refining the pre-CR-13 "earliest initiation point" rule). Lifecycle participation in other stages is recorded honestly via `ecf.secondary`.
 3. Secondary coordinates record legitimate participation in other stages. They are honest, not exhaustive.
 4. Depth is achieved by **recursion**: any ECF cell may decompose into a further 7×7 matrix. The catalog does not build an enormous flat subdivision tree.
 
-**Working definition (CR-DEA-BC-13 §3):** the semantic center of gravity of a capability is the ECF cell in which the capability's *defining activity* is sustained. A capability's defining activity is what the capability *is*, not what produces or maintains it. Where a capability has multiple sustained activities across cells, the cell carrying the largest share of the defining activity wins the primary slot; the rest move to secondary.
+**Working definition (CR-DEA-BC-13 §3):** the semantic centre of gravity is the ECF cell expressing the capability's principal domain-stage relationship: the cell in which its *defining activity* is sustained. A capability's defining activity is what the capability *is*, not what produces or maintains it. Where a capability has multiple sustained activities across cells, the cell carrying the largest share of the defining activity wins the primary slot; the rest move to secondary.
 
 **Selection heuristics (apply in order; first decisive wins):**
 
