@@ -13,7 +13,7 @@ status: superseded
 **Status**: Proposed
 """
     token = _cr_status_token(head)
-    assert token == "superseded"
+    assert token == "Superseded"
     assert token in CLOSED_CR_STATUSES
 
 
@@ -26,4 +26,4 @@ def test_table_status_remains_supported():
 
 
 def test_proposed_frontmatter_status_remains_open():
-    assert _cr_status_token("---\nstatus: proposed\n---") == "proposed"
+    assert _cr_status_token("---\nstatus: proposed\n---") == "Proposed"

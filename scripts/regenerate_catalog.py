@@ -102,6 +102,12 @@ _STATUS_LINE_RE = re.compile(r"^\*\*Status\*\*:\s*(.+)$")
 _STATUS_TABLE_RE = re.compile(r"^\|\s*\*\*Status\*\*\s*\|\s*(.+?)\s*\|$")
 
 
+def _normalize_cr_status(value: str) -> str:
+    token = re.split(r"[;(,]", value)[0].strip()
+    return next((status for status in CLOSED_CR_STATUSES
+                 if status.casefold() == token.casefold()), token)
+
+
 def _cr_status_token(head: str) -> str | None:
     """First Status value in a CR head as a bare token, or None.
 
@@ -120,12 +126,12 @@ def _cr_status_token(head: str) -> str | None:
                 break
             m = _STATUS_FRONTMATTER_RE.match(line.strip())
             if m:
-                return re.split(r"[;(,]", m.group(1))[0].strip()
+                return _normalize_cr_status(m.group(1))
     for line in lines:
         s = line.strip()
         m = _STATUS_LINE_RE.match(s) or _STATUS_TABLE_RE.match(s)
         if m:
-            return re.split(r"[;(,]", m.group(1))[0].strip()
+            return _normalize_cr_status(m.group(1))
     return None
 
 

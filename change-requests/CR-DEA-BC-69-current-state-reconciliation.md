@@ -80,7 +80,7 @@ capabilities:capability-workforce-planning-b43rhm
 
 1. Update the README's present-state narrative to 40 canonical capabilities, distinguish the preserved closed investigations, state that current release readiness is not assessed, and retain the 29-entry history only in its explicitly historical admission chronology.
 2. Align the README and normative METHODOLOGY §8 on the ECF primary rule: semantic centre of gravity and principal domain-stage relationship, determined by where defining work is sustained; lifecycle-first placement is historical.
-3. Replace the obsolete contribution gate with the continuing evidence-led admission and change-control process. Add repository-specific contribution guidance while preserving the authorship rule.
+3. Replace the obsolete contribution gate with the continuing evidence-led admission and change-control process. Add repository-specific contribution guidance and retain the organization-wide authorship rule.
 4. Correct CR status parsing to read YAML front matter before legacy Markdown status shapes. Add regression coverage for all supported shapes, regenerate `CATALOG.yaml`, and reconcile its open CR count to zero (CR-06 is superseded; CR-69 lands with this PR).
 5. Record the current post-reset version and release posture in `docs/VERSIONING.md`. Preserve the initial CR-36 snapshot, withdrawn tag archive, historical integrity report, and RRR-2026-01 unchanged.
 6. Add this CR to the CR index and Unreleased changelog.

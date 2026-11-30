@@ -11,6 +11,10 @@ Contributions are governed by the catalog method and change-control process. The
 
 A populated catalog does not waive admission gates. New canonical records require a change request linked in the same pull request, a complete evidence trail, review, and the CR-006 admission-linkage check. Do not infer a capability to fill an ECF cell; the ECF classifies capabilities established from enterprise evidence.
 
+## Authorship
+
+Every authorship-bearing field in this repository follows the organization-wide authorship rule: `Emmanuel A. Otchere` (or `TechNeHub Labs` for org-level CITATION.cff entries). The rule and its field registry are documented in [the cardinal rules](docs/governance/cardinal-rules.md) and `reconciliation/authorship-fields.yaml`; `scripts/check_authorship.py` enforces it. Extend the registry and its tests through a CR when introducing a new authorship-bearing field.
+
 ## Pull request process
 
 1. Work on a focused branch and keep historical records intact.
