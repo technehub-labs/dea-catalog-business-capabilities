@@ -118,8 +118,14 @@ def _cr_status_token(head: str) -> str | None:
     buggy condition).
     """
     lines = head.splitlines()
-    # Parse the YAML metadata block first; the first ordinary Markdown Status
-    # line remains the fallback for legacy CRs without front matter.
+    # The Markdown Status field is the working lifecycle status; some older
+    # CRs retain their original proposal status in front matter. Use front
+    # matter only when no Markdown status appears in the bounded file head.
+    for line in lines:
+        s = line.strip()
+        m = _STATUS_LINE_RE.match(s) or _STATUS_TABLE_RE.match(s)
+        if m:
+            return _normalize_cr_status(m.group(1))
     if lines and lines[0].strip() == "---":
         for line in lines[1:]:
             if line.strip() == "---":
@@ -127,11 +133,6 @@ def _cr_status_token(head: str) -> str | None:
             m = _STATUS_FRONTMATTER_RE.match(line.strip())
             if m:
                 return _normalize_cr_status(m.group(1))
-    for line in lines:
-        s = line.strip()
-        m = _STATUS_LINE_RE.match(s) or _STATUS_TABLE_RE.match(s)
-        if m:
-            return _normalize_cr_status(m.group(1))
     return None
 
 
