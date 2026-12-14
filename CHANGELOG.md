@@ -19,6 +19,10 @@ release-cut procedure (gated by the pre-release CI verification contract;
 GPG-signed; documented in the prior-cut history table).
 ## [Unreleased]
 
+### CR-DEA-BC-71: OpenDEAM Allocation Projection Receiver
+
+Installs the validated OpenDEAM repository-dispatch receiver for the Business Capability catalogue. It verifies target repository identity, root-model version/tag/commit, the complete allocated entity set and deterministic event identity, then invokes the canonical projector from the exact root-model checkout. The receiver can open a pointer-only projection PR; catalogue-owned identity, status, records, CATALOG.yaml, metamodel release metadata and capability content remain outside its write scope. The actual v0.9.3 pointer projection and independent validator alignment follow as separate changes.
+
 ### CR-DEA-BC-69: Current-State Reconciliation
 
 Reconciles the current 40-capability canonical inventory with the generated catalog index; corrects the README's obsolete 29-entry current baseline, primary ECF mapping summary, and pre-admission contribution gate; makes methodology state the semantic centre of gravity and principal domain-stage relationship; and fixes CR status parsing for YAML-frontmatter records so superseded CR-DEA-BC-06 is not counted as open. CATALOG.yaml is updated to the resulting zero-open-CR count. The post-reset v1-alpha baseline remains unreleased; prior readiness reports remain historical and the current state is not assessed for release. Historical changelog entries and the withdrawn tag archive are unchanged.
