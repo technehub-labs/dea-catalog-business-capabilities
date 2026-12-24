@@ -4,7 +4,7 @@
 |---|---|
 | **CR** | CR-DEA-BC-71 |
 | **Title** | Install validated OpenDEAM allocation projection receiver |
-| **Status** | Proposed (this PR) |
+| **Status** | Landed (PR #133) |
 | **Series** | CR-DEA-BC |
 | **Change layer** | Catalogue governance and automation |
 | **Target repository** | `technehub-labs/dea-catalog-business-capabilities` |
