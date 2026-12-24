@@ -1,0 +1,112 @@
+# Business Capability Catalogue Programme Roadmap
+
+**Status:** Active roadmap; Phase 1 proposed for execution  
+**Baseline:** 40 canonical Business Capabilities; 3 preserved, closed investigation subtrees; 0 retired records  
+**Roadmap established:** 2026-12-24  
+**Current allocation:** OpenDEAM v0.9.3, projected and validated under CR-DEA-BC-71  
+**Governance:** All phases require an explicit, scoped change request and evidence-backed acceptance.
+
+## 1. Purpose
+
+This roadmap sequences the next assurance and maturation work for the Business Capability catalogue. It converts the residual work identified by the admission programme and the current-state reconciliation into separately governed phases. It is a planning artefact, not a semantic decision, release-readiness declaration or authorization to modify canonical records.
+
+The 40-record baseline is the current population reconciled by CR-DEA-BC-69. CR-DEA-BC-71 has since landed the OpenDEAM allocation projection receiver, the v0.9.3 pointer projection and independent validator alignment. Neither item substitutes for a semantic review of the capability population.
+
+## 2. Baseline and planning constraints
+
+- The catalogue has 40 canonical records and 3 preserved candidate-state investigation subtrees. CR-DEA-BC-68 closed the three investigations; their presence does not represent open admission work.
+- CR-DEA-BC-69 reconciled the current state but expressly did not perform semantic review of the 40 canonical records. It identified CR-DEA-BC-70 as the proposed follow-on.
+- CR-DEA-BC-66 recorded residual areas including enterprise-generality refresh, typed relationship population and realization references. These are review inputs, not blanket authorization to populate fields.
+- CR-DEA-BC-57 and CR-DEA-BC-59 established that realization population is constrained by upstream-owned reference schemes and evidence. No links may be inferred from names, applicability or proximity.
+- The current ECF rule is semantic-centre-of-gravity / principal domain-stage relationship, not lifecycle-first placement (CR-DEA-BC-69 and METHODOLOGY.md §8).
+- CR-DEA-BC-71 is landed. The allocation pointer is projected from OpenDEAM v0.9.3; the independent validator implementation is aligned to v0.9.4 with the governed temporary v0.9.3 pin exception. This is an allocation-governance concern, not a catalogue semantic finding.
+- No current-main release-readiness assessment is established by CR-DEA-BC-69. Historical reports and RRR-2026-01 remain revision-scoped and must not be reused as current evidence.
+
+## 3. Phases and gates
+
+### Phase 1 — Canonical semantic review
+
+**Governing request:** CR-DEA-BC-70  
+**Status:** Proposed; first execution phase  
+**Population:** All 40 canonical Business Capability records
+
+Assess every record against the normative methodology, including:
+
+1. Capability identity: enduring ability rather than process, outcome, service, organization, function or implementation.
+2. Definition quality: clear ability, object/domain focus, meaningful outcome and implementation independence.
+3. Distinctness and boundary: overlap, near-equivalence, parent/child confusion and boundary clarity against the other 39 records.
+4. Enterprise generality: cross-enterprise applicability and any industry- or organization-specific dependency, using the existing evidence corpus and recording evidence gaps.
+5. ECF placement: primary coordinate rationale under the current semantic-centre-of-gravity rule; secondary coordinates only where supported.
+6. Evidence and provenance: adequacy, independence, freshness, source class and traceability of the admitted rationale.
+7. Relationships and realization: current assertions assessed for semantic validity and evidence; absent relationships are not inferred.
+
+**Deliverables:** a 40-record assessment register; record-level findings with severity and evidence; explicit no-change dispositions; unresolved questions; and a set of separately scoped corrective proposals where warranted.
+
+**Exit gate:** every canonical record has a reviewed disposition (conformant, conformant-with-observation, correction proposed, or unresolved/blocking), with evidence and reviewer rationale. No canonical record is changed by the assessment alone. Any correction requires its own approved scope or an explicitly accepted implementation tranche.
+
+### Phase 2 — Cross-catalogue relationship reconciliation
+
+**Status:** Planned; scope to be finalized from Phase 1 findings  
+**Purpose:** Verify that catalogue-to-catalogue relationships are semantically valid, correctly directed, resolvable and supported by the owning source.
+
+Review the relevant interfaces with Business Processes, Actors/Roles, Business Objects/Information, Information Systems/System Functions and Resources where authoritative catalogues and exercised identity contracts exist. Classify each observed relationship as supported, invalid, unresolved/upstream-blocked, expected-but-unasserted, or not applicable. Keep the catalogue's authority distinct from the owning catalogue's authority.
+
+**Constraints:** no local substitute identity schemes; no invented reciprocal links; no relationship population based solely on names or presumed applicability; no model change without an explicit decision.
+
+**Deliverables:** relationship reconciliation register, source snapshots/revisions, findings and separately governed remediation proposals.
+
+**Exit gate:** every in-scope relationship family has an evidence-backed disposition and named upstream dependency or owner where unresolved.
+
+### Phase 3 — ECF and catalogue conformance reassessment
+
+**Status:** Planned; informed by Phases 1 and 2  
+**Purpose:** Reassess the current population and generated catalogue projections against the active ECF and catalogue contracts.
+
+Assess primary/secondary coordinate integrity, domain-stage coverage, record identity and schema conformance, relationship semantics, realization constraints, catalogue index and discovery-view freshness, and consistency with the projected OpenDEAM allocation. Distinguish mechanical conformance from human semantic assurance.
+
+**Deliverables:** revision-stamped conformance assessment; refreshed coverage and integrity evidence; exceptions and unresolved-dependency register; remediation proposals.
+
+**Exit gate:** all applicable automated gates are run against the assessed revision; every failure, observation, exception and not-assessed dimension is reported honestly. A green automated suite is not represented as proof of semantic quality.
+
+### Phase 4 — Release readiness and publication decision
+
+**Governing control:** CR-DEA-BC-52 and docs/release-cut-procedure.md  
+**Status:** Planned; cannot begin as a release decision until preceding evidence is current  
+**Purpose:** Make a fresh, revision-specific readiness assessment and obtain explicit publication authorization.
+
+Reconcile the final canonical inventory, change-request state, evidence and documentation; run the complete release-readiness criteria; verify generated artefacts and CI on the exact candidate revision; resolve or explicitly govern exceptions; and present a decision record.
+
+**Deliverables:** current-revision readiness report, exception decisions, release candidate evidence and explicit authorization decision.
+
+**Exit gate:** publication proceeds only after the authorized decision and prescribed release-cut procedure. No version bump or tag is authorized by this roadmap.
+
+## 4. Execution sequence and decision discipline
+
+1. Establish the Phase 1 baseline and assessment register under CR-DEA-BC-70.
+2. Review all 40 records without changing canonical content; resolve evidence questions and record findings.
+3. Present the semantic-review results for decision. Create narrowly scoped corrective CRs only for accepted findings.
+4. Derive Phase 2 scope from observed relationship evidence and live upstream contracts; do not assume every theoretical relationship family is currently exercisable.
+5. Complete Phase 3 on the reconciled state and exact source revision.
+6. Conduct Phase 4 only after the evidence and conformance gates are current.
+
+Each phase follows: inspect live source state → define/approve CR scope → assess evidence → implement only accepted changes → regenerate owned projections → run relevant tests and workflows → open PR → merge by authorized human → verify main and merge-commit checks.
+
+## 5. Explicit exclusions
+
+- No automatic rewriting, renaming, retirement, admission or reclassification of the 40 capabilities.
+- No admission of the three closed investigation subtrees by virtue of their presence.
+- No first-order admission of C-12 / Network and Production Asset Operations; its industry-specialization question remains separate.
+- No invented relationship, realization or identity reference.
+- No ECF or metamodel vocabulary change without an independently approved change.
+- No release-readiness claim, version bump, release tag or publication authorization.
+
+## 6. Current execution status
+
+| Phase | Governing control | Status | Next action |
+|---|---|---|---|
+| 1. Canonical semantic review | CR-DEA-BC-70 | Proposed | Establish the 40-record assessment register and evidence baseline |
+| 2. Cross-catalogue relationship reconciliation | To be scoped after Phase 1 | Planned | Derive scope from Phase 1 findings and live upstream contracts |
+| 3. ECF and conformance reassessment | To be scoped after Phases 1–2 | Planned | Define revision-specific assessment and evidence set |
+| 4. Release readiness and publication | CR-DEA-BC-52 | Planned | Fresh readiness assessment and explicit authorization |
+
+This roadmap is maintained through governed repository changes. Update status only when the corresponding evidence exists on the repository's main branch.
