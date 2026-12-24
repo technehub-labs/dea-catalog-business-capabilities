@@ -49,7 +49,7 @@ The review must also perform a population-wide comparison for cross-record disti
 5. **Decision summary:** records conformant, conformant-with-observation, correction proposed, or unresolved/blocking; explicit no-change dispositions must be retained.
 6. **Remediation proposals:** separate, narrowly scoped CRs for accepted changes. The assessment itself must not rewrite canonical records.
 
-The initial population register is maintained at [catalog-research/semantic-review/CR-DEA-BC-70-ASSESSMENT-REGISTER.md](../catalog-research/semantic-review/CR-DEA-BC-70-ASSESSMENT-REGISTER.md). It is an inventory-only baseline; all 40 semantic dispositions remain not assessed.
+The initial population register is maintained at [catalog-research/semantic-review/CR-DEA-BC-70-ASSESSMENT-REGISTER.md](../catalog-research/semantic-review/CR-DEA-BC-70-ASSESSMENT-REGISTER.md). The initial corpus and evidence-gap scan is recorded in [CR-DEA-BC-70-INITIAL-REVIEW-LOG.md](../catalog-research/semantic-review/CR-DEA-BC-70-INITIAL-REVIEW-LOG.md). Both are working assessment artefacts; all 40 semantic dispositions remain not assessed.
 
 ## 5. Disposition vocabulary
 
