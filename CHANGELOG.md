@@ -19,6 +19,10 @@ release-cut procedure (gated by the pre-release CI verification contract;
 GPG-signed; documented in the prior-cut history table).
 ## [Unreleased]
 
+### CR-DEA-BC-70: Canonical Business Capability Semantic Review (proposed)
+
+Proposes an evidence-led semantic and architectural review of the 40-record canonical population. Adds the programme roadmap, an inventory-only assessment register and an initial corpus/evidence-gap work log. This is an assessment proposal and planning change only: no canonical capability content, schema, ECF vocabulary, relationship population, catalogue version or release tag is changed. PR #134 (proposed; not yet merged).
+
 ### CR-DEA-BC-71: OpenDEAM Allocation Projection Receiver
 
 Installs the validated OpenDEAM repository-dispatch receiver for the Business Capability catalogue. It verifies target repository identity, root-model version/tag/commit, the complete allocated entity set and deterministic event identity, then invokes the canonical projector from the exact root-model checkout. The receiver can open a pointer-only projection PR; catalogue-owned identity, status, records, CATALOG.yaml, metamodel release metadata and capability content remain outside its write scope. The actual v0.9.3 pointer projection and independent validator alignment follow as separate changes.
