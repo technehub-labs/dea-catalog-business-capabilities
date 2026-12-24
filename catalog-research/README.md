@@ -45,7 +45,7 @@ without co-locating them with `docs/` (which holds prose documentation).
 | Corpus | (none) | `CORPUS-PATCH-v0.1.md` |
 | Methodology execution | `bc-02-closeout.yaml`, `research-report.yaml` | `BC-02-CLOSEOUT.md`, `RESEARCH-REPORT-v0.1.md` |
 | Visuals manifest | (lives with the SVGs in `visuals/MANIFEST.yaml`) | `VISUALS-v0.1.md` |
-| Semantic review | (register-only; no machine-readable assessment conclusions yet) | `semantic-review/CR-DEA-BC-70-ASSESSMENT-REGISTER.md` |
+| Semantic review | (register-only; no machine-readable assessment conclusions yet) | `semantic-review/CR-DEA-BC-70-ASSESSMENT-REGISTER.md`, `semantic-review/CR-DEA-BC-70-INITIAL-REVIEW-LOG.md` |
 
 The CR-DEA-BC-70 semantic-review register is an inventory and assessment workspace. It does not supersede the canonical entity records or imply that any semantic review has been completed. Findings and dispositions must be evidence-backed and governed through the CR process.
 
