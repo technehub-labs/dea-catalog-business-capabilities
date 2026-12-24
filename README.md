@@ -231,3 +231,8 @@ Do not hand-edit allocation projections or generated discovery artifacts. Do not
 - [DEA Metamodel](https://github.com/technehub-labs/dea-metamodel) — canonical entity semantics and relationship model.
 - [DEA Architecture Framework / OpenDEAM](https://github.com/technehub-labs/dea-architecture-framework) — enterprise architecture allocation and entity placement.
 - [Enterprise Concept Framework](https://github.com/technehub-labs/dea-metaframework) — shared Domain × Stage coordinate system.
+
+
+## 10. Programme roadmap
+
+The next assurance work is sequenced in the [Business Capability Catalogue Programme Roadmap](docs/PROGRAMME-ROADMAP.md). Phase 1 is the proposed CR-DEA-BC-70 semantic review of the 40-record canonical baseline; subsequent relationship, ECF/conformance and release-readiness phases are gated by its findings. The roadmap is planning guidance, not authorization to change canonical records or publish a release.
