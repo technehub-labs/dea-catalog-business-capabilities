@@ -7,5 +7,5 @@ reason: >-
   release used by the registered projection until the next governed allocation
   adoption determines whether to advance it.
 approved_by: Emmanuel A. Otchere
-expires_on: 2027-01-23
+expires_on: "2027-01-23"
 change_reference: CR-DEA-BC-71; validator alignment PR #132
