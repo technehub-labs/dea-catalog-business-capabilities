@@ -1,0 +1,11 @@
+model_version: v0.9.3
+reason: >-
+  CR-DEA-BC-71 explicitly approved and projected the Business Capability
+  allocation from OpenDEAM v0.9.3. The v0.9.3 and v0.9.4 allocations for
+  dea:entity-capability are identical (L3 / L3-value-delivery, CAP, and this
+  catalogue as consumer), but the catalogue must retain the exact source
+  release used by the registered projection until the next governed allocation
+  adoption determines whether to advance it.
+approved_by: Emmanuel A. Otchere
+expires_on: 2027-01-23
+change_reference: CR-DEA-BC-71; validator alignment PR #130
