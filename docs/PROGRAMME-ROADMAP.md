@@ -1,6 +1,6 @@
 # Business Capability Catalogue Programme Roadmap
 
-**Status:** Active roadmap; Phase 1 proposed for execution  
+**Status:** Active roadmap; Phase 1 baseline inventory established on the working branch; semantic assessment not yet performed  
 **Baseline:** 40 canonical Business Capabilities; 3 preserved, closed investigation subtrees; 0 retired records  
 **Roadmap established:** 2026-12-24  
 **Current allocation:** OpenDEAM v0.9.3, projected and validated under CR-DEA-BC-71  
@@ -40,7 +40,7 @@ Assess every record against the normative methodology, including:
 6. Evidence and provenance: adequacy, independence, freshness, source class and traceability of the admitted rationale.
 7. Relationships and realization: current assertions assessed for semantic validity and evidence; absent relationships are not inferred.
 
-**Deliverables:** a 40-record assessment register; record-level findings with severity and evidence; explicit no-change dispositions; unresolved questions; and a set of separately scoped corrective proposals where warranted.
+**Deliverables:** [40-record assessment register](../catalog-research/semantic-review/CR-DEA-BC-70-ASSESSMENT-REGISTER.md) (inventory established; 0/40 semantically assessed); record-level findings with severity and evidence; explicit no-change dispositions; unresolved questions; and a set of separately scoped corrective proposals where warranted.
 
 **Exit gate:** every canonical record has a reviewed disposition (conformant, conformant-with-observation, correction proposed, or unresolved/blocking), with evidence and reviewer rationale. No canonical record is changed by the assessment alone. Any correction requires its own approved scope or an explicitly accepted implementation tranche.
 
@@ -104,7 +104,7 @@ Each phase follows: inspect live source state → define/approve CR scope → as
 
 | Phase | Governing control | Status | Next action |
 |---|---|---|---|
-| 1. Canonical semantic review | CR-DEA-BC-70 | Proposed | Establish the 40-record assessment register and evidence baseline |
+| 1. Canonical semantic review | CR-DEA-BC-70 | Baseline inventory established; assessment pending | Verify the 40-record population on main, then begin evidence-led record reviews |
 | 2. Cross-catalogue relationship reconciliation | To be scoped after Phase 1 | Planned | Derive scope from Phase 1 findings and live upstream contracts |
 | 3. ECF and conformance reassessment | To be scoped after Phases 1–2 | Planned | Define revision-specific assessment and evidence set |
 | 4. Release readiness and publication | CR-DEA-BC-52 | Planned | Fresh readiness assessment and explicit authorization |
