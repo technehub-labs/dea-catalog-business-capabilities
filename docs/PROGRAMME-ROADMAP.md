@@ -27,7 +27,7 @@ The 40-record baseline is the current population reconciled by CR-DEA-BC-69. CR-
 ### Phase 1 — Canonical semantic review
 
 **Governing request:** CR-DEA-BC-70  
-**Status:** In execution; two content-review tranches recorded (16/40; 0/40 final semantic dispositions)  
+**Status:** In execution; three content-review tranches recorded (24/40; 0/40 final semantic dispositions)  
 **Population:** All 40 canonical Business Capability records
 
 Assess every record against the normative methodology, including:
@@ -104,7 +104,7 @@ Each phase follows: inspect live source state → define/approve CR scope → as
 
 | Phase | Governing control | Status | Next action |
 |---|---|---|---|
-| 1. Canonical semantic review | CR-DEA-BC-70 | Baseline verified; content review recorded for 8/40; 0/40 final semantic dispositions; six review questions carried forward | Continue record-content review for records 17–24; validate Tranche 01/02 questions; then complete refreshed generality and pairwise distinctness evidence |
+| 1. Canonical semantic review | CR-DEA-BC-70 | Baseline verified; content review recorded for 24/40; 0/40 final semantic dispositions; 21 tranche questions carried forward across Tranches 01–03 | Continue record-content review for records 25–32; validate Tranche 01–03 questions; then complete refreshed generality and pairwise distinctness evidence |
 | 2. Cross-catalogue relationship reconciliation | To be scoped after Phase 1 | Planned | Derive scope from Phase 1 findings and live upstream contracts |
 | 3. ECF and conformance reassessment | To be scoped after Phases 1–2 | Planned | Define revision-specific assessment and evidence set |
 | 4. Release readiness and publication | CR-DEA-BC-52 | Planned | Fresh readiness assessment and explicit authorization |
