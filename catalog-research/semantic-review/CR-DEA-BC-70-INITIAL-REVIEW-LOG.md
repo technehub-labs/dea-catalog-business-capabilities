@@ -3,7 +3,7 @@
 **Assessment baseline:** `main` at `19117f7f10d25a38c5128c72bd4242c3ecef715b`  
 **Review date:** 2026-12-24  
 **Population verified:** 40 canonical record files; 40 register entries; no missing or extra paths  
-**Review state:** Initial corpus/evidence-gap scan plus Tranche 01, Tranche 02 and Tranche 03 record-content reviews (24/40); no final semantic dispositions assigned
+**Review state:** Initial corpus/evidence-gap scan plus Tranche 01–04 record-content reviews (32/40); no final semantic dispositions assigned
 
 ## 1. Baseline verification
 
@@ -106,7 +106,7 @@ Next execution steps:
 4. Complete the new/adjacent pairwise distinctness pass and record explicit no-change decisions.
 5. Produce evidence-backed record dispositions and a consolidated findings register.
 
-**Record-content reviews:** 24/40 complete. **Current final semantic disposition count:** 0/40 complete.
+**Record-content reviews:** 32/40 complete. **Current final semantic disposition count:** 0/40 complete.
 
 
 ## 8. Tranche 03 execution update (2026-12-25)
@@ -130,3 +130,25 @@ Next execution steps:
 7. Only after the population-wide evidence work, prepare the findings register and evidence-backed semantic dispositions.
 
 **Record-content reviews:** 24/40 complete. **Current final semantic disposition count:** 0/40 complete.
+
+
+## 10. Tranche 04 execution update (2026-12-25)
+
+Records 25–32 in register order have received a structured content review. The report is [CR-DEA-BC-70-TRANCHE-04-CONTENT-REVIEW.md](CR-DEA-BC-70-TRANCHE-04-CONTENT-REVIEW.md). Eight further questions are carried forward: the boundary between strategy, planning, investment selection and performance; Privacy and Consent Management's object and governance scope; Product Development's boundary with ideas, offerings and marketing; Regulation Management's obligation scope and alias; Risk Management's relationship assertions and ECF rationale; Security Management's compound object and CR-58 dependency; Sourcing and Procurement's Acquisition Cycle/Purchase Order object language; and Strategic Planning's boundary and primary ECF rationale.
+
+The tranche preserves the CR-58 upstream dependency for Security Management's `Asset/Information` expression. It also records pending generality evidence for the three later admissions in this tranche (Portfolio and Investment Management, Privacy and Consent Management, Product Development); the historical E3/E4 claims for the earlier records remain to be revalidated against the source corpus. No final semantic dispositions are assigned; no canonical records, relationships or realizations are changed.
+
+## 11. Current execution status and next work
+
+Content-level inspection now covers 32/40 records. This remains distinct from completed semantic dispositions. Eight records remain for Tranche 05. After record-content review is complete, the work must reconcile all 29 carried questions, refresh enterprise-generality evidence across all 40, extend pairwise distinctness to the final population, and inspect existing related-capability and realization assertions individually.
+
+Next execution steps:
+
+1. Review records 33–40 in register order.
+2. Reconcile Tranche 01–04 questions against the complete population and prior normalization decisions.
+3. Complete the evidence-led enterprise-generality refresh for all 40, retaining source class, enterprise-type and strength distinctions.
+4. Extend the pairwise distinctness sweep to the final population, preserving settled decisions unless material new evidence appears.
+5. Assess existing related-capability assertions and realization claims per source contract; do not infer or bulk-populate relationships.
+6. Only after population-wide evidence work, prepare the findings register and evidence-backed semantic dispositions.
+
+**Record-content reviews:** 32/40 complete. **Current final semantic disposition count:** 0/40 complete.
