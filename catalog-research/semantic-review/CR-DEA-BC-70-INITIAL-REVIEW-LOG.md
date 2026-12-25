@@ -3,7 +3,7 @@
 **Assessment baseline:** `main` at `19117f7f10d25a38c5128c72bd4242c3ecef715b`  
 **Review date:** 2026-12-24  
 **Population verified:** 40 canonical record files; 40 register entries; no missing or extra paths  
-**Review state:** Initial corpus/evidence-gap scan plus Tranche 01 record-content review (8/40); no final semantic dispositions assigned
+**Review state:** Initial corpus/evidence-gap scan plus Tranche 01 and Tranche 02 record-content reviews (16/40); no final semantic dispositions assigned
 
 ## 1. Baseline verification
 
@@ -88,7 +88,13 @@ The first eight canonical records in register order have now received a structur
 
 These are unresolved review questions, not severity-rated findings. The review did not independently re-evaluate every underlying source or complete the full 40-record pairwise analysis. The master assessment register therefore remains **Not assessed** for all 40 records and the final semantic disposition count remains 0/40. No canonical records, relationships, realizations or generated catalogue data were changed.
 
-## 6. Status and next work
+## 6. Tranche 02 execution update (2026-12-25)
+
+Records 9–16 in register order have received a structured content review. The report is [CR-DEA-BC-70-TRANCHE-02-CONTENT-REVIEW.md](CR-DEA-BC-70-TRANCHE-02-CONTENT-REVIEW.md). Seven additional questions are carried forward, including the financial capability boundary, idea/change/product distinction, incident/problem scope, information/insight/technology separation, workforce capability-building boundary and generality evidence for the later admissions.
+
+The review confirms that the extant enterprise-generality matrix v0.4 is historical and predates the eleven later admissions. Incident and Problem Management and Learning and Development explicitly retain pending generality status. No final semantic dispositions are assigned; no canonical records or relationships are changed.
+
+## 7. Status and next work
 
 No canonical record has been classified as conformant, deficient or requiring correction in this work log. The items above are confirmed assessment gaps or review questions, not findings against individual capabilities.
 
@@ -100,4 +106,4 @@ Next execution steps:
 4. Complete the new/adjacent pairwise distinctness pass and record explicit no-change decisions.
 5. Produce evidence-backed record dispositions and a consolidated findings register.
 
-**Record-content reviews:** 8/40 complete. **Current final semantic disposition count:** 0/40 complete.
+**Record-content reviews:** 16/40 complete. **Current final semantic disposition count:** 0/40 complete.
