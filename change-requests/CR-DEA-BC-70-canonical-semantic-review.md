@@ -4,7 +4,7 @@
 |---|---|
 | **CR** | CR-DEA-BC-70 |
 | **Title** | Canonical Business Capability semantic review |
-| **Status** | Proposed |
+| **Status** | In progress |
 | **Series** | CR-DEA-BC |
 | **Change layer** | Semantic assurance and research assessment; no automatic canonical mutation |
 | **Target repository** | `technehub-labs/dea-catalog-business-capabilities` |
@@ -49,7 +49,7 @@ The review must also perform a population-wide comparison for cross-record disti
 5. **Decision summary:** records conformant, conformant-with-observation, correction proposed, or unresolved/blocking; explicit no-change dispositions must be retained.
 6. **Remediation proposals:** separate, narrowly scoped CRs for accepted changes. The assessment itself must not rewrite canonical records.
 
-The initial population register is maintained at [catalog-research/semantic-review/CR-DEA-BC-70-ASSESSMENT-REGISTER.md](../catalog-research/semantic-review/CR-DEA-BC-70-ASSESSMENT-REGISTER.md). The initial corpus and evidence-gap scan is recorded in [CR-DEA-BC-70-INITIAL-REVIEW-LOG.md](../catalog-research/semantic-review/CR-DEA-BC-70-INITIAL-REVIEW-LOG.md). Both are working assessment artefacts; all 40 semantic dispositions remain not assessed. Four revision-stamped content-review reports now cover records 1–32 (Tranches 01–04). This is content-review progress only: the master register remains an inventory baseline, all 40 final semantic dispositions remain unassigned, and the 40-record generality and expanded pairwise distinctness reviews remain outstanding. See the execution work log for current tranche questions and next steps.
+The initial population register is maintained at [catalog-research/semantic-review/CR-DEA-BC-70-ASSESSMENT-REGISTER.md](../catalog-research/semantic-review/CR-DEA-BC-70-ASSESSMENT-REGISTER.md). The initial corpus and evidence-gap scan is recorded in [CR-DEA-BC-70-INITIAL-REVIEW-LOG.md](../catalog-research/semantic-review/CR-DEA-BC-70-INITIAL-REVIEW-LOG.md). Both are working assessment artefacts; all 40 semantic dispositions remain not assessed. Five revision-stamped content-review reports now cover all 40 records (Tranches 01–05). This is content-review progress only: the master register remains an inventory baseline, all 40 final semantic dispositions remain unassigned, and the 40-record generality refresh, expanded pairwise distinctness, assertion-level relationship review and constrained realization review remain outstanding. See the execution work log for current tranche questions and next steps.
 
 ## 5. Disposition vocabulary
 
