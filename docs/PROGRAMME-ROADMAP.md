@@ -104,7 +104,7 @@ Each phase follows: inspect live source state → define/approve CR scope → as
 
 | Phase | Governing control | Status | Next action |
 |---|---|---|---|
-| 1. Canonical semantic review | CR-DEA-BC-70 | Baseline verified; content review recorded for 32/40; 0/40 final semantic dispositions; 29 tranche questions carried forward across Tranches 01–04 | Reconcile all 37 Tranche 01–05 questions; complete refreshed 40-record generality and pairwise distinctness evidence, assertion-level relationship review and constrained realization review |
+| 1. Canonical semantic review | CR-DEA-BC-70 | Baseline verified; content review recorded for 40/40; 0/40 final semantic dispositions; 37 tranche questions carried forward across Tranches 01–05 | Reconcile all 37 Tranche 01–05 questions; complete refreshed 40-record generality and pairwise distinctness evidence, assertion-level relationship review and constrained realization review |
 | 2. Cross-catalogue relationship reconciliation | To be scoped after Phase 1 | Planned | Derive scope from Phase 1 findings and live upstream contracts |
 | 3. ECF and conformance reassessment | To be scoped after Phases 1–2 | Planned | Define revision-specific assessment and evidence set |
 | 4. Release readiness and publication | CR-DEA-BC-52 | Planned | Fresh readiness assessment and explicit authorization |
