@@ -1,0 +1,97 @@
+# CR-DEA-BC-70 — Initial Semantic Review Work Log
+
+**Assessment baseline:** `main` at `19117f7f10d25a38c5128c72bd4242c3ecef715b`  
+**Review date:** 2026-12-24  
+**Population verified:** 40 canonical record files; 40 register entries; no missing or extra paths  
+**Review state:** Initial corpus and evidence-gap scan only; no final semantic dispositions assigned
+
+## 1. Baseline verification
+
+The main-branch Git tree was checked against the CR-DEA-BC-70 assessment register. The repository contains exactly 40 canonical Business Capability YAML records under `entities/v1-alpha/*/capabilities-capability-*.yaml`. All 40 registered paths resolve, and the source population and register agree exactly.
+
+The initial record scan confirms the canonical records are typed `BusinessCapability` and have current identity, definition, purpose/outcome, business-object, ECF and relationship fields. This is a structural observation only; field presence is not evidence of semantic adequacy.
+
+## 2. Evidence and assessment gaps confirmed
+
+### 2.1 Enterprise-generality evidence is not yet refreshed for all 40
+
+- `catalog-research/GENERALITY-MATRIX-v0.1.md` describes a 29-candidate matrix, not the current 40-record population.
+- CR-DEA-BC-66 §4 explicitly carried enterprise-generality levels for the eleven later admissions as pending the next generality-matrix refresh.
+- The 11 later admissions (CR-DEA-BC-63..66) have record-level evidence references and admission rationales, but the current 29-candidate matrix cannot be treated as a completed 40-record comparative generality assessment.
+
+**Review action:** extend or supersede the generality matrix through an evidence-led assessment of all 40, preserving the source classes and strong/moderate/sector distinctions. Do not backfill ratings from names or ECF coordinates.
+
+### 2.2 Pairwise distinctness evidence predates the final 40-record population
+
+- `catalog-research/DISTINCTNESS-SWEEP-v0.1.md` reports 27 on-track candidates and 351 pair evaluations.
+- The final eleven admissions were added later under CR-DEA-BC-63..66.
+- The existing sweep and normalization register remain valuable historical decisions, but do not by themselves establish a current population-wide review of all 40.
+
+**Review action:** retain settled normalization decisions and prior pair dispositions; identify the new pair space introduced by the eleven admissions and re-test any materially adjacent existing pairs. Do not reopen settled decisions without new evidence.
+
+### 2.3 Typed relationship population remains an explicit residual
+
+CR-DEA-BC-53 established the typed relationship schema while retaining legacy bare-ID assertions without automatic conversion. CR-DEA-BC-66 recorded typed-relationship population for the later admissions as an open, per-assertion evidence task.
+
+**Review action:** assess the semantic type and rationale of existing assertions and identify where evidence supports typing. Treat absent typing as a recorded residual, not an automatic semantic failure. Do not bulk-convert assertions.
+
+### 2.4 Business-object compound expressions remain a bounded question
+
+CR-DEA-BC-58 retained the compound `business_object` expressions `Asset/Information` and `Market/Customer` pending semantic review against the owning Business Objects catalogue's first admissions.
+
+**Review action:** include these two records in the object-focus review and preserve the CR-58 upstream dependency. Do not invent local object identities or split compound values without the owning catalogue's evidence and an accepted change.
+
+### 2.5 Realization remains constrained by upstream evidence and identity schemes
+
+CR-DEA-BC-57 and CR-DEA-BC-59 establish that the existing process realization scheme is governed by the Business Processes catalogue and that other realization target families remain blocked or unsupported pending upstream ownership/contracts.
+
+**Review action:** inspect only existing assertions and currently exercised source contracts. No realization link is inferred from applicability, names or similarity.
+
+### 2.6 ECF placement must use the current normative rule
+
+METHODOLOGY.md §8 and CR-DEA-BC-69 establish semantic centre of gravity and principal domain-stage relationship as the primary coordinate rule. Older lifecycle-first rationale is historical and must not be reused as the decision rule.
+
+**Review action:** test each current primary rationale against the defining activity and the current rule; retain lifecycle participation as secondary only where supported.
+
+## 3. Population-wide comparison clusters for detailed review
+
+The initial record scan identifies the following comparison clusters. These are review groupings only; they do not assert hierarchy, equivalence or relationships.
+
+| Comparison cluster | Canonical records to compare | Main boundary question |
+|---|---|---|
+| Enterprise direction and performance | Strategy Formulation; Strategic Planning; Enterprise Performance Management; Portfolio and Investment Management | Direction-setting vs planning vs performance feedback vs investment allocation |
+| Customer, market and commercial lifecycle | Customer Management; Marketing; Offering Management; Order Management; Billing and Revenue Management; Subscription and Service Management | Market demand, customer relationship, offering lifecycle, order fulfilment, subscriber lifecycle and revenue conversion |
+| External-party relationships and acquisition | Partner Management; Supplier Management; Sourcing and Procurement | Peer ecosystem relationships vs supply-base stewardship vs acquisition execution |
+| Workforce and organization | Organizational Design; Workforce Planning; Workforce Management; Talent Management; Learning and Development | Structure, future workforce demand, workforce provisioning/deployment, employee lifecycle and skill development |
+| Governance, obligation and assurance | Enterprise Governance; Policy Management; Regulation Management; Risk Management; Legal Matter Management; Audit and Assurance Management | Authority, internal policy, external obligation, exposure, legal work and independent assurance |
+| Protection and continuity | Security Management; Privacy and Consent Management; Continuity Management; Incident and Problem Management | Protective posture, personal-data processing controls, continuity preparedness/recovery and incident/problem response |
+| Technology and information | Technology Management; Technology Enablement; Information Management; Insight Management | Technology estate stewardship, operational technology enablement, information stewardship and decision-grade insight |
+| Assets and operational delivery | Asset Management; Facility Management; Operations Management | Enterprise asset stewardship, physical-place provision/operation and day-to-day value production/delivery |
+| Change and improvement | Change Management; Idea Management; Product Development | Enterprise transition, idea realization and product concept-to-release execution |
+
+The comparisons must be grounded in each record's full boundary, non-examples, specialization boundary, `why_capability`, `ecf_rationale`, provenance and prior normalization decisions. The table is not a finding register.
+
+## 4. Review questions to carry into record-level assessment
+
+1. Do all 40 records still satisfy the hard gates for ability, outcome and implementation independence?
+2. Are definitions and business-object anchors consistent with TAXONOMY.md, including the two compound object expressions?
+3. Are aliases and canonical names consistent with the normalization register and current naming rules?
+4. Are the later eleven admissions supported by a refreshed enterprise-generality assessment rather than relying solely on object demand and ECF coverage signals?
+5. Are the boundaries across the comparison clusters still clear after the later admissions?
+6. Does each primary ECF coordinate reflect the defining activity under METHODOLOGY.md §8?
+7. Are recorded related-capability assertions valid, directionally and semantically defensible, and appropriately typed where evidence exists?
+8. Are any claimed realization links backed by an authoritative upstream assertion and an exercised identity scheme?
+
+## 5. Status and next work
+
+No canonical record has been classified as conformant, deficient or requiring correction in this work log. The items above are confirmed assessment gaps or review questions, not findings against individual capabilities.
+
+Next execution steps:
+
+1. Read the complete record-level boundary and rationale fields for all 40 records.
+2. Reconcile each record against prior normalization and admission decisions.
+3. Complete the enterprise-generality refresh for the 40-record population.
+4. Complete the new/adjacent pairwise distinctness pass and record explicit no-change decisions.
+5. Produce evidence-backed record dispositions and a consolidated findings register.
+
+**Current semantic disposition count:** 0/40 complete.
