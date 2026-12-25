@@ -3,7 +3,7 @@
 **Assessment baseline:** `main` at `19117f7f10d25a38c5128c72bd4242c3ecef715b`  
 **Review date:** 2026-12-24  
 **Population verified:** 40 canonical record files; 40 register entries; no missing or extra paths  
-**Review state:** Initial corpus/evidence-gap scan plus Tranche 01 and Tranche 02 record-content reviews (16/40); no final semantic dispositions assigned
+**Review state:** Initial corpus/evidence-gap scan plus Tranche 01, Tranche 02 and Tranche 03 record-content reviews (24/40); no final semantic dispositions assigned
 
 ## 1. Baseline verification
 
@@ -106,4 +106,27 @@ Next execution steps:
 4. Complete the new/adjacent pairwise distinctness pass and record explicit no-change decisions.
 5. Produce evidence-backed record dispositions and a consolidated findings register.
 
-**Record-content reviews:** 16/40 complete. **Current final semantic disposition count:** 0/40 complete.
+**Record-content reviews:** 24/40 complete. **Current final semantic disposition count:** 0/40 complete.
+
+
+## 8. Tranche 03 execution update (2026-12-25)
+
+Records 17–24 in register order have received a structured content review. The report is [CR-DEA-BC-70-TRANCHE-03-CONTENT-REVIEW.md](CR-DEA-BC-70-TRANCHE-03-CONTENT-REVIEW.md). Eight additional cross-record questions are carried forward: legal work and governance/assurance boundaries; Marketing's compound Market/Customer object and N-002 distinction; offering/product/idea/demand/delivery boundaries; Operations versus disruption and technology operations; Order Management's customer-order versus purchase/return scope; Organizational Design's related-capability assertions; Partner Management's peer relationship boundary; and Policy Management's relationship to governance, regulation, risk and domain-specific policy concerns.
+
+The tranche confirms that the historical generality matrix v0.4 and distinctness sweep do not complete the current 40-record assessment. In particular, Order Management and Policy Management explicitly retain pending generality status. Marketing's Market/Customer compound expression remains subject to the CR-58 owning-catalogue dependency. No final semantic dispositions are assigned; no canonical records, relationships or realizations are changed.
+
+## 9. Current execution status and next work
+
+The review has completed content-level inspection of 24/40 records. This is not equivalent to 24 completed semantic dispositions. The master assessment register remains an inventory baseline and must not be treated as a completed findings register.
+
+Next execution steps:
+
+1. Review records 25–32 in register order.
+2. Complete the final eight record-content reviews (33–40).
+3. Reconcile all Tranche 01–03 questions against the complete 40-record population and prior normalization decisions.
+4. Complete the evidence-led enterprise-generality refresh for all 40, retaining source class, enterprise-type and strength distinctions.
+5. Extend the pairwise distinctness sweep to the final population, preserving settled decisions unless material new evidence appears.
+6. Assess existing related-capability assertions and realization claims per source contract; do not infer or bulk-populate relationships.
+7. Only after the population-wide evidence work, prepare the findings register and evidence-backed semantic dispositions.
+
+**Record-content reviews:** 24/40 complete. **Current final semantic disposition count:** 0/40 complete.
