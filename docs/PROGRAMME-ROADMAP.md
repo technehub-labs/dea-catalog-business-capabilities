@@ -27,7 +27,7 @@ The 40-record baseline is the current population reconciled by CR-DEA-BC-69. CR-
 ### Phase 1 — Canonical semantic review
 
 **Governing request:** CR-DEA-BC-70  
-**Status:** In execution; three content-review tranches recorded (24/40; 0/40 final semantic dispositions)  
+**Status:** In execution; four content-review tranches recorded (32/40; 0/40 final semantic dispositions)  
 **Population:** All 40 canonical Business Capability records
 
 Assess every record against the normative methodology, including:
@@ -40,7 +40,7 @@ Assess every record against the normative methodology, including:
 6. Evidence and provenance: adequacy, independence, freshness, source class and traceability of the admitted rationale.
 7. Relationships and realization: current assertions assessed for semantic validity and evidence; absent relationships are not inferred.
 
-**Deliverables:** [40-record assessment register](../catalog-research/semantic-review/CR-DEA-BC-70-ASSESSMENT-REGISTER.md) and [initial review log](../catalog-research/semantic-review/CR-DEA-BC-70-INITIAL-REVIEW-LOG.md) plus [Tranche 01](../catalog-research/semantic-review/CR-DEA-BC-70-TRANCHE-01-CONTENT-REVIEW.md) and [Tranche 02](../catalog-research/semantic-review/CR-DEA-BC-70-TRANCHE-02-CONTENT-REVIEW.md) content reviews (16/40 content-reviewed; 0/40 final semantic dispositions); record-level findings with severity and evidence; explicit no-change dispositions; unresolved questions; and a set of separately scoped corrective proposals where warranted.
+**Deliverables:** [40-record assessment register](../catalog-research/semantic-review/CR-DEA-BC-70-ASSESSMENT-REGISTER.md) and [initial review log](../catalog-research/semantic-review/CR-DEA-BC-70-INITIAL-REVIEW-LOG.md) plus [Tranche 01](../catalog-research/semantic-review/CR-DEA-BC-70-TRANCHE-01-CONTENT-REVIEW.md), [Tranche 02](../catalog-research/semantic-review/CR-DEA-BC-70-TRANCHE-02-CONTENT-REVIEW.md), [Tranche 03](../catalog-research/semantic-review/CR-DEA-BC-70-TRANCHE-03-CONTENT-REVIEW.md) and [Tranche 04](../catalog-research/semantic-review/CR-DEA-BC-70-TRANCHE-04-CONTENT-REVIEW.md) content reviews (32/40 content-reviewed; 0/40 final semantic dispositions); record-level findings with severity and evidence; explicit no-change dispositions; unresolved questions; and a set of separately scoped corrective proposals where warranted.
 
 **Exit gate:** every canonical record has a reviewed disposition (conformant, conformant-with-observation, correction proposed, or unresolved/blocking), with evidence and reviewer rationale. No canonical record is changed by the assessment alone. Any correction requires its own approved scope or an explicitly accepted implementation tranche.
 
@@ -104,7 +104,7 @@ Each phase follows: inspect live source state → define/approve CR scope → as
 
 | Phase | Governing control | Status | Next action |
 |---|---|---|---|
-| 1. Canonical semantic review | CR-DEA-BC-70 | Baseline verified; content review recorded for 24/40; 0/40 final semantic dispositions; 21 tranche questions carried forward across Tranches 01–03 | Continue record-content review for records 25–32; validate Tranche 01–03 questions; then complete refreshed generality and pairwise distinctness evidence |
+| 1. Canonical semantic review | CR-DEA-BC-70 | Baseline verified; content review recorded for 32/40; 0/40 final semantic dispositions; 29 tranche questions carried forward across Tranches 01–04 | Continue record-content review for records 33–40; validate Tranche 01–04 questions; then complete refreshed generality and pairwise distinctness evidence |
 | 2. Cross-catalogue relationship reconciliation | To be scoped after Phase 1 | Planned | Derive scope from Phase 1 findings and live upstream contracts |
 | 3. ECF and conformance reassessment | To be scoped after Phases 1–2 | Planned | Define revision-specific assessment and evidence set |
 | 4. Release readiness and publication | CR-DEA-BC-52 | Planned | Fresh readiness assessment and explicit authorization |
