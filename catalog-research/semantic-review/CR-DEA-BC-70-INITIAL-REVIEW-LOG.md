@@ -172,3 +172,11 @@ The next execution step is population-wide evidence validation, not a sixth reco
 6. Produce the evidence-backed findings register and per-record dispositions only after the preceding evidence work.
 
 **Record-content reviews:** 40/40 complete. **Final semantic dispositions:** 0/40 assigned. **Cumulative tranche questions:** 37.
+
+## 14. Population-wide evidence reconciliation baseline (2026-12-25)
+
+After Tranche 05 merged, PR #139 was verified at merge commit `0f8973c5acc5185931a8946ab9616e7744bd4ef4`; `main` pointed to the same SHA and all seven merge-commit checks and seven post-merge push workflows passed.
+
+The next Phase 1 work has started with [the population-wide evidence reconciliation baseline](CR-DEA-BC-70-POPULATION-WIDE-EVIDENCE-RECONCILIATION-BASELINE.md). The historical generality matrix is candidate-not-canonical (v0.4.0), has 31 distinct candidate rows across ten enterprise types, and contains a summary count of “29 of 30 rows”; that internal count discrepancy must be reconciled. The historical distinctness sweep covers 27 candidates / 351 pairs, not the current 40-record population / 780 possible pairs. The evidence register has 30 historical source entries; normalization has 29 decisions. These artefacts require an explicit CAND-to-canonical crosswalk and claim-level revalidation before reuse.
+
+This is an applicability and coverage audit, not a new semantic conclusion. No E3/E4/E5 grade has been renewed, no final disposition assigned, and no canonical content changed. Next: identity crosswalk, generality refresh, 780-pair distinctness completion, reconciliation of all 37 tranche questions, and assertion-level relationship/realization validation.
