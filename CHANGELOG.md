@@ -21,7 +21,7 @@ GPG-signed; documented in the prior-cut history table).
 
 ### CR-DEA-BC-70: Canonical Business Capability Semantic Review (proposed)
 
-Proposes an evidence-led semantic and architectural review of the 40-record canonical population. Adds the programme roadmap, an inventory-only assessment register and an initial corpus/evidence-gap work log. This is an assessment proposal and planning change only: no canonical capability content, schema, ECF vocabulary, relationship population, catalogue version or release tag is changed. PR #134 (proposed; not yet merged).
+Executes the first content-review tranche against the 40-record baseline. Records 1–8 have been reviewed for identity, definition/object focus, boundaries, ECF rationale, evidence references and existing relationships. Six review questions are carried forward for cross-record/source validation; no final semantic dispositions are assigned yet (0/40), and no canonical content or generated catalogue data is changed. PR #134 established the roadmap and baseline.
 
 ### CR-DEA-BC-71: OpenDEAM Allocation Projection Receiver
 

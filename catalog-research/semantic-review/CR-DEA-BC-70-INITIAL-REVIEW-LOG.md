@@ -3,7 +3,7 @@
 **Assessment baseline:** `main` at `19117f7f10d25a38c5128c72bd4242c3ecef715b`  
 **Review date:** 2026-12-24  
 **Population verified:** 40 canonical record files; 40 register entries; no missing or extra paths  
-**Review state:** Initial corpus and evidence-gap scan only; no final semantic dispositions assigned
+**Review state:** Initial corpus/evidence-gap scan plus Tranche 01 record-content review (8/40); no final semantic dispositions assigned
 
 ## 1. Baseline verification
 
@@ -82,7 +82,13 @@ The comparisons must be grounded in each record's full boundary, non-examples, s
 7. Are recorded related-capability assertions valid, directionally and semantically defensible, and appropriately typed where evidence exists?
 8. Are any claimed realization links backed by an authoritative upstream assertion and an exercised identity scheme?
 
-## 5. Status and next work
+## 5. Tranche 01 execution update (2026-12-25)
+
+The first eight canonical records in register order have now received a structured content review. The revision-stamped report is [CR-DEA-BC-70-TRANCHE-01-CONTENT-REVIEW.md](CR-DEA-BC-70-TRANCHE-01-CONTENT-REVIEW.md). It records six review questions concerning remediation ownership, a billing/procurement relationship rationale, change-boundary breadth, continuity scope, the governance/policy interface and the customer/subscription boundary.
+
+These are unresolved review questions, not severity-rated findings. The review did not independently re-evaluate every underlying source or complete the full 40-record pairwise analysis. The master assessment register therefore remains **Not assessed** for all 40 records and the final semantic disposition count remains 0/40. No canonical records, relationships, realizations or generated catalogue data were changed.
+
+## 6. Status and next work
 
 No canonical record has been classified as conformant, deficient or requiring correction in this work log. The items above are confirmed assessment gaps or review questions, not findings against individual capabilities.
 
@@ -94,4 +100,4 @@ Next execution steps:
 4. Complete the new/adjacent pairwise distinctness pass and record explicit no-change decisions.
 5. Produce evidence-backed record dispositions and a consolidated findings register.
 
-**Current semantic disposition count:** 0/40 complete.
+**Record-content reviews:** 8/40 complete. **Current final semantic disposition count:** 0/40 complete.
