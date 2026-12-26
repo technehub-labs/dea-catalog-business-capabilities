@@ -216,3 +216,14 @@ The [Batch A evidence scan](CR-DEA-BC-70-WP-02-BATCH-A-EVIDENCE-SCAN.md) records
 The scan deliberately does not convert standards applicability statements into prevalence claims, does not treat APQC process taxonomy as a capability model, and records source-lineage dependencies. It flags unresolved breadth for Audit and Assurance Management, Billing and Revenue Management, Customer Management and Enterprise Performance Management. Financial Resource Management has initial public, charity and cross-industry process evidence; this remains subject to context-cell validation.
 
 **Batch A initial source scan:** 10/10. **Complete context assessments:** 0/10. **WP-02 syntheses:** 0/10. **Historical grades renewed:** 0. **Final CR-70 dispositions:** 0/40. No canonical records or relationships changed.
+
+
+## 19. WP-02 Batch A ten-context assessment and Batch B initial scan — 2026-12-26
+
+PR #143 merged at `73d5c872590426d3c1601b1fe362bcf58f2ea93d`; exact `main` SHA verified, all seven merge-commit checks succeeded and all seven post-merge push workflows succeeded.
+
+The [Batch A Ten-Context Assessment](CR-DEA-BC-70-WP-02-BATCH-A-TEN-CONTEXT-ASSESSMENT.md) now records states for all 100 cells across records 1–10 and bounded capability-level WP-02 syntheses. It does not use the historical seven-of-ten shortcut, does not infer absence from missing evidence, and does not renew E3/E4/E5. Audit and Assurance Management is partial with direct examples from utility/infrastructure, retail, healthcare-related and financial-services enterprise contexts; Billing and Revenue Management remains unresolved because commercial customer invoicing and public tax collection are not interchangeable; Customer Management remains unresolved because complaints and service contacts do not prove the full relationship lifecycle; Enterprise Performance Management is partial with government, retail and non-profit observations but no complete cross-context proof of the full direction loop.
+
+Batch B (records 11–20) has started through the [Batch B Initial Evidence Scan](CR-DEA-BC-70-WP-02-BATCH-B-EVIDENCE-SCAN.md). The ten records each have at least one bounded source observation; the scan explicitly records source limitations and shared lineage. New sources SRC-042–SRC-049 were added to the evidence register. SRC-049 is a non-official preview and is retained only as a low-strength discovery lead, not as authoritative generality evidence.
+
+**Batch A ten-context states:** 10/10 records; 100/100 cells assigned a state. **Batch A WP-02 syntheses:** 10/10, provisional. **Batch B initial source scan:** 10/10. **Batch B ten-context assessments:** 0/10. **Historical grades renewed:** 0. **Final CR-70 dispositions:** 0/40. No canonical records, relationships, ECF coordinates, realizations, schemas, projections, versions or release tags changed.

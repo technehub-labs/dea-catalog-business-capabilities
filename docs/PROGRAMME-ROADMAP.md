@@ -104,7 +104,7 @@ Each phase follows: inspect live source state → define/approve CR scope → as
 
 | Phase | Governing control | Status | Next action |
 |---|---|---|---|
-| 1. Canonical semantic review | CR-DEA-BC-70 | Content review complete 40/40; WP-01 identity crosswalk and CR-72 reference-integrity correction complete; WP-02 protocol established against verified main `d31847b37a12b0b912fff5979cf0a13f04fc3805`; Batch A initial source scan 10/40; context assessments 0/40; syntheses 0/40; 37 questions; 0/40 final dispositions | Complete Batch A ten-context assessment and capability syntheses; then proceed through Batches B–D, complete the 780-pair distinctness review, reconcile 37 questions, and validate relationship assertions and constrained realizations |
+| 1. Canonical semantic review | CR-DEA-BC-70 | Content review complete 40/40; WP-01 identity crosswalk and CR-72 reference-integrity correction complete; WP-02 protocol established against verified main `d31847b37a12b0b912fff5979cf0a13f04fc3805`; Batch A ten-context assessments 10/10 (100/100 cells); provisional syntheses 10/10; Batch B initial source scan 10/40; 37 questions; 0/40 final dispositions | Complete Batch B ten-context assessment and capability syntheses; then proceed through Batches C–D, complete the 780-pair distinctness review, reconcile 37 questions, and validate relationship assertions and constrained realizations |
 | 2. Cross-catalogue relationship reconciliation | To be scoped after Phase 1 | Planned | Derive scope from Phase 1 findings and live upstream contracts |
 | 3. ECF and conformance reassessment | To be scoped after Phases 1–2 | Planned | Define revision-specific assessment and evidence set |
 | 4. Release readiness and publication | CR-DEA-BC-52 | Planned | Fresh readiness assessment and explicit authorization |
@@ -129,3 +129,12 @@ CR-DEA-BC-72 corrects the three candidate pointers in N-016/N-018/N-019, the two
 The first evidence scan covers assessment-register records 1–10 and is recorded in [WP-02 Batch A Evidence Scan](../catalog-research/semantic-review/CR-DEA-BC-70-WP-02-BATCH-A-EVIDENCE-SCAN.md). Thirteen public source records (SRC-029–SRC-041) have been added to the evidence register. The scan distinguishes direct scope statements from enterprise-context examples and records publisher/source-lineage dependencies.
 
 Batch A has 10/10 records with at least one bounded source observation, but 0/10 complete ten-lens context assessments and 0/10 capability-level WP-02 syntheses. No historical evidence grade has been renewed and no final CR-70 disposition assigned. Next action is to complete context-specific evidence and counter-evidence for Batch A before moving to Batch B.
+
+
+### WP-02 Batch A completion and Batch B start — 2026-12-26
+
+PR #143 was verified merged at `73d5c872590426d3c1601b1fe362bcf58f2ea93d`; `main` pointed to the merge commit, all seven merge-commit checks passed, and all seven post-merge push workflows succeeded. The [Batch A Ten-Context Assessment](../catalog-research/semantic-review/CR-DEA-BC-70-WP-02-BATCH-A-TEN-CONTEXT-ASSESSMENT.md) assigns an explicit state to all 100 context cells for records 1–10 and records bounded WP-02 syntheses. It preserves pending cells and does not renew historical grades or assign final semantic dispositions. The assessment highlights unresolved scope questions for Audit and Assurance Management, Billing and Revenue Management, Customer Management and Enterprise Performance Management.
+
+The [Batch B Initial Evidence Scan](../catalog-research/semantic-review/CR-DEA-BC-70-WP-02-BATCH-B-EVIDENCE-SCAN.md) starts records 11–20. Evidence sources SRC-042–SRC-049 are now registered. Batch B has initial source observations for 10/10 records; no ten-context assessments or syntheses are yet claimed. Next work is Batch B source validation and ten-context assessment, while preserving the outstanding Batch A evidence questions for later population-wide reconciliation.
+
+**WP-02 position:** Batch A assessments 10/10; Batch B initial scan 10/10; Batch B context assessments 0/10; WP-02 syntheses 10/40; historical grades renewed 0; final CR-70 dispositions 0/40.

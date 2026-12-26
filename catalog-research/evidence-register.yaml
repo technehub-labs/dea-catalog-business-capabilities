@@ -928,6 +928,114 @@ sources:
     - capabilities:capability-change-management-hukdeq
     implication: 'Provides a second issuing-body perspective on cross-sector change practice; it is an occupational standard for managers and leaders, not an enterprise-level prevalence survey.'
 
+- id: SRC-042
+  name: United Utilities Group PLC Integrated Annual Report and Financial Statements 2025
+  class: enterprise-disclosure
+  reference: https://financialfilings.com/filings/united-utilities-group-plc/annual-report/2025/6816964/
+  retrieved: 2026-12-26
+  retrieval: direct (public annual-report text; governance, audit and assurance sections inspected)
+  observations:
+  - observation: 'The report describes an independent internal audit function reporting to the audit committee, an assurance framework with first/second/third lines, recommendations agreed with management, and tracking of remediation actions.'
+    supports:
+    - capabilities:capability-audit-and-assurance-management-n7qv25
+    implication: 'Direct enterprise observation in a regulated infrastructure/utility context. The group is a large listed enterprise; this does not establish prevalence among utilities or smaller infrastructure operators.'
+- id: SRC-043
+  name: J Sainsbury plc Annual Report FY2025
+  class: enterprise-disclosure
+  reference: https://financialfilings.com/filings/sainsbury-j-plc/annual-report/2025/6105276/
+  retrieved: 2026-12-26
+  retrieval: direct (public annual-report text; strategic KPIs and governance/audit sections inspected)
+  observations:
+  - observation: 'The report identifies internal audit and audit committee activity, and links strategic decisions to market-share, customer-satisfaction and other retail performance indicators.'
+    supports:
+    - capabilities:capability-audit-and-assurance-management-n7qv25
+    - capabilities:capability-enterprise-performance-management-5fxren
+    - capabilities:capability-marketing-xmc539
+    implication: 'Direct enterprise observation in a retail context. KPI reporting supports only bounded performance and market evidence; it does not prove the complete Marketing or EPM lifecycle.'
+- id: SRC-044
+  name: CVS Group plc Annual Report and Financial Statements 2025
+  class: enterprise-disclosure
+  reference: https://financialfilings.com/filings/cvs-group-plc/annual-report/2025/46826189/
+  retrieved: 2026-12-26
+  retrieval: direct (public annual-report text; audit and assurance sections inspected)
+  observations:
+  - observation: 'The report states that the group outsources its internal audit function to KPMG, which reports directly to the Audit Committee and forms part of independent assurance.'
+    supports:
+    - capabilities:capability-audit-and-assurance-management-n7qv25
+  implication: 'Direct enterprise observation in a veterinary/healthcare-related service group; outsourced performance remains subject to enterprise oversight and independence requirements. This does not establish sector prevalence.'
+- id: SRC-045
+  name: Collection rates for Council Tax and non-domestic rates in England, 2025 to 2026
+  class: government-statistics
+  reference: https://www.gov.uk/government/statistics/collection-rates-for-council-tax-and-non-domestic-rates-in-england-2025-to-2026/collection-rates-for-council-tax-and-non-domestic-rates-in-england-2025-to-2026
+  retrieved: 2026-12-26
+  retrieval: direct (official GOV.UK statistical release; 296 local-authority returns)
+  observations:
+  - observation: 'The statistical release reports local-authority collection of council tax and non-domestic rates, including annual receipts, arrears and collection rates.'
+    supports:
+    - capabilities:capability-billing-and-revenue-management-k7mwq2
+    implication: 'Direct evidence of government assessment/collection activity, but tax liabilities are not identical to customer charges for rendered services. Treat as adjacent public-revenue-cycle evidence, not proof of complete capability equivalence.'
+- id: SRC-046
+  name: Islamic Relief Worldwide Annual Report 2025 — Financial Review
+  class: enterprise-disclosure
+  reference: https://annualreport.islamic-relief.org/2025/financial-review/
+  retrieved: 2026-12-26
+  retrieval: direct (public charity annual-report section; financial performance and income/fundraising sections inspected)
+  observations:
+  - observation: 'The report describes income from donations, legacies, fundraising, member offices and institutional grants, and discusses financial performance and sustained engagement with member offices.'
+    supports:
+    - capabilities:capability-enterprise-performance-management-5fxren
+    - capabilities:capability-financial-resource-management-cd3c7c
+    implication: 'Direct observation in an international charitable/non-profit context. It supports financial reporting and selected performance/income-management aspects, not a complete EPM loop or commercial customer billing.'
+- id: SRC-047
+  name: Government Legal Department Annual Report and Accounts 2025–26
+  class: government-guidance
+  reference: https://www.gov.uk/government/publications/government-legal-department-annual-report-and-accounts-2025-26/government-legal-department-annual-report-and-accounts-2025-26
+  retrieved: 2026-12-26
+  retrieval: direct (official GOV.UK annual report; strategy, legal operations, records/data, performance and finance sections inspected)
+  observations:
+  - observation: 'The report describes government legal advisory and litigation work, legal delivery and operations, records management, data and insights, workforce capability and integrated support services.'
+    supports:
+    - capabilities:capability-legal-matter-management-zzbd2u
+    - capabilities:capability-information-management-6vjgdh
+    - capabilities:capability-insight-management-ms4n9d
+    - capabilities:capability-learning-and-development-b8qw5n
+    - capabilities:capability-operations-management-pm3w8k
+  implication: 'One government legal-services enterprise source. Its multiple observations are not independent evidence streams and are bounded to a public professional-service operating model.'
+- id: SRC-048
+  name: ISO 56002:2019 Innovation management system — Guidance
+  class: standards-body
+  reference: https://www.iso.org/standard/68221.html
+  retrieved: 2026-12-26
+  retrieval: direct (official ISO standard page and public abstract; published 2019 edition)
+  observations:
+  - observation: 'The official scope describes generic guidance for innovation-management systems in all established organizations regardless of type, sector or size, covering product, service, process, model and method innovation.'
+    supports:
+    - capabilities:capability-idea-management-86dckf
+  implication: 'Broad normative applicability for innovation management; it is not an empirical prevalence survey or a detailed activity model, and innovation management is broader than any single idea-management process.'
+- id: SRC-049
+  name: ISO/IEC 20000-2:2019 service-management guidance — publicly accessible preview
+  class: standards-body
+  reference: https://previewnorm.com/iso/ISO%20IEC%2020000-2-2019%20PDF.pdf
+  retrieved: 2026-12-26
+  retrieval: indirect (public preview copy; not the official ISO full-text source)
+  observations:
+  - observation: 'The preview describes incident recording, classification, prioritization and closure, with the purpose of restoring affected services after disruption; problem categories and priorities may also be used.'
+    supports:
+    - capabilities:capability-incident-and-problem-management-c2wk96
+  implication: 'Use only as a low-strength discovery lead for IT/service-management scope. Obtain official or independently authoritative text and non-IT enterprise examples before generalizing.'
+
+- id: SRC-050
+  name: Metro Bank Holdings PLC Annual Report and Accounts 2025
+  class: enterprise-disclosure
+  reference: https://www.metrobankonline.co.uk/globalassets/documents/investor_documents/metro-bank---annual-report-2025.pdf
+  retrieved: 2026-12-26
+  retrieval: direct (public annual-report PDF; audit committee and internal audit sections inspected)
+  observations:
+  - observation: 'The report describes an independent, risk-based internal audit function with direct Board reporting, unrestricted access, audit-plan oversight, effectiveness assessment and follow-up of audit findings.'
+    supports:
+    - capabilities:capability-audit-and-assurance-management-n7qv25
+  implication: 'Direct enterprise observation in financial services. This is one UK bank group and does not establish prevalence across the financial-services sector.'
+
 register_gaps:
 - id: G11
   gap: 'CR-DEA-BC-21 recon results: BC-09 advisory set bare-noun entries are now fully addressed
