@@ -930,7 +930,7 @@ sources:
 
 - id: SRC-042
   name: United Utilities Group PLC Integrated Annual Report and Financial Statements 2025
-  class: internal-enterprise-disclosure
+  class: enterprise-disclosure
   reference: https://financialfilings.com/filings/united-utilities-group-plc/annual-report/2025/6816964/
   retrieved: 2026-12-26
   retrieval: direct (public annual-report text; governance, audit and assurance sections inspected)
@@ -941,7 +941,7 @@ sources:
     implication: 'Direct enterprise observation in a regulated infrastructure/utility context. The group is a large listed enterprise; this does not establish prevalence among utilities or smaller infrastructure operators.'
 - id: SRC-043
   name: J Sainsbury plc Annual Report FY2025
-  class: internal-enterprise-disclosure
+  class: enterprise-disclosure
   reference: https://financialfilings.com/filings/sainsbury-j-plc/annual-report/2025/6105276/
   retrieved: 2026-12-26
   retrieval: direct (public annual-report text; strategic KPIs and governance/audit sections inspected)
@@ -954,7 +954,7 @@ sources:
     implication: 'Direct enterprise observation in a retail context. KPI reporting supports only bounded performance and market evidence; it does not prove the complete Marketing or EPM lifecycle.'
 - id: SRC-044
   name: CVS Group plc Annual Report and Financial Statements 2025
-  class: internal-enterprise-disclosure
+  class: enterprise-disclosure
   reference: https://financialfilings.com/filings/cvs-group-plc/annual-report/2025/46826189/
   retrieved: 2026-12-26
   retrieval: direct (public annual-report text; audit and assurance sections inspected)
@@ -976,7 +976,7 @@ sources:
     implication: 'Direct evidence of government assessment/collection activity, but tax liabilities are not identical to customer charges for rendered services. Treat as adjacent public-revenue-cycle evidence, not proof of complete capability equivalence.'
 - id: SRC-046
   name: Islamic Relief Worldwide Annual Report 2025 — Financial Review
-  class: internal-enterprise-disclosure
+  class: enterprise-disclosure
   reference: https://annualreport.islamic-relief.org/2025/financial-review/
   retrieved: 2026-12-26
   retrieval: direct (public charity annual-report section; financial performance and income/fundraising sections inspected)
