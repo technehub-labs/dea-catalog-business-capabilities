@@ -98,3 +98,16 @@ The 30 historical source entries contain different source classes and retrieval 
 This baseline identifies material applicability and coverage gaps in the historical evidence artefacts. It does not conclude that any canonical Business Capability is non-general, duplicative, invalid or misclassified. No final semantic disposition is assigned.
 
 **Phase 1 state:** record-content review 40/40 complete; population-wide evidence reconciliation initiated; final semantic dispositions 0/40.
+
+
+## 9. WP-01 identity crosswalk update (2026-12-26)
+
+The [CAND-to-canonical identity crosswalk](CR-DEA-BC-70-CANDIDATE-IDENTITY-CROSSWALK.md) now accounts for all 37 numbered CAND records, the legacy unnumbered Technology Enablement candidate identifier, and the separate C-01..C-12 coverage-gap sequence.
+
+The crosswalk traces 28 unique canonical targets through the numbered CAND universe (including CAND-006 as a merge into CAND-005), one legacy Technology Enablement admission, and eleven coverage-gap admissions. Together these explain the current 40-record canonical population. C-12 remains deferred and has no canonical target. Grouping, dissolved, non-capability, specialization and unresolved research records remain explicitly non-canonical.
+
+The matrix count discrepancy is historically reconciled: v0.3 at `3ea861f7328fbad552ddab518af1262d61042784` had 30 rows and a matching 29 demonstrated / 1 sector-bound summary; v0.4 at `beba0faf0feaef72fc02f3cf5618e68e1a3169f1` added CAND-037 as row 31 but did not refresh the summary. The current 31 row-level values are 30 demonstrated and 1 sector-bound. This is a historical arithmetic reconciliation only; no generality result is renewed.
+
+The normalization register is not fully internally reconciled. N-016, N-018 and N-019 contain candidate pointers that conflict with the numbered candidate register, while N-027 and N-030 cite N-018 where the grouping-parent decision is N-007. The crosswalk records these anomalies without rewriting source history. They require a separately governed correction before the normalization register can be treated as internally consistent.
+
+**WP-01 identity coverage:** mapped. **WP-01 normalization-reference integrity:** partially reconciled; four reference anomalies remain. **Final semantic dispositions:** 0/40.
