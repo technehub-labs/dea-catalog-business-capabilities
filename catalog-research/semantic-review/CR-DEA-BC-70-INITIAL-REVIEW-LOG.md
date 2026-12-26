@@ -238,3 +238,12 @@ The [Batch B Ten-Context Assessment](CR-DEA-BC-70-WP-02-BATCH-B-TEN-CONTEXT-ASSE
 New evidence-register records SRC-051–SRC-065 are added, including separate enterprise disclosures for Sage, Sainsbury, NatWest, Estée Lauder, Smith+Nephew, Unilever, UPS and Croda. SRC-047 remains one Government Legal Department source lineage even where it supports multiple capability claims.
 
 **Batch B context states:** 10/10 records; 100/100 cells assigned. **Batch B provisional syntheses:** 10/10. **WP-02 cumulative context assessments:** 20/40 records; 200/400 cells. **Historical grades renewed:** 0. **Final CR-70 dispositions:** 0/40. No canonical capability records, relationships, ECF coordinates, realizations, schemas, projections, versions or release tags changed.
+
+
+## 14. WP-02 Batch B merge verification and Batch C initial evidence scan — 2026-12-26
+
+PR #145 completed the Batch B ten-context assessment and merged at `fa775d5de964ccc84eb6857bd04e04c3625bb0f7`. The merge commit is the exact `main` head. All seven merge-commit check-runs and all seven post-merge push workflows completed successfully. Batch B covers records 11–20 and all 100 context cells, with ten provisional syntheses. The cumulative WP-02 context-assessment coverage is now 20/40 capabilities and 200/400 cells; final semantic dispositions remain 0/40.
+
+The [Batch C Initial Evidence Scan](CR-DEA-BC-70-WP-02-BATCH-C-EVIDENCE-SCAN.md) now covers records 21–30 and registers SRC-066–SRC-078. It provides bounded source leads and capability-specific evidence questions, but does not assign context-cell strengths or capability syntheses. Source limitations are explicit, including the distinction between fulfilment and the full order lifecycle, policy artefacts and policy-management ability, R&D and the full product-development lifecycle, cyber/information security and the wider canonical security scope, and normative compliance applicability versus empirical prevalence.
+
+**WP-02 position:** Batch A context assessments 10/10; Batch B context assessments 10/10; Batch C initial evidence scan 10/10; cumulative assessed context coverage 20/40 (200/400 cells); Batch C ten-context assessments 0/10; provisional syntheses 20/40; historical grades renewed 0; final CR-70 dispositions 0/40. Next: validate Batch C source claims and complete its ten-context assessment.
