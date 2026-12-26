@@ -64,7 +64,7 @@ The 30 historical source entries contain different source classes and retrieval 
 
 | Work package | Required activity | Completion evidence |
 |---|---|---|
-| WP-01 Identity crosswalk | Map every historical CAND row and every normalization decision to canonical IDs, including retired, merged, dissolved, deferred and admitted states; preserve one-to-many and no-match cases explicitly | Crosswalk completed for 37 numbered CAND rows, legacy Technology Enablement identifier and C-01..C-12; four normalization-reference anomalies remain under separate correction control |
+| WP-01 Identity crosswalk | Map every historical CAND row and every normalization decision to canonical IDs, including retired, merged, dissolved, deferred and admitted states; preserve one-to-many and no-match cases explicitly | Crosswalk completed for 37 numbered CAND rows, legacy Technology Enablement identifier and C-01..C-12; normalization-reference integrity corrected under CR-DEA-BC-72 |
 | WP-02 Generality refresh | Assess each of the 40 canonical capabilities against materially different enterprise types using claim-level source evidence; distinguish strong, moderate, sector-specific and not evidenced; retain unsupported/pending results | Current 40-row matrix, source-to-cell traceability and method note |
 | WP-03 Distinctness completion | Reconcile historic pair decisions, then complete the 780-pair population comparison using object focus, ability, scope, outcomes, boundaries and evidence; do not rely on object-name differences alone | 40-record pairwise register, 780 pair slots accounted for, explicit rationale for non-distinct/related/overlap/parent-child cases |
 | WP-04 Question reconciliation | Map all 37 Tranche 01–05 questions to WP-01–WP-03 and to record/relationship findings; deduplicate only where the underlying question and evidence obligation are genuinely identical | Question-to-work-package disposition ledger; unresolved questions retained |
@@ -108,7 +108,7 @@ The crosswalk traces 28 unique canonical targets through the numbered CAND unive
 
 The matrix count discrepancy is historically reconciled: v0.3 at `3ea861f7328fbad552ddab518af1262d61042784` had 30 rows and a matching 29 demonstrated / 1 sector-bound summary; v0.4 at `beba0faf0feaef72fc02f3cf5618e68e1a3169f1` added CAND-037 as row 31 but did not refresh the summary. The current 31 row-level values are 30 demonstrated and 1 sector-bound. This is a historical arithmetic reconciliation only; no generality result is renewed.
 
-The normalization register is not fully internally reconciled. N-016, N-018 and N-019 contain candidate pointers that conflict with the numbered candidate register, while N-027 and N-030 cite N-018 where the grouping-parent decision is N-007. The crosswalk records these anomalies without rewriting source history. They require a separately governed correction before the normalization register can be treated as internally consistent.
+At the PR-140 baseline, the normalization register was not fully internally reconciled: N-016, N-018 and N-019 contained candidate-pointer errors, while N-027 and N-030 cited N-018 instead of N-007 for the grouping-parent decision. These baseline findings were subsequently corrected under CR-DEA-BC-72; the historical CR-31 / INV-BC-31 references remain preserved with an erratum.
 
 **WP-01 identity coverage:** mapped. **WP-01 normalization-reference integrity:** partially reconciled; four reference anomalies remain. **Final semantic dispositions:** 0/40.
 
@@ -119,4 +119,9 @@ The detailed [CAND-to-canonical identity crosswalk](CR-DEA-BC-70-CANDIDATE-IDENT
 
 The generality-matrix summary discrepancy is reconciled against the v0.3 and v0.4 commits. The current file has 31 distinct rows and row-level values of 30 demonstrated / 1 sector-bound. The “29 of 30” summary is stale because the v0.4 addition of CAND-037 did not refresh the v0.3 summary block. Historical evidence grades are not renewed.
 
-The crosswalk also identifies three candidate-pointer mismatches (N-016, N-018, N-019) and two decision-reference mismatches (N-027, N-030 cite N-018 rather than N-007 for the CAND-004 grouping-parent decision). These remain open correction items. The crosswalk does not rewrite the historical normalization register.
+The crosswalk initially identified three candidate-pointer mismatches (N-016, N-018, N-019) and two decision-reference mismatches (N-027, N-030). These were corrected under CR-DEA-BC-72; the current normalization and candidate registers now use the authoritative references. The historical CR-31 and INV-BC-31 records remain preserved, with an erratum documenting their stale references.
+
+
+## 11. WP-01 reference-integrity correction
+
+CR-DEA-BC-72 corrects three candidate pointers (N-016 → CAND-001; N-018 → CAND-012; N-019 → CAND-003) and two decision references (N-027 and N-030 → N-007 for the CAND-004 grouping-parent disposition). The candidate register's corresponding provenance notes are corrected as well. The normalization decision count remains 29; no verdict, evidence grade, candidate classification or canonical record changes. Historical CR-DEA-BC-31 and INV-BC-31-v0.1 remain preserved, with their reference error recorded in the CR-72 erratum.

@@ -1,0 +1,61 @@
+id: INV-BC-72-v0.1
+cr: CR-DEA-BC-72
+date: '2026-12-26'
+author: Emmanuel A. Otchere
+trigger: CR-DEA-BC-70 WP-01 identity crosswalk identified normalization-reference integrity defects
+status: accepted
+scope: correct candidate and decision references in the current normalization and candidate research registers without changing substantive decisions
+baseline:
+  commit: 1ec605defa80da9089f7e2a980b7251cfeaa870e
+  pr: 141
+authoritative_candidate_identity:
+  CAND-001: Strategy
+  CAND-003: Enterprise Governance
+  CAND-004: Stakeholder Relationship Management
+  CAND-012: Operations
+authoritative_decision_identity:
+  N-007: CAND-004 reclassified as grouping_parent
+  N-016: Strategy renamed to Strategy Formulation
+  N-018: Operations renamed to Operations Management
+  N-019: Enterprise Governance retained
+corrections:
+  - location: catalog-research/normalization.yaml N-016
+    incorrect: CAND-027
+    corrected: CAND-001
+    basis: Candidate register CAND-001 is Strategy; CAND-027 is Facility Management.
+  - location: catalog-research/normalization.yaml N-018
+    incorrect: CAND-022
+    corrected: CAND-012
+    basis: Candidate register CAND-012 is Operations; CAND-022 is Legal Management.
+  - location: catalog-research/normalization.yaml N-019
+    incorrect: CAND-007
+    corrected: CAND-003
+    basis: Candidate register CAND-003 is Enterprise Governance; CAND-007 is Supplier Management.
+  - location: catalog-research/normalization.yaml N-027
+    incorrect: N-018
+    corrected: N-007
+    basis: N-007 is the CAND-004 grouping-parent decision; N-018 is the Operations rename.
+  - location: catalog-research/normalization.yaml N-030
+    incorrect: N-018
+    corrected: N-007
+    basis: N-007 is the CAND-004 grouping-parent decision; N-018 is the Operations rename.
+  - location: catalog-research/candidates.yaml CAND-004
+    incorrect: N-007/N-018
+    corrected: N-007
+    basis: N-007 alone records the grouping-parent disposition.
+  - location: catalog-research/candidates.yaml CAND-007 and CAND-008
+    incorrect: grouping_parent per N-018
+    corrected: grouping_parent per N-007
+    basis: Both candidates were children of CAND-004; the grouping-parent status was established by N-007.
+historical_records_preserved:
+  - change-requests/CR-DEA-BC-31.md
+  - catalog-research/recon/INV-BC-31-v0.1.yaml
+historical_erratum:
+  description: The preserved CR-31 and INV-BC-31-v0.1 artefacts attribute the CAND-004 grouping-parent decision to N-018. This is a historical reference error. The authoritative decision is N-007; N-018 is the Operations rename decision.
+invariants:
+  normalization_decision_count: 29
+  canonical_population: 40
+  final_semantic_dispositions: 0
+  candidate_semantics_changed: false
+  canonical_records_changed: false
+  substantive_decisions_changed: false

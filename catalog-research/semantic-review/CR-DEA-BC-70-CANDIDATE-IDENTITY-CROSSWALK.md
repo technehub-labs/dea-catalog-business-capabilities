@@ -103,12 +103,12 @@ The normalization register contains 29 decisions (N-001..N-032, with numbering g
 | N-004 | CAND-007, CAND-025 | Supplier Management; Sourcing and Procurement; distinct |
 | N-005 | CAND-005 | Customer Management; synonym/overlap decision |
 | N-006 | CAND-019 | Technology Management |
-| N-007, N-027, N-030 | CAND-004..008 family | Stakeholder Relationship Management remains grouping-only; CAND-005/006/007/008 dispositions preserved. N-027 and N-030 cite N-018 for the grouping-parent decision, but the actual grouping decision is N-007; reference discrepancy retained below. |
+| N-007, N-027, N-030 | CAND-004..008 family | Stakeholder Relationship Management remains grouping-only; CAND-005/006/007/008 dispositions preserved. N-027 and N-030 now cite N-007 for the grouping-parent decision under CR-DEA-BC-72. |
 | N-008 | CAND-011, CAND-012 | Value Delivery dissolved; Operations maps to Operations Management |
 | N-010..N-015 | CAND-021, CAND-014, CAND-029, CAND-022, CAND-023, CAND-024 | Regulation Management; Financial Resource Management; Idea Management; Legal Matter Management; Continuity Management; Security Management |
-| N-016 | Question names Strategy; `affected_entry` is Strategy Formulation | Canonical target is Strategy Formulation; the declared candidate pointer CAND-027 conflicts with candidates.yaml (CAND-027 is Facility Management). |
-| N-018 | Question names Operations; `affected_entry` is Operations Management | Canonical target is Operations Management; the declared candidate pointer CAND-022 conflicts with candidates.yaml (CAND-022 is Legal Management). |
-| N-019 | Question names Enterprise Governance; `affected_entry` is Enterprise Governance | Canonical target is Enterprise Governance; the declared candidate pointer CAND-007 conflicts with candidates.yaml (CAND-007 is Supplier Management). |
+| N-016 | Strategy (CAND-001) | Canonical target is Strategy Formulation; the prior CAND-027 pointer was corrected to CAND-001 under CR-DEA-BC-72. |
+| N-018 | Operations (CAND-012) | Canonical target is Operations Management; the prior CAND-022 pointer was corrected to CAND-012 under CR-DEA-BC-72. |
+| N-019 | Enterprise Governance (CAND-003) | Canonical target is Enterprise Governance; the prior CAND-007 pointer was corrected to CAND-003 under CR-DEA-BC-72. |
 | N-020 | CAND-025 | Sourcing and Procurement; Acquisition Cycle object clarification |
 | N-022 | CAND-018 | Insight Management |
 | N-023 | CAND-037 | Enterprise Performance Management admitted |
@@ -120,17 +120,17 @@ The normalization register contains 29 decisions (N-001..N-032, with numbering g
 
 ### 4.1 Normalization-reference integrity exceptions
 
-Three decision records contain a candidate pointer that does not agree with the numbered candidate register:
+Before CR-DEA-BC-72, three decision records contained a candidate pointer that did not agree with the numbered candidate register:
 
-| Decision | Candidate pointer in normalization | Candidate register identity | Decision text / `affected_entry` |
+| Decision | Prior candidate pointer (pre-CR-72) | Candidate register identity | Decision text / `affected_entry` |
 |---|---|---|---|
-| N-016 | CAND-027 | Facility Management | Strategy → Strategy Formulation; `affected_entry` is `capabilities:capability-strategy-formulation-sf7q2x` |
-| N-018 | CAND-022 | Legal Management | Operations → Operations Management; `affected_entry` is `capabilities:capability-operations-management-pm3w8k` |
-| N-019 | CAND-007 | Supplier Management | Enterprise Governance retained; `affected_entry` is `capabilities:capability-enterprise-governance-uas48u` |
+| N-016 | CAND-027 → CAND-001 | Strategy | Strategy → Strategy Formulation; `affected_entry` is `capabilities:capability-strategy-formulation-sf7q2x` |
+| N-018 | CAND-022 → CAND-012 | Operations | Operations → Operations Management; `affected_entry` is `capabilities:capability-operations-management-pm3w8k` |
+| N-019 | CAND-007 → CAND-003 | Enterprise Governance | Enterprise Governance retained; `affected_entry` is `capabilities:capability-enterprise-governance-uas48u` |
 
-Two later decisions (N-027 and N-030) cite N-018 as the source for CAND-004's grouping-parent status, but CAND-004's grouping-parent decision is N-007. N-018 is the Operations rename decision. This is a separate decision-to-decision reference discrepancy.
+Before CR-DEA-BC-72, N-027 and N-030 cited N-018 as the source for CAND-004's grouping-parent status. The authoritative decision is N-007; N-018 is the Operations rename decision. CR-72 corrected both current-register references.
 
-The crosswalk uses the explicit subject and `affected_entry` to identify the intended canonical record where those fields agree, but it does **not** rewrite the candidate pointers or the N-027/N-030 references. These four reference anomalies require source-history review and a separately scoped correction decision before the normalization register can be considered internally reconciled.
+The reference defects were corrected under CR-DEA-BC-72. N-016 now points to CAND-001 (Strategy), N-018 to CAND-012 (Operations), and N-019 to CAND-003 (Enterprise Governance). N-027 and N-030 now cite N-007 for CAND-004's grouping-parent decision. The corrected current research registers preserve the original decision outcomes and decision count. The historical CR-DEA-BC-31 and INV-BC-31-v0.1 artefacts remain immutable; erratum `INV-BC-72-v0.1.yaml` records their erroneous N-018 references and the authoritative correction.
 
 ## 5. Generality-matrix count discrepancy — reconciled historically
 
@@ -157,6 +157,6 @@ The “29 of 30” statement is the v0.3 summary carried forward unchanged after
 
 **WP-01 identity coverage:** the 37 numbered CAND records, the legacy Technology Enablement identifier, and C-01..C-12 have been crosswalked to explicit canonical targets or non-canonical dispositions. The historical matrix count has been reconciled against its v0.3/v0.4 history.
 
-**WP-01 normalization-register integrity:** partially reconciled. Three candidate-pointer mismatches and two decision-to-decision reference mismatches (four anomalous references across the decision records) remain documented and require a governed correction decision. No source history has been rewritten.
+**WP-01 normalization-register integrity:** corrected under CR-DEA-BC-72. The three candidate pointers and two grouping-decision references now resolve to their authoritative candidate/decision identities. Historical CR-DEA-BC-31 and INV-BC-31-v0.1 are preserved; their erroneous references are documented by the CR-72 erratum.
 
 **No semantic disposition:** this crosswalk does not assign any of the 40 current capabilities a CR-70 final semantic disposition.

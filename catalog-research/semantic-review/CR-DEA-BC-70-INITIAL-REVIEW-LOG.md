@@ -190,6 +190,11 @@ The crosswalk maps the 37 numbered CAND records, the legacy unnumbered Technolog
 
 The generality-matrix discrepancy is reconciled against source history. v0.3 contained 30 rows with 29 demonstrated and one sector-bound; v0.4 added CAND-037 as row 31 without refreshing the summary. Current row-level values are 30 demonstrated and one sector-bound. This historical calculation does not renew evidence grades or establish current generality for the 40-record population.
 
-The normalization register has four cross-reference anomalies: three mismatched candidate pointers (N-016, N-018, N-019) and two later references to the wrong decision ID (N-027, N-030 cite N-018 instead of N-007 for the grouping-parent decision). These are preserved as unresolved correction items; no source history was rewritten.
+At the time of this initial log entry, the normalization register had three mismatched candidate pointers (N-016, N-018, N-019) and two incorrect grouping-parent references (N-027, N-030). CR-DEA-BC-72 subsequently corrected the current registers and preserved the historical CR-31 / INV-BC-31 references in an erratum.
 
-**WP-01 identity coverage:** mapped. **Normalization-reference integrity:** partially reconciled; four reference anomalies remain. **Record-content reviews:** 40/40. **Final semantic dispositions:** 0/40.
+**WP-01 identity coverage:** mapped. **WP-01 normalization-reference integrity:** corrected under CR-DEA-BC-72. **Record-content reviews:** 40/40. **Final semantic dispositions:** 0/40.
+
+
+## 16. WP-01 reference-integrity correction — 2026-12-26
+
+CR-DEA-BC-72 corrects the three mismatched candidate pointers in N-016/N-018/N-019 and the two grouping-parent decision references in N-027/N-030. The authoritative references are CAND-001, CAND-012, CAND-003 and N-007 respectively. Candidate-register provenance notes for CAND-004, CAND-007 and CAND-008 are aligned to N-007. The normalization register remains at 29 decisions; its revision advances to 0.13.0, and the candidate register advances to 0.5.6. This is reference-only: substantive decisions, candidate classifications and canonical records are unchanged. Historical CR-31 and INV-BC-31-v0.1 are retained with a separate erratum.

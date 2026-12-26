@@ -84,3 +84,8 @@ A missing relationship or unpopulated realization field is not automatically a d
 ## 8. Execution method
 
 Review the live main state and upstream evidence before making findings. Preserve a revision-stamped evidence trail. Record no-change outcomes as deliberately as corrective findings. Where a finding requires a change, submit it for governance approval as a separate CR or an explicitly authorized implementation tranche. Do not treat automated conformance as a substitute for semantic review.
+
+
+## 9. WP-01 reference-integrity correction
+
+CR-DEA-BC-72 has been accepted to correct the candidate and decision references identified by the identity crosswalk. It changes no substantive normalization outcome and no canonical record. The next CR-70 work package is the current-population enterprise-generality evidence refresh; it must not inherit the candidate-era generality ratings as current conclusions.
