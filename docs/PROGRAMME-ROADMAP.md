@@ -116,7 +116,7 @@ This roadmap is maintained through governed repository changes. Update status on
 
 The [CAND-to-canonical identity crosswalk](../catalog-research/semantic-review/CR-DEA-BC-70-CANDIDATE-IDENTITY-CROSSWALK.md) maps all 37 numbered CAND records, the legacy Technology Enablement candidate identifier and the separate C-01..C-12 coverage-gap sequence. This accounts for the 40 canonical records without name-based inference. The generality-matrix 31-versus-30 discrepancy is reconciled against v0.3/v0.4 history: CAND-037 was added as row 31 while the prior summary remained unchanged; current row-level values are 30 demonstrated and one sector-bound.
 
-The normalization register has three candidate-pointer mismatches (N-016, N-018, N-019) and two decision-reference mismatches (N-027, N-030 cite N-018 rather than N-007 for the grouping-parent decision). These four anomalies are not corrected by the crosswalk; they require a separate, evidence-backed correction scope. WP-01 identity coverage is mapped, while normalization-reference integrity remains partially reconciled. No semantic disposition or canonical mutation is authorized by this note.
+At the initial crosswalk stage, three candidate-pointer mismatches (N-016, N-018, N-019) and two decision-reference mismatches (N-027, N-030) were identified. That interim finding was superseded by CR-DEA-BC-72, which corrects the current research registers and records an erratum while preserving the historical CR-31 and INV-BC-31 artefacts. WP-01 identity and reference-integrity work is now complete. No semantic disposition or canonical mutation is authorized by this note.
 
 
 ### WP-01 reference-integrity correction — 2026-12-26
