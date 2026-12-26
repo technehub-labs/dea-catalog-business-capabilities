@@ -1,4 +1,4 @@
-register_version: 0.9.0
+register_version: 0.10.0
 cr: "CR-DEA-BC-02 + CR-DEA-BC-13 (track A/B/C evidence stubs) + CR-DEA-BC-18 (Track A evidence seed) +\
   \ CR-DEA-BC-14 (Track A admission; CAND-036 admitted) + CR-DEA-BC-19 (Track B evidence seed; TER-EPM-001\
   \ evidence-pending \u2192 evidence-seeded; CAND-037 E1 \u2192 E3) + CR-DEA-BC-21 (Analytics and Intelligence recon; SRC-023/024/025 added; G11 added; recommendation V-A Insight Management)"
@@ -775,6 +775,158 @@ sources:
       vocabulary. No distinct citizen-relationship capability is posited.'
     supports:
     - CAND-006 unification into CAND-005 (Customer Management)
+
+- id: SRC-029
+  name: APQC Process Classification Framework (PCF), Cross-Industry v8.0
+  class: cross-industry-process
+  reference: https://www.apqc.org/process-frameworks
+  retrieved: 2026-12-26
+  retrieval: direct (public APQC framework page; cross-industry scope and version 8.0 identified)
+  observations:
+  - observation: 'APQC describes the Cross-Industry PCF as a process taxonomy for organizations across industries, used for internal and external performance comparison; it is customizable and explicitly does not imply that every listed process exists in every organization.'
+    supports:
+    - CR-DEA-BC-70 WP-02 cross-industry context baseline
+    - capabilities:capability-asset-management-judtwr
+    - capabilities:capability-billing-and-revenue-management-k7mwq2
+    - capabilities:capability-customer-management-f3n8wb
+    - capabilities:capability-continuity-management-v3rn6u
+    - capabilities:capability-enterprise-performance-management-5fxren
+    - capabilities:capability-facility-management-tx73hb
+    - capabilities:capability-financial-resource-management-cd3c7c
+    implication: 'Cross-industry process recurrence can corroborate recurring enterprise work, but the PCF remains a process taxonomy and its own applicability note prohibits treating every element as universal.'
+- id: SRC-030
+  name: ISO 55001:2024 Asset management systems — Requirements
+  class: standards-body
+  reference: https://www.iso.org/standard/55001
+  retrieved: 2026-12-26
+  retrieval: direct (official ISO standard page and published scope/abstract)
+  observations:
+  - observation: 'The 2024 edition specifies requirements for an asset management system; the official ISO page states it is suitable for organizations relying on assets, including manufacturing, utilities, transportation and public service.'
+    supports:
+    - capabilities:capability-asset-management-judtwr
+    implication: 'Supports a cross-sector asset-stewardship proposition, while the standard concerns a management system and does not itself establish that every organization requires the same asset scope or operating intensity.'
+- id: SRC-031
+  name: The IIA 2024 Global Internal Audit Standards
+  class: professional-body
+  reference: https://www.theiia.org/en/standards/2024-standards/global-internal-audit-standards/
+  retrieved: 2026-12-26
+  retrieval: direct (official IIA standards page)
+  observations:
+  - observation: 'The IIA states that the 2024 Global Internal Audit Standards guide worldwide professional practice and are a mandatory component of the IPPF; internal audit functions are expected to conform.'
+    supports:
+    - capabilities:capability-audit-and-assurance-management-n7qv25
+    implication: 'Confirms a globally standardized internal-audit discipline and its governance, management and service activities; it does not establish that every enterprise maintains an internal audit function or that all assurance is internal audit.'
+- id: SRC-032
+  name: APQC Cross-Industry PCF v8.0 — Invoice Customer process scope
+  class: cross-industry-process
+  reference: https://www.apqc.org/resources/benchmarking/open-standards-benchmarking/measures/cycle-time-days-perform-process-invoice
+  retrieved: 2026-12-26
+  retrieval: direct (public APQC measure page; detailed process scope visible; benchmark access restricted)
+  observations:
+  - observation: 'The Cross-Industry PCF v8.0 scope for invoice customer includes customer/product master files, generating and transmitting billing data, posting receivable entries and resolving customer billing inquiries; the page reports a 403-company sample for the cycle-time measure.'
+    supports:
+    - capabilities:capability-billing-and-revenue-management-k7mwq2
+    - capabilities:capability-customer-management-f3n8wb
+    implication: 'Directly supports recurrence of customer invoicing and receivables work in a cross-industry benchmark population. It is an APQC source lineage shared with SRC-029, not an independent corroborating publisher; the commercial/customer-transaction scope does not establish applicability to every public or non-profit enterprise.'
+- id: SRC-033
+  name: ISO/TS 10020:2022 Organizational change management — Processes
+  class: standards-body
+  reference: https://www.iso.org/standard/82213.html
+  retrieved: 2026-12-26
+  retrieval: direct (official ISO technical specification page and abstract)
+  observations:
+  - observation: 'ISO/TS 10020:2022 specifies generic processes to govern, manage and implement organizational change for organizations, projects or smaller activities; it applies to change sponsors, agents, team members and project managers.'
+    supports:
+    - capabilities:capability-change-management-hukdeq
+    implication: 'Supports organizational change management as a reusable process discipline across organizational settings; the abstract alone does not establish its prevalence in every enterprise context.'
+- id: SRC-034
+  name: ISO 22301:2019 Business continuity management systems — Requirements
+  class: standards-body
+  reference: https://www.iso.org/standard/22301
+  retrieved: 2026-12-26
+  retrieval: direct (official ISO standard page and scope; 2019 published edition distinguished from the 2026 committee draft)
+  observations:
+  - observation: 'ISO 22301:2019 specifies requirements to establish, operate, maintain and improve a business continuity management system; ISO describes it as applicable to organizations of all sizes seeking continuity and recovery capability.'
+    supports:
+    - capabilities:capability-continuity-management-v3rn6u
+    implication: 'Supports broad applicability of continuity management; sector-specific resilience regimes remain specializations. The 2026 committee draft is under development and is not substituted for the published 2019 edition.'
+- id: SRC-035
+  name: ISO 37000:2021 Governance of organizations — Guidance
+  class: standards-body
+  reference: https://www.iso.org/standard/65036.html
+  retrieved: 2026-12-26
+  retrieval: direct (official ISO standard page and abstract; confirmed current in 2026)
+  observations:
+  - observation: 'ISO 37000:2021 gives guidance to governing bodies and governing groups on fulfilling organizational purpose and states that it applies to all organizations regardless of type, size, location, structure or purpose; the page records that it was reviewed and confirmed in 2026.'
+    supports:
+    - capabilities:capability-enterprise-governance-uas48u
+    implication: 'Provides direct, broad-scope standards evidence for enterprise governance as a general organizational ability; governance instruments and accountability arrangements still vary by context.'
+- id: SRC-036
+  name: OECD Government at a Glance 2025 — Performance budgeting
+  class: government-guidance
+  reference: https://www.oecd.org/en/publications/2025/06/government-at-a-glance-2025_70e14c6c/full-report/performance-budgeting_eb0a21ea.html
+  retrieved: 2026-12-26
+  retrieval: direct (official OECD 2025 report chapter; survey methodology and scope visible)
+  observations:
+  - observation: 'The 2025 report states that 28 of 33 responding OECD countries used some form of performance budgeting in 2023; the measure concerns central/federal government practices and links performance information to resource prioritization, accountability and public-service delivery.'
+    supports:
+    - capabilities:capability-enterprise-performance-management-5fxren
+    implication: 'Provides current public-sector evidence for performance measurement and management, but performance budgeting is a government-specific instrument and does not alone validate the full enterprise-wide EPM definition across private and non-profit contexts.'
+- id: SRC-037
+  name: ISO 41001:2018 Facility management systems — Requirements
+  class: standards-body
+  reference: https://www.iso.org/standard/68021.html
+  retrieved: 2026-12-26
+  retrieval: direct (official ISO standard page and abstract)
+  observations:
+  - observation: 'ISO 41001:2018 specifies requirements for a facility management system and states that it is non-sector-specific and applicable to public- or private-sector organizations regardless of type, size, nature or geographical location.'
+    supports:
+    - capabilities:capability-facility-management-tx73hb
+    implication: 'Provides broad applicability evidence for the ability to provide and operate physical places; it does not imply that every enterprise owns or operates facilities in the same way, including where provision is sourced.'
+- id: SRC-038
+  name: HM Treasury Managing Public Money (April 2026 edition)
+  class: government-guidance
+  reference: https://www.gov.uk/government/publications/managing-public-money
+  retrieved: 2026-12-26
+  retrieval: direct (official GOV.UK publication page and April 2026 PDF; Annex 4.1 and Chapter 1 inspected)
+  observations:
+  - observation: 'The April 2026 guidance sets out the management of public funds; Annex 4.1 describes finance leadership, financial position and performance, resource allocation, financial strategy, probity and value for money across central-government organizations.'
+    supports:
+    - capabilities:capability-financial-resource-management-cd3c7c
+    implication: 'Directly supports the financial-resource stewardship and operating-cycle work in UK central government; the scope is public-sector-specific and must not be generalized to private or charitable organizations without separate evidence.'
+- id: SRC-039
+  name: Charity Commission — Internal financial controls for charities
+  class: government-guidance
+  reference: https://www.gov.uk/government/publications/internal-financial-controls-for-charities-cc8/internal-financial-controls-for-charities
+  retrieved: 2026-12-26
+  retrieval: direct (official GOV.UK guidance; updated 2024-11-27)
+  observations:
+  - observation: 'The Charity Commission guidance states that trustees are responsible for suitable financial controls, protecting money and property, informed financial decisions, risk management, accounting records and timely financial reporting.'
+    supports:
+    - capabilities:capability-financial-resource-management-cd3c7c
+    implication: 'Provides non-profit/charity context evidence for financial-resource management; it is specific to charities in England and Wales and is not an independent source from other Charity Commission publications.'
+- id: SRC-040
+  name: ISO 10002:2018 Customer satisfaction — Guidelines for complaints handling in organizations
+  class: standards-body
+  reference: https://www.iso.org/standard/10002
+  retrieved: 2026-12-26
+  retrieval: direct (official ISO standard page and abstract; confirmed current in 2023)
+  observations:
+  - observation: 'ISO 10002:2018 gives guidance for complaints handling and states that it is intended for any organization regardless of type or size and for organizations in all sectors.'
+    supports:
+    - capabilities:capability-customer-management-f3n8wb
+    implication: 'Supports a customer-facing relationship-management component through feedback and complaint handling; it does not independently establish the full relationship lifecycle in the canonical Customer Management definition.'
+- id: SRC-041
+  name: CMI National Occupational Standard CMIML702 — Plan and implement change
+  class: professional-body
+  reference: https://www.ukstandards.org.uk/en/nos-finder/CMIML702/plan-and-implement-change
+  retrieved: 2026-12-26
+  retrieval: direct (UK National Occupational Standards public record; approved 2026)
+  observations:
+  - observation: 'The 2026 standard describes planning and implementing change in ways proportionate to organizational priorities and states that it applies to managers and leaders at all levels across all sectors.'
+    supports:
+    - capabilities:capability-change-management-hukdeq
+    implication: 'Provides a second issuing-body perspective on cross-sector change practice; it is an occupational standard for managers and leaders, not an enterprise-level prevalence survey.'
 
 register_gaps:
 - id: G11
