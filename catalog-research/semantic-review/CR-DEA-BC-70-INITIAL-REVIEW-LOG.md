@@ -207,3 +207,12 @@ PR #142 merged CR-DEA-BC-72 at `d31847b37a12b0b912fff5979cf0a13f04fc3805`; the m
 The [WP-02 enterprise-generality refresh protocol](CR-DEA-BC-70-WP-02-GENERALITY-REFRESH-PROTOCOL.md) is now established. It requires claim-level evidence tied to canonical identity, a precise generality proposition, source locator/version/retrieval mode, context, independence group, freshness and limitations. It retains the historical ten context lenses for continuity but records their overlap and heterogeneity; it does not use the prior seven-of-ten rule as a current decision shortcut. Context cells distinguish strong, moderate, sector-specific, not-evidenced and pending, with explicit safeguards against treating absence of evidence as evidence of absence.
 
 **WP-02 protocol:** established. **Capability syntheses:** 0/40. **Claim-level evidence coverage:** 0/40. **Final CR-70 semantic dispositions:** 0/40. Next: Batch A, records 1–10, with source collection and claim-level validation. No canonical records or relationships were changed.
+
+
+## 18. WP-02 Batch A initial evidence scan — 2026-12-26
+
+The [Batch A evidence scan](CR-DEA-BC-70-WP-02-BATCH-A-EVIDENCE-SCAN.md) records preliminary public-source observations for records 1–10: Asset Management, Audit and Assurance Management, Billing and Revenue Management, Change Management, Continuity Management, Customer Management, Enterprise Governance, Enterprise Performance Management, Facility Management and Financial Resource Management. SRC-029–SRC-041 have been registered in the evidence register with direct URLs, retrieval modes, observations, supported canonical IDs and bounded implications.
+
+The scan deliberately does not convert standards applicability statements into prevalence claims, does not treat APQC process taxonomy as a capability model, and records source-lineage dependencies. It flags unresolved breadth for Audit and Assurance Management, Billing and Revenue Management, Customer Management and Enterprise Performance Management. Financial Resource Management has initial public, charity and cross-industry process evidence; this remains subject to context-cell validation.
+
+**Batch A initial source scan:** 10/10. **Complete context assessments:** 0/10. **WP-02 syntheses:** 0/10. **Historical grades renewed:** 0. **Final CR-70 dispositions:** 0/40. No canonical records or relationships changed.
