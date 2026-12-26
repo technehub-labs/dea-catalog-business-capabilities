@@ -100,7 +100,7 @@ The proposition concerns planning, recording, controlling and reporting financia
 ## 6. Batch A completion status
 
 - Ten-context states recorded: **10/10 capabilities (100/100 cells assigned a state)**.
-- Capability syntheses: **10/10 provisional WP-02 syntheses** (six partial, three unresolved, one partial leaning broad; see individual text for nuance).
+- Capability syntheses: **10/10 provisional WP-02 syntheses** (seven partial, three unresolved; Asset Management is partial with a broad-applicability hypothesis).
 - Explicit unresolved/pending cells retained; no absence inference.
 - Four focus questions updated with evidence and remaining work.
 - Historical evidence grades renewed: **0**.
