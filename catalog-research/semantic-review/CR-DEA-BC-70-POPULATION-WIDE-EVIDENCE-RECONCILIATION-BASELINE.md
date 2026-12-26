@@ -120,3 +120,8 @@ The detailed [CAND-to-canonical identity crosswalk](CR-DEA-BC-70-CANDIDATE-IDENT
 The generality-matrix summary discrepancy is reconciled against the v0.3 and v0.4 commits. The current file has 31 distinct rows and row-level values of 30 demonstrated / 1 sector-bound. The “29 of 30” summary is stale because the v0.4 addition of CAND-037 did not refresh the v0.3 summary block. Historical evidence grades are not renewed.
 
 The crosswalk also identifies three candidate-pointer mismatches (N-016, N-018, N-019) and two decision-reference mismatches (N-027, N-030 cite N-018 rather than N-007 for the CAND-004 grouping-parent decision). These remain open correction items. The crosswalk does not rewrite the historical normalization register.
+
+
+## 11. WP-01 reference-integrity correction
+
+CR-DEA-BC-72 corrects three candidate pointers (N-016 → CAND-001; N-018 → CAND-012; N-019 → CAND-003) and two decision references (N-027 and N-030 → N-007 for the CAND-004 grouping-parent disposition). The candidate register's corresponding provenance notes are corrected as well. The normalization decision count remains 29; no verdict, evidence grade, candidate classification or canonical record changes. Historical CR-DEA-BC-31 and INV-BC-31-v0.1 remain preserved, with their reference error recorded in the CR-72 erratum.
