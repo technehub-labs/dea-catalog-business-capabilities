@@ -1024,6 +1024,18 @@ sources:
     - capabilities:capability-incident-and-problem-management-c2wk96
   implication: 'Use only as a low-strength discovery lead for IT/service-management scope. Obtain official or independently authoritative text and non-IT enterprise examples before generalizing.'
 
+- id: SRC-050
+  name: Metro Bank Holdings PLC Annual Report and Accounts 2025
+  class: enterprise-disclosure
+  reference: https://www.metrobankonline.co.uk/globalassets/documents/investor_documents/metro-bank---annual-report-2025.pdf
+  retrieved: 2026-12-26
+  retrieval: direct (public annual-report PDF; audit committee and internal audit sections inspected)
+  observations:
+  - observation: 'The report describes an independent, risk-based internal audit function with direct Board reporting, unrestricted access, audit-plan oversight, effectiveness assessment and follow-up of audit findings.'
+    supports:
+    - capabilities:capability-audit-and-assurance-management-n7qv25
+  implication: 'Direct enterprise observation in financial services. This is one UK bank group and does not establish prevalence across the financial-services sector.'
+
 register_gaps:
 - id: G11
   gap: 'CR-DEA-BC-21 recon results: BC-09 advisory set bare-noun entries are now fully addressed
