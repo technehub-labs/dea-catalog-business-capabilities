@@ -1,8 +1,8 @@
-register_version: 0.11.0
+register_version: 0.12.0
 cr: "CR-DEA-BC-02 + CR-DEA-BC-13 (track A/B/C evidence stubs) + CR-DEA-BC-18 (Track A evidence seed) +\
   \ CR-DEA-BC-14 (Track A admission; CAND-036 admitted) + CR-DEA-BC-19 (Track B evidence seed; TER-EPM-001\
   \ evidence-pending \u2192 evidence-seeded; CAND-037 E1 \u2192 E3) + CR-DEA-BC-21 (Analytics and Intelligence recon; SRC-023/024/025 added; G11 added; recommendation V-A Insight Management)"
-compiled: "2026-09-11 (v0.7: Track B evidence seeded under CR-DEA-BC-19; TER-EPM-001 status evidence-seeded;\
+compiled: "2026-12-26 (v0.12.0: CR-DEA-BC-70 WP-02 Batch C initial evidence scan; SRC-066–SRC-078 added)"
   \ CAND-037 E1 \u2192 E3 confirmed across SRC-020/021/022 three-source convergence); 2026-09-30 (v0.8: CR-DEA-BC-21 recon: SRC-023 (APQC PCF 7.4; cross-industry-process class), SRC-024 (Forrester Wave Enterprise Insight Platforms; BIZBOK v14; business-architecture class), SRC-025 (DMBOK 2nd ed.; OMG DMN; IIBA BABOK v3; standards-body class) added; G11 (BC-21 recon closure) appended; three-source convergence on insight noun-of-product supports V-A Insight Management); 2026-10-12 (v0.9: CR-DEA-BC-23 EPM admission; TER-EPM-001 evidence-seeded -> admitted; CAND-037 E3 confirmed at admission; cell strategy-direction x operate populated; 29th first-order canonical capability; direction loop closed per BC-SR-A001 §16)"
 compiled_by: Emmanuel A. Otchere
 status: active; Track A closed under CR-DEA-BC-14 (admission 2026-09-11); Track B admitted under
