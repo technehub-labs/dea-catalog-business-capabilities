@@ -198,3 +198,12 @@ At the time of this initial log entry, the normalization register had three mism
 ## 16. WP-01 reference-integrity correction — 2026-12-26
 
 CR-DEA-BC-72 corrects the three mismatched candidate pointers in N-016/N-018/N-019 and the two grouping-parent decision references in N-027/N-030. The authoritative references are CAND-001, CAND-012, CAND-003 and N-007 respectively. Candidate-register provenance notes for CAND-004, CAND-007 and CAND-008 are aligned to N-007. The normalization register remains at 29 decisions; its revision advances to 0.13.0, and the candidate register advances to 0.5.6. This is reference-only: substantive decisions, candidate classifications and canonical records are unchanged. Historical CR-31 and INV-BC-31-v0.1 are retained with a separate erratum.
+
+
+## 17. WP-02 enterprise-generality refresh protocol — 2026-12-26
+
+PR #142 merged CR-DEA-BC-72 at `d31847b37a12b0b912fff5979cf0a13f04fc3805`; the merge commit is the verified `main` baseline, with all seven merge-commit checks and seven post-merge push workflows successful. WP-01 identity crosswalk and normalization-reference correction are complete.
+
+The [WP-02 enterprise-generality refresh protocol](CR-DEA-BC-70-WP-02-GENERALITY-REFRESH-PROTOCOL.md) is now established. It requires claim-level evidence tied to canonical identity, a precise generality proposition, source locator/version/retrieval mode, context, independence group, freshness and limitations. It retains the historical ten context lenses for continuity but records their overlap and heterogeneity; it does not use the prior seven-of-ten rule as a current decision shortcut. Context cells distinguish strong, moderate, sector-specific, not-evidenced and pending, with explicit safeguards against treating absence of evidence as evidence of absence.
+
+**WP-02 protocol:** established. **Capability syntheses:** 0/40. **Claim-level evidence coverage:** 0/40. **Final CR-70 semantic dispositions:** 0/40. Next: Batch A, records 1–10, with source collection and claim-level validation. No canonical records or relationships were changed.
