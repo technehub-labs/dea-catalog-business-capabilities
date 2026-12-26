@@ -1,6 +1,6 @@
 # Business Capability Catalogue Programme Roadmap
 
-**Status:** Active roadmap; 40/40 record-content reviews complete; population-wide evidence reconciliation active; CAND identity coverage mapped; normalization-reference integrity corrected under CR-DEA-BC-72; record-level semantic dispositions remain pending  
+**Status:** Active roadmap; 40/40 record-content reviews complete; WP-01 identity/reference integrity complete; WP-02 protocol established; Batch A initial evidence scan recorded (10/40), context assessments and syntheses pending; record-level semantic dispositions remain pending  
 **Baseline:** 40 canonical Business Capabilities; 3 preserved, closed investigation subtrees; 0 retired records  
 **Roadmap established:** 2026-12-24  
 **Current allocation:** OpenDEAM v0.9.3, projected and validated under CR-DEA-BC-71  
@@ -104,7 +104,7 @@ Each phase follows: inspect live source state → define/approve CR scope → as
 
 | Phase | Governing control | Status | Next action |
 |---|---|---|---|
-| 1. Canonical semantic review | CR-DEA-BC-70 | Content review complete 40/40; evidence baseline identifies historical matrix 31 candidate rows (count discrepancy reconciled), distinctness 27 candidates / 351 pairs, 30 sources and 29 normalization decisions; CAND identity coverage mapped; normalization-reference defects corrected under CR-DEA-BC-72; 37 questions; 0/40 dispositions | Refresh current-population generality evidence for 40 records; complete 780-pair distinctness review; reconcile 37 tranche questions; validate relationship assertions and constrained realizations |
+| 1. Canonical semantic review | CR-DEA-BC-70 | Content review complete 40/40; WP-01 identity crosswalk and CR-72 reference-integrity correction complete; WP-02 protocol established against verified main `d31847b37a12b0b912fff5979cf0a13f04fc3805`; Batch A initial source scan 10/40; context assessments 0/40; syntheses 0/40; 37 questions; 0/40 final dispositions | Complete Batch A ten-context assessment and capability syntheses; then proceed through Batches B–D, complete the 780-pair distinctness review, reconcile 37 questions, and validate relationship assertions and constrained realizations |
 | 2. Cross-catalogue relationship reconciliation | To be scoped after Phase 1 | Planned | Derive scope from Phase 1 findings and live upstream contracts |
 | 3. ECF and conformance reassessment | To be scoped after Phases 1–2 | Planned | Define revision-specific assessment and evidence set |
 | 4. Release readiness and publication | CR-DEA-BC-52 | Planned | Fresh readiness assessment and explicit authorization |
@@ -122,3 +122,10 @@ At the initial crosswalk stage, three candidate-pointer mismatches (N-016, N-018
 ### WP-01 reference-integrity correction — 2026-12-26
 
 CR-DEA-BC-72 corrects the three candidate pointers in N-016/N-018/N-019, the two grouping-parent decision references in N-027/N-030, and the corresponding candidate-register provenance notes. The authoritative references are CAND-001, CAND-012, CAND-003 and N-007. The normalization register remains at 29 decisions; no semantic outcome or canonical record changes. Historical CR-31 and INV-BC-31-v0.1 remain intact and are reconciled by a separate erratum. WP-01 identity and reference-integrity work is complete; next is WP-02, a fresh enterprise-generality evidence assessment for all 40 canonical capabilities.
+
+
+### WP-02 Batch A initial evidence scan — 2026-12-26
+
+The first evidence scan covers assessment-register records 1–10 and is recorded in [WP-02 Batch A Evidence Scan](../catalog-research/semantic-review/CR-DEA-BC-70-WP-02-BATCH-A-EVIDENCE-SCAN.md). Thirteen public source records (SRC-029–SRC-041) have been added to the evidence register. The scan distinguishes direct scope statements from enterprise-context examples and records publisher/source-lineage dependencies.
+
+Batch A has 10/10 records with at least one bounded source observation, but 0/10 complete ten-lens context assessments and 0/10 capability-level WP-02 syntheses. No historical evidence grade has been renewed and no final CR-70 disposition assigned. Next action is to complete context-specific evidence and counter-evidence for Batch A before moving to Batch B.
