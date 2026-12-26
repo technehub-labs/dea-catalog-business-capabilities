@@ -108,7 +108,7 @@ The crosswalk traces 28 unique canonical targets through the numbered CAND unive
 
 The matrix count discrepancy is historically reconciled: v0.3 at `3ea861f7328fbad552ddab518af1262d61042784` had 30 rows and a matching 29 demonstrated / 1 sector-bound summary; v0.4 at `beba0faf0feaef72fc02f3cf5618e68e1a3169f1` added CAND-037 as row 31 but did not refresh the summary. The current 31 row-level values are 30 demonstrated and 1 sector-bound. This is a historical arithmetic reconciliation only; no generality result is renewed.
 
-The normalization register is not fully internally reconciled. N-016, N-018 and N-019 contain candidate pointers that conflict with the numbered candidate register, while N-027 and N-030 cite N-018 where the grouping-parent decision is N-007. The crosswalk records these anomalies without rewriting source history. They require a separately governed correction before the normalization register can be treated as internally consistent.
+At the PR-140 baseline, the normalization register was not fully internally reconciled: N-016, N-018 and N-019 contained candidate-pointer errors, while N-027 and N-030 cited N-018 instead of N-007 for the grouping-parent decision. These baseline findings were subsequently corrected under CR-DEA-BC-72; the historical CR-31 / INV-BC-31 references remain preserved with an erratum.
 
 **WP-01 identity coverage:** mapped. **WP-01 normalization-reference integrity:** partially reconciled; four reference anomalies remain. **Final semantic dispositions:** 0/40.
 
