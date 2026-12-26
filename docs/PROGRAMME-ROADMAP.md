@@ -1,6 +1,6 @@
 # Business Capability Catalogue Programme Roadmap
 
-**Status:** Active roadmap; 40/40 content reviews complete; WP-01 identity/reference integrity complete; WP-02 Batch A and Batch B context assessments complete (20/40); record-level semantic dispositions remain pending  
+**Status:** Active roadmap; 40/40 content reviews complete; WP-01 identity/reference integrity complete; WP-02 Batch A and Batch B context assessments complete (20/40); Batch C initial evidence scan prepared; record-level semantic dispositions remain pending  
 **Baseline:** 40 canonical Business Capabilities; 3 preserved, closed investigation subtrees; 0 retired records  
 **Roadmap established:** 2026-12-24  
 **Current allocation:** OpenDEAM v0.9.3, projected and validated under CR-DEA-BC-71  
@@ -104,7 +104,7 @@ Each phase follows: inspect live source state → define/approve CR scope → as
 
 | Phase | Governing control | Status | Next action |
 |---|---|---|---|
-| 1. Canonical semantic review | CR-DEA-BC-70 | Content review complete 40/40; WP-01 identity crosswalk and CR-72 reference-integrity correction complete; WP-02 protocol established against verified main `d31847b37a12b0b912fff5979cf0a13f04fc3805`; Batch A and Batch B ten-context assessments 20/40 (200/200 cells); provisional syntheses 20/40; 37 questions; 0/40 final dispositions | Complete Batch B ten-context assessment and capability syntheses; then proceed through Batches C–D, complete the 780-pair distinctness review, reconcile 37 questions, and validate relationship assertions and constrained realizations |
+| 1. Canonical semantic review | CR-DEA-BC-70 | Content review complete 40/40; WP-01 identity crosswalk and CR-72 reference-integrity correction complete; WP-02 protocol established against verified main `d31847b37a12b0b912fff5979cf0a13f04fc3805`; Batch A and Batch B ten-context assessments 20/40 (200/400 cells); provisional syntheses 20/40; 37 questions; 0/40 final dispositions | Complete Batch C initial evidence validation and ten-context assessment, then Batch D, complete the 780-pair distinctness review, reconcile 37 questions, and validate relationship assertions and constrained realizations |
 | 2. Cross-catalogue relationship reconciliation | To be scoped after Phase 1 | Planned | Derive scope from Phase 1 findings and live upstream contracts |
 | 3. ECF and conformance reassessment | To be scoped after Phases 1–2 | Planned | Define revision-specific assessment and evidence set |
 | 4. Release readiness and publication | CR-DEA-BC-52 | Planned | Fresh readiness assessment and explicit authorization |
@@ -146,4 +146,11 @@ PR #144 was verified merged at `c07cfef6dd0259451773db4b7ba2781a1ef14b93`; `main
 
 The [Batch B Ten-Context Assessment](../catalog-research/semantic-review/CR-DEA-BC-70-WP-02-BATCH-B-TEN-CONTEXT-ASSESSMENT.md) completes records 11–20. It assigns explicit states to all 100 cells and records ten provisional syntheses. New source records SRC-051–SRC-065 supplement the initial scan. The assessment distinguishes normative applicability from enterprise prevalence, records the limitations of generic standards, and preserves pending cells where direct evidence is absent. It also explicitly excludes SRC-049's non-official ISO/IEC 20000-2 preview from cell-strength assignments.
 
-**WP-02 position:** Batch A context assessments 10/10; Batch B context assessments 10/10; total assessed 20/40 (200/200 cells); provisional syntheses 20/40; historical grades renewed 0; final CR-70 dispositions 0/40. Next is Batch C (records 21–30), while the focused evidence gaps from Batches A and B remain open for the population-wide reconciliation pass.
+**WP-02 position:** Batch A context assessments 10/10; Batch B context assessments 10/10; total assessed 20/40 (200/400 cells); provisional syntheses 20/40; historical grades renewed 0; final CR-70 dispositions 0/40. Next is Batch C (records 21–30), while the focused evidence gaps from Batches A and B remain open for the population-wide reconciliation pass.
+
+
+### WP-02 Batch C initial evidence scan — 2026-12-26
+
+The [Batch C Initial Evidence Scan](../catalog-research/semantic-review/CR-DEA-BC-70-WP-02-BATCH-C-EVIDENCE-SCAN.md) covers records 21–30 and registers SRC-066–SRC-078. The scan includes bounded issuer disclosures for order fulfilment, organizational restructuring, peer ecosystem partnerships, internal policy frameworks, investment portfolios, privacy permissions, product R&D, enterprise risk and security, plus the current ISO 37301 compliance-management scope. It records source lineage, retrieval mode and limitations, and deliberately assigns no context-cell strength.
+
+Batch C is at 10/10 initial source-scan coverage; ten-context assessments remain 0/10 (0/100 cells) and provisional syntheses remain 0/10. Next is source validation and the ten-context assessment, retaining all Batch A/B unresolved questions for later population-wide reconciliation. WP-02 cumulative assessed coverage remains 20/40 (200/400 cells); historical grades renewed 0; final CR-70 dispositions 0/40.
