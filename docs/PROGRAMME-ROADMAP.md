@@ -1,6 +1,6 @@
 # Business Capability Catalogue Programme Roadmap
 
-**Status:** Active roadmap; 40/40 record-content reviews complete; population-wide evidence reconciliation initiated; record-level semantic dispositions remain pending  
+**Status:** Active roadmap; 40/40 record-content reviews complete; population-wide evidence reconciliation active; CAND identity coverage mapped; normalization-reference anomalies remain open; record-level semantic dispositions remain pending  
 **Baseline:** 40 canonical Business Capabilities; 3 preserved, closed investigation subtrees; 0 retired records  
 **Roadmap established:** 2026-12-24  
 **Current allocation:** OpenDEAM v0.9.3, projected and validated under CR-DEA-BC-71  
@@ -104,9 +104,16 @@ Each phase follows: inspect live source state → define/approve CR scope → as
 
 | Phase | Governing control | Status | Next action |
 |---|---|---|---|
-| 1. Canonical semantic review | CR-DEA-BC-70 | Content review complete 40/40; evidence baseline identifies historical matrix 31 candidate rows, distinctness 27 candidates / 351 pairs, 30 sources and 29 normalization decisions; 37 questions; 0/40 dispositions | Complete CAND-to-canonical crosswalk; reconcile the generality matrix count discrepancy; refresh generality evidence for 40 records; complete 780-pair distinctness review; reconcile 37 tranche questions; validate relationship assertions and constrained realizations |
+| 1. Canonical semantic review | CR-DEA-BC-70 | Content review complete 40/40; evidence baseline identifies historical matrix 31 candidate rows (count discrepancy reconciled), distinctness 27 candidates / 351 pairs, 30 sources and 29 normalization decisions; CAND identity coverage mapped; four normalization-reference anomalies remain; 37 questions; 0/40 dispositions | Resolve normalization-reference anomalies through a governed correction; refresh generality evidence for 40 records; complete 780-pair distinctness review; reconcile 37 tranche questions; validate relationship assertions and constrained realizations |
 | 2. Cross-catalogue relationship reconciliation | To be scoped after Phase 1 | Planned | Derive scope from Phase 1 findings and live upstream contracts |
 | 3. ECF and conformance reassessment | To be scoped after Phases 1–2 | Planned | Define revision-specific assessment and evidence set |
 | 4. Release readiness and publication | CR-DEA-BC-52 | Planned | Fresh readiness assessment and explicit authorization |
 
 This roadmap is maintained through governed repository changes. Update status only when the corresponding evidence exists on the repository's main branch.
+
+
+### WP-01 execution note — 2026-12-26
+
+The [CAND-to-canonical identity crosswalk](../catalog-research/semantic-review/CR-DEA-BC-70-CANDIDATE-IDENTITY-CROSSWALK.md) maps all 37 numbered CAND records, the legacy Technology Enablement candidate identifier and the separate C-01..C-12 coverage-gap sequence. This accounts for the 40 canonical records without name-based inference. The generality-matrix 31-versus-30 discrepancy is reconciled against v0.3/v0.4 history: CAND-037 was added as row 31 while the prior summary remained unchanged; current row-level values are 30 demonstrated and one sector-bound.
+
+The normalization register has three candidate-pointer mismatches (N-016, N-018, N-019) and two decision-reference mismatches (N-027, N-030 cite N-018 rather than N-007 for the grouping-parent decision). These four anomalies are not corrected by the crosswalk; they require a separate, evidence-backed correction scope. WP-01 identity coverage is mapped, while normalization-reference integrity remains partially reconciled. No semantic disposition or canonical mutation is authorized by this note.

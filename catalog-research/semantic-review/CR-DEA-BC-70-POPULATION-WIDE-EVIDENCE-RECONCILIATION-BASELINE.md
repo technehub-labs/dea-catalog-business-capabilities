@@ -11,7 +11,7 @@ The 40-record content review is complete, but the historical research artefacts 
 
 The current assessment register contains 40 canonical IDs and paths. By contrast:
 
-- `enterprise-generality-matrix.yaml` is explicitly marked `candidate-not-canonical`, was compiled on 2026-09-11, and contains 31 distinct candidate IDs across 10 enterprise types. Its summary text says “29 of 30 rows”, which does not agree with the 31 candidate rows currently present in the file.
+- `enterprise-generality-matrix.yaml` is explicitly marked `candidate-not-canonical`, was compiled on 2026-09-11, and contains 31 distinct candidate IDs across 10 enterprise types. Its summary text says “29 of 30 rows”; history now establishes this as the v0.3 aggregate carried forward unchanged when v0.4 added CAND-037 as row 31.
 - `distinctness-sweep.yaml` declares a 27-candidate scope and 351 evaluated pairs (27 choose 2). That is not the full 40-record population, which requires 780 unordered pair comparisons (40 choose 2). It explicitly excludes historical grouping/dissolved candidates and records decisions using legacy CAND identifiers.
 - `evidence-register.yaml` is a candidate research register (v0.9.0) with 30 source entries, compiled 2026-09-11. Its source records include differing retrieval modes and source classes; the existence of a source entry does not establish that it supports every current canonical capability or that its cited material remains current.
 - `normalization.yaml` is a candidate-not-canonical research decision register (v0.12.0), with 29 historical normalization decisions. Its decisions are important preserved governance evidence, but their applicability to current canonical identities and boundaries must be explicitly cross-walked rather than assumed from names.
@@ -48,9 +48,9 @@ The assessment register remains an inventory register; its rows are not converte
 
 The historical generality, distinctness, evidence and normalization artefacts use CAND identifiers and legacy candidate naming. The assessment population uses canonical `capabilities:capability-*` identifiers. A controlled crosswalk is required before row-level evidence can be reused. Name similarity is not sufficient to assert identity.
 
-### EVID-BASE-02 — Generality matrix internal count discrepancy
+### EVID-BASE-02 — Generality matrix summary stale after v0.4 addition
 
-The generality matrix contains 31 distinct `candidate:` rows, while its summary states “29 of 30 rows”. This discrepancy must be reconciled against the matrix's historical candidate universe and change history before its results are carried forward. Do not silently correct the summary or infer which rows were intended.
+Historical commits establish the sequence: v0.3 contained 30 rows and a matching 29 demonstrated / 1 sector-bound summary; v0.4 added CAND-037 as row 31 without refreshing the summary. The current 31 row-level values are 30 demonstrated / 1 sector-bound. This reconciles the historical arithmetic but does not renew the underlying generality evidence or authorize editing the historical matrix.
 
 ### EVID-BASE-03 — Distinctness sweep is not population-complete
 
@@ -64,7 +64,7 @@ The 30 historical source entries contain different source classes and retrieval 
 
 | Work package | Required activity | Completion evidence |
 |---|---|---|
-| WP-01 Identity crosswalk | Map every historical CAND row and every normalization decision to canonical IDs, including retired, merged, dissolved, deferred and admitted states; preserve one-to-many and no-match cases explicitly | Reviewed CAND-to-canonical crosswalk with source decision references |
+| WP-01 Identity crosswalk | Map every historical CAND row and every normalization decision to canonical IDs, including retired, merged, dissolved, deferred and admitted states; preserve one-to-many and no-match cases explicitly | Crosswalk completed for 37 numbered CAND rows, legacy Technology Enablement identifier and C-01..C-12; four normalization-reference anomalies remain under separate correction control |
 | WP-02 Generality refresh | Assess each of the 40 canonical capabilities against materially different enterprise types using claim-level source evidence; distinguish strong, moderate, sector-specific and not evidenced; retain unsupported/pending results | Current 40-row matrix, source-to-cell traceability and method note |
 | WP-03 Distinctness completion | Reconcile historic pair decisions, then complete the 780-pair population comparison using object focus, ability, scope, outcomes, boundaries and evidence; do not rely on object-name differences alone | 40-record pairwise register, 780 pair slots accounted for, explicit rationale for non-distinct/related/overlap/parent-child cases |
 | WP-04 Question reconciliation | Map all 37 Tranche 01–05 questions to WP-01–WP-03 and to record/relationship findings; deduplicate only where the underlying question and evidence obligation are genuinely identical | Question-to-work-package disposition ledger; unresolved questions retained |
@@ -86,7 +86,7 @@ The 30 historical source entries contain different source classes and retrieval 
 
 ## 7. Recommended execution order
 
-1. Complete WP-01 identity crosswalk and reconcile the generality matrix's 31-versus-30 discrepancy.
+1. Complete the governed correction of the four normalization-reference anomalies recorded in the identity crosswalk; identity coverage and historical matrix arithmetic are now reconciled.
 2. Build the current 40-row generality refresh with source-to-cell traceability.
 3. Complete the 780-pair distinctness register, reusing historic decisions only after crosswalk and evidence review.
 4. Reconcile the 37 tranche questions against the crosswalk, generality and distinctness work.
@@ -98,3 +98,25 @@ The 30 historical source entries contain different source classes and retrieval 
 This baseline identifies material applicability and coverage gaps in the historical evidence artefacts. It does not conclude that any canonical Business Capability is non-general, duplicative, invalid or misclassified. No final semantic disposition is assigned.
 
 **Phase 1 state:** record-content review 40/40 complete; population-wide evidence reconciliation initiated; final semantic dispositions 0/40.
+
+
+## 9. WP-01 identity crosswalk update (2026-12-26)
+
+The [CAND-to-canonical identity crosswalk](CR-DEA-BC-70-CANDIDATE-IDENTITY-CROSSWALK.md) now accounts for all 37 numbered CAND records, the legacy unnumbered Technology Enablement candidate identifier, and the separate C-01..C-12 coverage-gap sequence.
+
+The crosswalk traces 28 unique canonical targets through the numbered CAND universe (including CAND-006 as a merge into CAND-005), one legacy Technology Enablement admission, and eleven coverage-gap admissions. Together these explain the current 40-record canonical population. C-12 remains deferred and has no canonical target. Grouping, dissolved, non-capability, specialization and unresolved research records remain explicitly non-canonical.
+
+The matrix count discrepancy is historically reconciled: v0.3 at `3ea861f7328fbad552ddab518af1262d61042784` had 30 rows and a matching 29 demonstrated / 1 sector-bound summary; v0.4 at `beba0faf0feaef72fc02f3cf5618e68e1a3169f1` added CAND-037 as row 31 but did not refresh the summary. The current 31 row-level values are 30 demonstrated and 1 sector-bound. This is a historical arithmetic reconciliation only; no generality result is renewed.
+
+The normalization register is not fully internally reconciled. N-016, N-018 and N-019 contain candidate pointers that conflict with the numbered candidate register, while N-027 and N-030 cite N-018 where the grouping-parent decision is N-007. The crosswalk records these anomalies without rewriting source history. They require a separately governed correction before the normalization register can be treated as internally consistent.
+
+**WP-01 identity coverage:** mapped. **WP-01 normalization-reference integrity:** partially reconciled; four reference anomalies remain. **Final semantic dispositions:** 0/40.
+
+
+## 10. WP-01 crosswalk and historical count reconciliation
+
+The detailed [CAND-to-canonical identity crosswalk](CR-DEA-BC-70-CANDIDATE-IDENTITY-CROSSWALK.md) accounts for the 37 numbered candidate records, the legacy unnumbered Technology Enablement candidate identifier and the separate C-01..C-12 coverage-gap sequence. These streams explain the current 40 canonical targets; C-12 remains deferred.
+
+The generality-matrix summary discrepancy is reconciled against the v0.3 and v0.4 commits. The current file has 31 distinct rows and row-level values of 30 demonstrated / 1 sector-bound. The “29 of 30” summary is stale because the v0.4 addition of CAND-037 did not refresh the v0.3 summary block. Historical evidence grades are not renewed.
+
+The crosswalk also identifies three candidate-pointer mismatches (N-016, N-018, N-019) and two decision-reference mismatches (N-027, N-030 cite N-018 rather than N-007 for the CAND-004 grouping-parent decision). These remain open correction items. The crosswalk does not rewrite the historical normalization register.
