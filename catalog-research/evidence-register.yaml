@@ -1,4 +1,4 @@
-register_version: 0.10.0
+register_version: 0.11.0
 cr: "CR-DEA-BC-02 + CR-DEA-BC-13 (track A/B/C evidence stubs) + CR-DEA-BC-18 (Track A evidence seed) +\
   \ CR-DEA-BC-14 (Track A admission; CAND-036 admitted) + CR-DEA-BC-19 (Track B evidence seed; TER-EPM-001\
   \ evidence-pending \u2192 evidence-seeded; CAND-037 E1 \u2192 E3) + CR-DEA-BC-21 (Analytics and Intelligence recon; SRC-023/024/025 added; G11 added; recommendation V-A Insight Management)"
@@ -9,6 +9,8 @@ status: active; Track A closed under CR-DEA-BC-14 (admission 2026-09-11); Track 
   CR-DEA-BC-23 (2026-10-12; CAND-037 admitted as 29th first-order canonical capability; cell
   strategy-direction x operate populated; loop closed)
 source_classes:
+- enterprise-disclosure
+- government-statistics
 - business-architecture
 - enterprise-architecture
 - cross-industry-process
@@ -1035,6 +1037,195 @@ sources:
     supports:
     - capabilities:capability-audit-and-assurance-management-n7qv25
   implication: 'Direct enterprise observation in financial services. This is one UK bank group and does not establish prevalence across the financial-services sector.'
+
+- id: SRC-051
+  name: ISO technical committee — Publication of ISO 56002
+  class: standards-body
+  reference: https://committee.iso.org/sites/tc279/home/news/content-left-area/news-and-updates/publication-of-iso-56002.html
+  retrieved: 2026-12-26
+  retrieval: direct (ISO/TC 279 public explanatory publication note, 2019-10-31)
+  observations:
+  - observation: 'The committee describes innovation management as a systemic approach spanning idea generation through the introduction of new solutions, products and services, across organizational layers.'
+    supports:
+    - capabilities:capability-idea-management-86dckf
+    implication: 'Explanatory material from the same ISO technical committee lineage as SRC-048; not independent empirical evidence or a prevalence study.'
+- id: SRC-052
+  name: ISO/CD 56002 — Innovation management system guidance, second edition committee draft
+  class: standards-body
+  reference: https://www.iso.org/standard/90309.html
+  retrieved: 2026-12-26
+  retrieval: direct (official ISO project-status page and public abstract)
+  observations:
+  - observation: 'ISO identifies the second edition as a committee draft under development intended to replace ISO 56002:2019.'
+    supports:
+    - capabilities:capability-idea-management-86dckf
+  implication: 'Currency control only. The draft is not treated as a published standard or as evidence of changed capability scope.'
+- id: SRC-053
+  name: ISO 22320:2018 Security and resilience — Emergency management — Guidelines for incident management
+  class: standards-body
+  reference: https://www.iso.org/standard/67851.html
+  retrieved: 2026-12-26
+  retrieval: direct (official ISO abstract and scope; edition 2 published 2018-11 and confirmed current 2024)
+  observations:
+  - observation: 'The standard addresses incident-management principles, roles, responsibilities, tasks, resource management and cooperation; it applies to any organization involved in responding to incidents of any type and scale.'
+    supports:
+    - capabilities:capability-incident-and-problem-management-c2wk96
+  implication: 'Broad normative applicability for incident response. It does not by itself establish problem management, root-cause elimination or enterprise prevalence.'
+- id: SRC-054
+  name: NHS England — Patient Safety Incident Response Framework
+  class: government-guidance
+  reference: https://www.england.nhs.uk/long-read/patient-safety-incident-response-framework/
+  retrieved: 2026-12-26
+  retrieval: direct (official NHS England framework; updated 2025-09-23)
+  observations:
+  - observation: 'The framework requires in-scope healthcare providers to maintain incident-response policies and plans, conduct proportionate learning responses, and integrate learning into improvement; it applies to NHS Standard Contract services including independent providers delivering NHS-funded care.'
+    supports:
+    - capabilities:capability-incident-and-problem-management-c2wk96
+  implication: 'Direct healthcare-context evidence. Patient-safety incidents are a sector-specific manifestation and do not establish the full cross-sector problem-management scope.'
+- id: SRC-055
+  name: ISO 15489-1:2016 Information and documentation — Records management — Part 1: Concepts and principles
+  class: standards-body
+  reference: https://committee.iso.org/standard/62542.html
+  retrieved: 2026-12-26
+  retrieval: direct (official ISO abstract; edition 2 published 2016-04 and confirmed current 2021)
+  observations:
+  - observation: 'The standard defines principles for creation, capture and management of records regardless of structure or form in all types of business and technological environments.'
+    supports:
+    - capabilities:capability-information-management-6vjgdh
+  implication: 'Broad normative applicability for the records component of information management; not empirical prevalence or proof of the full information lifecycle in every context.'
+- id: SRC-056
+  name: NHS England — Records management policy
+  class: government-guidance
+  reference: https://www.england.nhs.uk/long-read/records-management-policy/
+  retrieved: 2026-12-26
+  retrieval: direct (official NHS England policy; version 5.1, updated 2025-03-24)
+  observations:
+  - observation: 'The policy establishes lifecycle controls for healthcare records, including availability, retention, access and destruction.'
+    supports:
+    - capabilities:capability-information-management-6vjgdh
+  implication: 'Direct healthcare-context evidence, bounded to NHS England and its policy scope.'
+- id: SRC-057A
+  name: The National Archives — Records management code of practice
+  class: government-guidance
+  reference: https://www.nationalarchives.gov.uk/information-management/manage-information/planning/records-management-code/
+  retrieved: 2026-12-26
+  retrieval: direct (official National Archives description of the public-authority records code)
+  observations:
+  - observation: 'The Code of Practice supports format-neutral information and records management in public authorities under the Freedom of Information Act 2000.'
+    supports:
+    - capabilities:capability-information-management-6vjgdh
+  implication: 'Direct public-authority context; not a cross-sector prevalence study.'
+- id: SRC-058
+  name: Information Commissioner's Office — Records management checklist for medium businesses
+  class: government-guidance
+  reference: https://cy.ico.org.uk/for-organisations/advice-for-small-organisations/getting-started-with-gdpr/data-protection-self-assessment-medium-businesses/records-management-checklist/
+  retrieved: 2026-12-26
+  retrieval: direct (official ICO business self-assessment guidance)
+  observations:
+  - observation: 'The checklist asks businesses to allocate records-management responsibilities, approve and review policy, monitor compliance and identify records-management risks.'
+    supports:
+    - capabilities:capability-information-management-6vjgdh
+  implication: 'Supports the records-governance component in commercial small/medium businesses; it is guidance, not empirical evidence of adoption.'
+- id: SRC-057
+  name: Sage Group plc — Annual Report and Accounts 2026, financial risk management
+  class: enterprise-disclosure
+  reference: https://www.sage.com/annual-reports/sage-annual-report-2026/reports/12-financial-instruments-28738.html
+  retrieved: 2026-12-26
+  retrieval: direct (issuer annual-report disclosure; section 12.6 Financial risk management)
+  observations:
+  - observation: 'The Group describes Board review of capital structure, capital allocation priorities, short- and long-term cash-flow forecasts, liquidity facilities and treasury responsibility for optimizing cash across the business.'
+    supports:
+    - capabilities:capability-financial-stewardship-c7xtfk
+  implication: 'Direct commercial/technology enterprise observation; one issuer, not evidence of prevalence across commercial or technology enterprises.'
+- id: SRC-058
+  name: J Sainsbury plc — Annual Report and Financial Statements 2025
+  class: enterprise-disclosure
+  reference: https://find-and-update.company-information.service.gov.uk/company/02653788/filing-history/MzU1ODk3MDc0NWFkaXF6a2N4/document
+  retrieved: 2026-12-26
+  retrieval: direct (issuer filing at Companies House; people and culture, opportunities to develop and grow section)
+  observations:
+  - observation: 'The report describes development programmes, apprenticeships, a learning platform, core-skills upskilling and leadership development for retail colleagues.'
+    supports:
+    - capabilities:capability-learning-and-development-b8qw5n
+  implication: 'Direct retail enterprise observation; one large UK retailer, not sector-wide prevalence.'
+- id: SRC-059
+  name: NatWest Group plc — 2025 Annual Report and Accounts, Sustainability Review
+  class: enterprise-disclosure
+  reference: https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/annual-reports/ar-2025/sustainability-review-2025.pdf
+  retrieved: 2026-12-26
+  retrieval: direct (issuer annual-report PDF; learning and skills development section)
+  observations:
+  - observation: 'The report describes bank-wide AI learning, practical learning sprints, sales/business-development programmes and capability development for colleagues.'
+    supports:
+    - capabilities:capability-learning-and-development-b8qw5n
+  implication: 'Direct financial-services enterprise observation; one bank group and not sector-wide prevalence.'
+- id: SRC-060
+  name: CIPD — Learning and development roles
+  class: professional-body
+  reference: https://www.cipd.org/uk/the-people-profession/careers/roles/learning-development/
+  retrieved: 2026-12-26
+  retrieval: direct (CIPD professional-body guidance)
+  observations:
+  - observation: 'CIPD describes L&D as identifying organizational learning priorities and creating learning interventions to develop workforce skills and capability.'
+    supports:
+    - capabilities:capability-learning-and-development-b8qw5n
+  implication: 'Professional-practice corroboration only; not an enterprise observation or independent sector prevalence study.'
+- id: SRC-061
+  name: The Estée Lauder Companies Inc. — Annual Report FY2025
+  class: enterprise-disclosure
+  reference: https://financialfilings.com/filings/estee-lauder-companies-inc/annual-report/2025/10624657/
+  retrieved: 2026-12-26
+  retrieval: direct (public annual-report text; Marketing section)
+  observations:
+  - observation: 'The report describes consumer and market understanding, brand positioning, channel and geography strategy, targeted media, consumer acquisition, integrated engagement and marketing investment optimization.'
+    supports:
+    - capabilities:capability-marketing-xmc539
+  implication: 'Direct commercial consumer-products enterprise observation; the issuer is not classified as a retail enterprise merely because it operates retail/e-commerce channels.'
+- id: SRC-062
+  name: Smith+Nephew plc — Annual Report 2025
+  class: enterprise-disclosure
+  reference: https://www.stocktitan.net/sec-filings/SNNUF/20-f-smith-nephew-plc-files-annual-report-foreign-issuer-085b7b578ad0.html
+  retrieved: 2026-12-26
+  retrieval: direct (public annual-report Form 20-F; product innovation and launch disclosures)
+  observations:
+  - observation: 'The report describes new product platforms, 15 product launches in 2025, expansion of indications and applications, entry into new markets and sustained R&D investment.'
+    supports:
+    - capabilities:capability-offering-management-6egkc8
+  implication: 'Direct medical-technology manufacturing observation. Product launch activity is evidence of offering evolution, but not by itself proof of the full offering lifecycle.'
+- id: SRC-063
+  name: Unilever PLC — Annual Report and Accounts 2025
+  class: enterprise-disclosure
+  reference: https://www.unilever.com/investors/annual-report-and-accounts/
+  retrieved: 2026-12-26
+  retrieval: direct (issuer annual-report website and 2025 report; portfolio and brand/product strategy sections)
+  observations:
+  - observation: 'The report describes portfolio reshaping, strategic growth priorities, product propositions, market expansion and the integration of product development with consumer engagement.'
+    supports:
+    - capabilities:capability-offering-management-6egkc8
+    - capabilities:capability-marketing-xmc539
+  implication: 'Direct commercial consumer-products enterprise observation; one issuer, with Marketing and Offering Management claims kept distinct.'
+- id: SRC-064
+  name: United Parcel Service Inc. — Annual Report 2025
+  class: enterprise-disclosure
+  reference: https://investors.ups.com/sec-filings/all-sec-filings/content/0001628280-26-008432/ups-20251231.htm
+  retrieved: 2026-12-26
+  retrieval: direct (issuer annual report; Business overview and Strategy)
+  observations:
+  - observation: 'The report describes an integrated global air and ground network and the delivery of transportation, distribution, contract logistics and related services at scale.'
+    supports:
+    - capabilities:capability-operations-management-pm3w8k
+  implication: 'Direct commercial logistics and infrastructure-network observation; one enterprise and not sector-wide prevalence.'
+- id: SRC-065
+  name: Croda International plc — Annual Report 2025, Chief Executive statement
+  class: enterprise-disclosure
+  reference: https://www.croda.com/en-gb/investors/annual-report/2025/chief-executive-statement-2025
+  retrieved: 2026-12-26
+  retrieval: direct (issuer annual-report section; production capacity and supply-chain operations)
+  observations:
+  - observation: 'The report describes production-capacity optimization across 11 shared manufacturing sites and end-to-end supply-chain improvement.'
+    supports:
+    - capabilities:capability-operations-management-pm3w8k
+  implication: 'Direct manufacturing operations observation; one enterprise and not sector-wide prevalence.'
 
 register_gaps:
 - id: G11
