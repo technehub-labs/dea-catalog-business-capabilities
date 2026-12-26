@@ -1,8 +1,8 @@
-register_version: 0.11.0
+register_version: 0.12.0
 cr: "CR-DEA-BC-02 + CR-DEA-BC-13 (track A/B/C evidence stubs) + CR-DEA-BC-18 (Track A evidence seed) +\
   \ CR-DEA-BC-14 (Track A admission; CAND-036 admitted) + CR-DEA-BC-19 (Track B evidence seed; TER-EPM-001\
   \ evidence-pending \u2192 evidence-seeded; CAND-037 E1 \u2192 E3) + CR-DEA-BC-21 (Analytics and Intelligence recon; SRC-023/024/025 added; G11 added; recommendation V-A Insight Management)"
-compiled: "2026-09-11 (v0.7: Track B evidence seeded under CR-DEA-BC-19; TER-EPM-001 status evidence-seeded;\
+compiled: "2026-12-26 (v0.12.0: CR-DEA-BC-70 WP-02 Batch C initial evidence scan; SRC-066–SRC-078 added)"
   \ CAND-037 E1 \u2192 E3 confirmed across SRC-020/021/022 three-source convergence); 2026-09-30 (v0.8: CR-DEA-BC-21 recon: SRC-023 (APQC PCF 7.4; cross-industry-process class), SRC-024 (Forrester Wave Enterprise Insight Platforms; BIZBOK v14; business-architecture class), SRC-025 (DMBOK 2nd ed.; OMG DMN; IIBA BABOK v3; standards-body class) added; G11 (BC-21 recon closure) appended; three-source convergence on insight noun-of-product supports V-A Insight Management); 2026-10-12 (v0.9: CR-DEA-BC-23 EPM admission; TER-EPM-001 evidence-seeded -> admitted; CAND-037 E3 confirmed at admission; cell strategy-direction x operate populated; 29th first-order canonical capability; direction loop closed per BC-SR-A001 §16)"
 compiled_by: Emmanuel A. Otchere
 status: active; Track A closed under CR-DEA-BC-14 (admission 2026-09-11); Track B admitted under
@@ -1226,6 +1226,156 @@ sources:
     supports:
     - capabilities:capability-operations-management-pm3w8k
   implication: 'Direct manufacturing operations observation; one enterprise and not sector-wide prevalence.'
+
+- id: SRC-066
+  name: Amazon.com, Inc. — Form 10-K 2025
+  class: enterprise-disclosure
+  reference: https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm
+  retrieved: 2026-12-26
+  retrieval: direct (SEC-filed issuer annual report)
+  observations:
+  - observation: 'Describes customer-order fulfilment through owned, co-sourced and outsourced networks, digital delivery and physical stores.'
+    supports:
+    - capabilities:capability-order-management-t6wm3h
+  implication: 'Direct fulfilment observation; does not establish the full capture/validation/closure lifecycle or sector prevalence.'
+- id: SRC-067
+  name: Bapco Energies — Annual Report 2025, company overview
+  class: enterprise-disclosure
+  reference: https://www.bapcoenergies.com/media-centre/reports/download/annual-report-2025
+  retrieved: 2026-12-26
+  retrieval: direct (issuer-hosted annual report)
+  observations:
+  - observation: 'Describes operating-model consolidation, centralization of support functions, alignment under a unified governance framework and standardization across strategic business units.'
+    supports:
+    - capabilities:capability-organizational-design-vanefq
+  implication: 'A specific enterprise transformation example; not evidence of general prevalence or the complete organizational-design lifecycle.'
+- id: SRC-068
+  name: Accenture — 360° Value Report 2025
+  class: enterprise-disclosure
+  reference: https://www.accenture.com/content/dam/accenture/final/accenture-com/document-4/accenture-360-value-report-2025.pdf
+  retrieved: 2026-12-26
+  retrieval: direct (issuer-hosted report)
+  observations:
+  - observation: 'Describes ecosystem and strategic partner relationships, co-creation and co-investment, partner-enabled client solutions and material partner-associated revenue.'
+    supports:
+    - capabilities:capability-partner-management-cp3vdb
+  implication: 'Direct professional-services/technology enterprise example; not every supplier or delivery relationship is a peer partnership.'
+- id: SRC-069
+  name: QinetiQ Group plc — Annual Report and Accounts FY2025
+  class: enterprise-disclosure
+  reference: https://financialfilings.com/filings/qinetiq-group-plc/annual-report/2025/6123075/
+  retrieved: 2026-12-26
+  retrieval: indirect (third-party annual-report extraction; issuer primary-host copy not confirmed in this scan)
+  observations:
+  - observation: 'Reports a Business Management System as the single source for policies and requirements, alongside governance councils and policy-adherence oversight.'
+    supports:
+    - capabilities:capability-policy-management-w5qb87
+  - observation: 'Reports security transformation, group-wide security risk and assurance management, and cyber-security improvement activity.'
+    supports:
+    - capabilities:capability-security-management-wmzc7c
+  implication: 'One source lineage used for two bounded claims; repository evidence does not establish the full policy lifecycle, and cyber-security does not cover the entire canonical security scope.'
+- id: SRC-070
+  name: IP Group plc — Annual Report and Accounts 2025
+  class: enterprise-disclosure
+  reference: https://www.ipgroupplc.com/~/media/Files/I/IPGroup-PLC/documents/ip-group-annual-report-and-accounts-2025-final.pdf
+  retrieved: 2026-12-26
+  retrieval: direct (issuer-hosted annual report)
+  observations:
+  - observation: 'Describes an actively managed portfolio, portfolio-company funding plans, board representation, capital deployment and portfolio-level oversight.'
+    supports:
+    - capabilities:capability-portfolio-and-investment-management-m4kw72
+  implication: 'Direct investment-company portfolio example; not a general enterprise project/investment portfolio sample.'
+- id: SRC-071
+  name: Vodafone Group plc — Annual Report 2025
+  class: enterprise-disclosure
+  reference: https://find-and-update.company-information.service.gov.uk/company/01833679/filing-history/MzQ3NjQ5OTAyNWFkaXF6a2N4/document
+  retrieved: 2026-12-26
+  retrieval: direct (official Companies House filing copy)
+  observations:
+  - observation: 'Describes privacy leadership, global privacy plans and synchronized multi-channel customer permissions for personal-data use and marketing choices.'
+    supports:
+    - capabilities:capability-privacy-and-consent-management-h3mw69
+  implication: 'Direct telecommunications/customer-permission example; not a complete demonstration of all data-subject rights or enterprise-wide privacy governance.'
+- id: SRC-072
+  name: Fresenius — Annual Report 2025, Research and Development
+  class: enterprise-disclosure
+  reference: https://report.fresenius.com/2025/annual-report/management-report/fundamental-information-about-the-group/research-and-development.html
+  retrieved: 2026-12-26
+  retrieval: direct (issuer-hosted annual-report section)
+  observations:
+  - observation: 'Describes R&D and development of new products, therapies, treatment methods, services and medical devices across multiple geographies.'
+    supports:
+    - capabilities:capability-product-development-q9nv34
+  implication: 'Direct healthcare/manufacturing example; R&D scope alone does not establish the complete product concept-to-release lifecycle.'
+- id: SRC-073
+  name: ISO — ISO 37301:2021 Compliance management systems
+  class: standards-body
+  reference: https://www.iso.org/standard/37301
+  retrieved: 2026-12-26
+  retrieval: direct (official ISO standard record; current status confirmed 2026)
+  observations:
+  - observation: 'Specifies requirements and guidance for establishing, developing, implementing, evaluating, maintaining and improving a compliance management system; applicable across public, private and non-profit organizations.'
+    supports:
+    - capabilities:capability-regulation-management-gya4d8
+  implication: 'Normative scope evidence only; does not establish empirical prevalence or decide the catalogue alias/name boundary.'
+- id: SRC-074
+  name: Aberdeen Group plc — Annual Report 2025
+  class: enterprise-disclosure
+  reference: https://www.aberdeenplc.com/docs?editionid=9eb45586-7568-427c-9aa1-161b26ebc524
+  retrieved: 2026-12-26
+  retrieval: direct (issuer-hosted annual report)
+  observations:
+  - observation: 'Describes an enterprise risk management framework, Board oversight, risk appetite, accountability, risk ownership and risk culture.'
+    supports:
+    - capabilities:capability-risk-management-h9uxdw
+  implication: 'One financial-services enterprise observation; not sector-wide prevalence.'
+- id: SRC-075
+  name: Santander UK Group Holdings plc — Annual Report 2025
+  class: enterprise-disclosure
+  reference: https://www.sec.gov/Archives/edgar/data/1087711/000108771126000008/san-20251231.htm
+  retrieved: 2026-12-26
+  retrieval: direct (SEC-filed issuer annual report)
+  observations:
+  - observation: 'Describes Board-approved risk appetite, quantitative and qualitative limits, committee oversight, monitoring and corrective action.'
+    supports:
+    - capabilities:capability-risk-management-h9uxdw
+  implication: 'Separate issuer from SRC-074, but same broad UK financial-services regulatory context; not international sector coverage.'
+- id: SRC-076
+  name: Verisure plc — Annual Report 2025
+  class: enterprise-disclosure
+  reference: https://www.verisure.com/system/files/private_pdf/2026-03/verisure-plc-annual-report-2025.pdf
+  retrieved: 2026-12-26
+  retrieval: direct (issuer-hosted annual report)
+  observations:
+  - observation: 'Describes a Board/CEO-sponsored information-security programme, security governance/risk/assurance, global security operations and product security-by-design.'
+    supports:
+    - capabilities:capability-security-management-wmzc7c
+  implication: 'Direct security-services enterprise example; cyber/information-security evidence does not cover the complete people, physical-asset and information protection proposition.'
+- id: SRC-077
+  name: Walmart Inc. — Annual Report 2025
+  class: enterprise-disclosure
+  reference: https://www.sec.gov/Archives/edgar/data/104169/000010416925000059/walmartannualreport2025.pdf
+  retrieved: 2026-12-26
+  retrieval: direct (SEC-filed issuer annual report)
+  observations:
+  - observation: 'Describes omnichannel pickup, delivery and fulfilment through stores, e-commerce and distribution facilities.'
+    supports:
+    - capabilities:capability-order-management-t6wm3h
+  - observation: 'Describes workforce strategy aligning organizational structure, talent capabilities and technology investments with evolving business needs.'
+    supports:
+    - capabilities:capability-organizational-design-vanefq
+  implication: 'One retail enterprise source lineage; fulfilment does not prove the complete order lifecycle and workforce alignment is not a complete structural-design method.'
+- id: SRC-078
+  name: Syncona Limited — Annual Report FY2025
+  class: enterprise-disclosure
+  reference: https://www.synconaltd.com/media/0mzdlits/syn-ar25-web.pdf
+  retrieved: 2026-12-26
+  retrieval: direct (issuer-hosted annual report)
+  observations:
+  - observation: 'Describes portfolio-level investment priorities, access to capital, disciplined capital allocation and portfolio-company milestone funding.'
+    supports:
+    - capabilities:capability-portfolio-and-investment-management-m4kw72
+  implication: 'Investment-company/venture portfolio example; not a general enterprise portfolio sample.'
 
 register_gaps:
 - id: G11
