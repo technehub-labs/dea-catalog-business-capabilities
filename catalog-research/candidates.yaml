@@ -1,10 +1,10 @@
 universe_version: 0.5.6
 cr: CR-DEA-BC-02 + CR-DEA-BC-13 (track A/B/C stubs) + CR-DEA-BC-18 (Track A evidence seed) + CR-DEA-BC-14
-  (Track A admission; CAND-036 admitted)
+  (Track A admission; CAND-036 admitted) + CR-DEA-BC-72 (reference-only correction; candidate dispositions unchanged)
 compiled: '2026-09-11 (v0.5: CAND-037 Enterprise Performance Management added under CR-DEA-BC-19 Track
   B research-CR; E1 pending evidence work; canonical false; admission remains a separate CR per BC-SR-A001
   §5 P1) + 2026-10-12 (v0.5.2: CR-DEA-BC-23 EPM admission; CAND-037 E1 -> E3; 29th first-order canonical
-  capability; cell strategy-direction x operate populated)'
+  capability; cell strategy-direction x operate populated) + 2026-12-26 (v0.5.6: CR-DEA-BC-72 corrected grouping-parent provenance references only; candidate classifications unchanged)'
 status: active
 evidence_register: docs/research/evidence-register.yaml
 classification_taxonomy:
@@ -279,7 +279,7 @@ candidates:
   implementation_independent: demonstrated
   notes: 'ADMITTED at v1-alpha baseline (2026-09-01); canonical_id: capabilities:capability-partner-management-cp3vdb.
     Research candidate record retired per N-032 (CR-DEA-BC-32). The canonical entity is the source of
-    truth. Parent chain: was grouped under CAND-004 (grouping_parent per N-018); with this retirement,
+    truth. Parent chain: was grouped under CAND-004 (grouping_parent per N-007); with this retirement,
     all four CAND-004 children are resolved (CAND-005 admitted, CAND-006 merged into CAND-005, CAND-007
     and CAND-008 retired as already-canonical).'
   rationale: Lower convergence than Supplier/Customer; partner relationship is structurally different
