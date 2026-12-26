@@ -1,6 +1,6 @@
 # CR-DEA-BC-72: Normalization and candidate-register reference integrity correction
 
-**Status:** Accepted (implementation carried by this PR)  
+**Status**: Accepted (implementation carried by this PR)  
 **Filed:** 2026-12-26  
 **Author:** Emmanuel A. Otchere  
 **Parent programme:** CR-DEA-BC-70 — Canonical Business Capability Semantic Review  
