@@ -227,3 +227,14 @@ The [Batch A Ten-Context Assessment](CR-DEA-BC-70-WP-02-BATCH-A-TEN-CONTEXT-ASSE
 Batch B (records 11–20) has started through the [Batch B Initial Evidence Scan](CR-DEA-BC-70-WP-02-BATCH-B-EVIDENCE-SCAN.md). The ten records each have at least one bounded source observation; the scan explicitly records source limitations and shared lineage. New sources SRC-042–SRC-049 were added to the evidence register. SRC-049 is a non-official preview and is retained only as a low-strength discovery lead, not as authoritative generality evidence.
 
 **Batch A ten-context states:** 10/10 records; 100/100 cells assigned a state. **Batch A WP-02 syntheses:** 10/10, provisional. **Batch B initial source scan:** 10/10. **Batch B ten-context assessments:** 0/10. **Historical grades renewed:** 0. **Final CR-70 dispositions:** 0/40. No canonical records, relationships, ECF coordinates, realizations, schemas, projections, versions or release tags changed.
+
+
+## 20. WP-02 Batch B ten-context assessment — 2026-12-26
+
+PR #144 was verified merged at `c07cfef6dd0259451773db4b7ba2781a1ef14b93`; exact `main` SHA verified, all seven merge-commit checks passed and all seven post-merge push workflows succeeded.
+
+The [Batch B Ten-Context Assessment](CR-DEA-BC-70-WP-02-BATCH-B-TEN-CONTEXT-ASSESSMENT.md) assigns a state to all 100 context cells for records 11–20 and records ten provisional WP-02 syntheses. It uses direct enterprise disclosures for financial stewardship, learning and development, marketing, offering management and operations management; official standards for generic innovation, incident-response and records-management scope; and government/healthcare guidance for bounded contexts. The assessment does not treat a generic standard as an empirical prevalence study, does not infer a context from a publisher or channel, and does not use the non-official ISO/IEC 20000-2 preview as cell evidence.
+
+New evidence-register records SRC-051–SRC-065 are added, including separate enterprise disclosures for Sage, Sainsbury, NatWest, Estée Lauder, Smith+Nephew, Unilever, UPS and Croda. SRC-047 remains one Government Legal Department source lineage even where it supports multiple capability claims.
+
+**Batch B context states:** 10/10 records; 100/100 cells assigned. **Batch B provisional syntheses:** 10/10. **WP-02 cumulative context assessments:** 20/40 records; 200/400 cells. **Historical grades renewed:** 0. **Final CR-70 dispositions:** 0/40. No canonical capability records, relationships, ECF coordinates, realizations, schemas, projections, versions or release tags changed.
