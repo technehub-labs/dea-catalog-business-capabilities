@@ -193,3 +193,8 @@ The generality-matrix discrepancy is reconciled against source history. v0.3 con
 The normalization register has four cross-reference anomalies: three mismatched candidate pointers (N-016, N-018, N-019) and two later references to the wrong decision ID (N-027, N-030 cite N-018 instead of N-007 for the grouping-parent decision). These are preserved as unresolved correction items; no source history was rewritten.
 
 **WP-01 identity coverage:** mapped. **Normalization-reference integrity:** partially reconciled; four reference anomalies remain. **Record-content reviews:** 40/40. **Final semantic dispositions:** 0/40.
+
+
+## 16. WP-01 reference-integrity correction — 2026-12-26
+
+CR-DEA-BC-72 corrects the three mismatched candidate pointers in N-016/N-018/N-019 and the two grouping-parent decision references in N-027/N-030. The authoritative references are CAND-001, CAND-012, CAND-003 and N-007 respectively. Candidate-register provenance notes for CAND-004, CAND-007 and CAND-008 are aligned to N-007. The normalization register remains at 29 decisions; its revision advances to 0.13.0, and the candidate register advances to 0.5.6. This is reference-only: substantive decisions, candidate classifications and canonical records are unchanged. Historical CR-31 and INV-BC-31-v0.1 are retained with a separate erratum.
