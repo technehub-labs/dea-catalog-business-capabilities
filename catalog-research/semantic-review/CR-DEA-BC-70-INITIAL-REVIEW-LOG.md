@@ -180,3 +180,16 @@ After Tranche 05 merged, PR #139 was verified at merge commit `0f8973c5acc518593
 The next Phase 1 work has started with [the population-wide evidence reconciliation baseline](CR-DEA-BC-70-POPULATION-WIDE-EVIDENCE-RECONCILIATION-BASELINE.md). The historical generality matrix is candidate-not-canonical (v0.4.0), has 31 distinct candidate rows across ten enterprise types, and contains a summary count of “29 of 30 rows”; that internal count discrepancy must be reconciled. The historical distinctness sweep covers 27 candidates / 351 pairs, not the current 40-record population / 780 possible pairs. The evidence register has 30 historical source entries; normalization has 29 decisions. These artefacts require an explicit CAND-to-canonical crosswalk and claim-level revalidation before reuse.
 
 This is an applicability and coverage audit, not a new semantic conclusion. No E3/E4/E5 grade has been renewed, no final disposition assigned, and no canonical content changed. Next: identity crosswalk, generality refresh, 780-pair distinctness completion, reconciliation of all 37 tranche questions, and assertion-level relationship/realization validation.
+
+
+## 15. WP-01 identity crosswalk execution update (2026-12-26)
+
+PR #140 merged at `8c8ae5eae25538c715db4b01a2774b2416ef0436`. On that verified baseline, the candidate identity audit produced [the CAND-to-canonical identity crosswalk](CR-DEA-BC-70-CANDIDATE-IDENTITY-CROSSWALK.md).
+
+The crosswalk maps the 37 numbered CAND records, the legacy unnumbered Technology Enablement candidate identifier, and C-01..C-12 from the later coverage-gap sequence. The resulting lineage accounts for the current 40 canonical records: 28 unique canonical targets through numbered CAND records, one legacy Technology Enablement admission, and eleven C-01..C-11 admissions. C-12 remains deferred. No candidate grouping, dissolved or non-capability record was converted into a canonical identity.
+
+The generality-matrix discrepancy is reconciled against source history. v0.3 contained 30 rows with 29 demonstrated and one sector-bound; v0.4 added CAND-037 as row 31 without refreshing the summary. Current row-level values are 30 demonstrated and one sector-bound. This historical calculation does not renew evidence grades or establish current generality for the 40-record population.
+
+The normalization register has four cross-reference anomalies: three mismatched candidate pointers (N-016, N-018, N-019) and two later references to the wrong decision ID (N-027, N-030 cite N-018 instead of N-007 for the grouping-parent decision). These are preserved as unresolved correction items; no source history was rewritten.
+
+**WP-01 identity coverage:** mapped. **Normalization-reference integrity:** partially reconciled; four reference anomalies remain. **Record-content reviews:** 40/40. **Final semantic dispositions:** 0/40.
