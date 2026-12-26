@@ -130,7 +130,7 @@ Three decision records contain a candidate pointer that does not agree with the 
 
 Two later decisions (N-027 and N-030) cite N-018 as the source for CAND-004's grouping-parent status, but CAND-004's grouping-parent decision is N-007. N-018 is the Operations rename decision. This is a separate decision-to-decision reference discrepancy.
 
-The crosswalk uses the explicit subject and `affected_entry` to identify the intended canonical record where those fields agree, but it does **not** rewrite the candidate pointers or the N-027/N-030 references. These four reference anomalies require source-history review and a separately scoped correction decision before the normalization register can be considered internally reconciled.
+The reference defects were corrected under CR-DEA-BC-72. N-016 now points to CAND-001 (Strategy), N-018 to CAND-012 (Operations), and N-019 to CAND-003 (Enterprise Governance). N-027 and N-030 now cite N-007 for CAND-004's grouping-parent decision. The corrected current research registers preserve the original decision outcomes and decision count. The historical CR-DEA-BC-31 and INV-BC-31-v0.1 artefacts remain immutable; erratum `INV-BC-72-v0.1.yaml` records their erroneous N-018 references and the authoritative correction.
 
 ## 5. Generality-matrix count discrepancy — reconciled historically
 
@@ -157,6 +157,6 @@ The “29 of 30” statement is the v0.3 summary carried forward unchanged after
 
 **WP-01 identity coverage:** the 37 numbered CAND records, the legacy Technology Enablement identifier, and C-01..C-12 have been crosswalked to explicit canonical targets or non-canonical dispositions. The historical matrix count has been reconciled against its v0.3/v0.4 history.
 
-**WP-01 normalization-register integrity:** partially reconciled. Three candidate-pointer mismatches and two decision-to-decision reference mismatches (four anomalous references across the decision records) remain documented and require a governed correction decision. No source history has been rewritten.
+**WP-01 normalization-register integrity:** corrected under CR-DEA-BC-72. The three candidate pointers and two grouping-decision references now resolve to their authoritative candidate/decision identities. Historical CR-DEA-BC-31 and INV-BC-31-v0.1 are preserved; their erroneous references are documented by the CR-72 erratum.
 
 **No semantic disposition:** this crosswalk does not assign any of the 40 current capabilities a CR-70 final semantic disposition.
