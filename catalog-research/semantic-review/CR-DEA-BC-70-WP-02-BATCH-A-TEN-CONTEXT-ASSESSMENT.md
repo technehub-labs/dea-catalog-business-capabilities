@@ -45,7 +45,7 @@ The canonical proposition concerns stewardship of non-financial, non-workforce a
 
 ### 2. Audit and Assurance Management — partial
 
-The defining proposition is independent examination, reporting and follow-up of findings, not management's first- or second-line control operation. The IIA Global Internal Audit Standards establish a global professional discipline but do not establish universal internal-audit-function prevalence (SRC-031). Direct annual-report observations add enterprise evidence: United Utilities describes independent internal audit, audit-committee reporting and remediation tracking (SRC-042); Sainsbury's describes an internal audit department and audit-plan/finding processes (SRC-043); CVS Group describes outsourced internal audit with direct committee reporting (SRC-044). These are distinct retail, infrastructure/utility and healthcare-related enterprise contexts, but all are large UK listed groups and therefore do not establish prevalence across smaller, public or non-profit enterprises. The moderate cells reflect bounded direct observations, not sector-wide prevalence. The infrastructure cell is strong for the particular enterprise example only; the matrix state is not a population claim. Management retains remediation ownership; independent assurance monitors and reports agreed actions rather than owning the controls or corrective execution.
+The defining proposition is independent examination, reporting and follow-up of findings, not management's first- or second-line control operation. The IIA Global Internal Audit Standards establish a global professional discipline but do not establish universal internal-audit-function prevalence (SRC-031). Direct annual-report observations add enterprise evidence: United Utilities describes independent internal audit, audit-committee reporting and remediation tracking (SRC-042); Sainsbury's describes an internal audit department and audit-plan/finding processes (SRC-043); CVS Group describes outsourced internal audit with direct committee reporting (SRC-044); Metro Bank describes a risk-based internal audit function with direct Board reporting and follow-up of findings (SRC-050). These are distinct retail, infrastructure/utility, healthcare-related and financial-services enterprise contexts, but all are large UK listed groups and therefore do not establish prevalence across smaller, public or non-profit enterprises. The moderate cells reflect bounded direct observations, not sector-wide prevalence. The infrastructure cell is strong for the particular enterprise example only; the matrix state is not a population claim. Management retains remediation ownership; independent assurance monitors and reports agreed actions rather than owning the controls or corrective execution.
 
 ### 3. Billing and Revenue Management — unresolved
 
@@ -92,7 +92,7 @@ The proposition concerns planning, recording, controlling and reporting financia
 
 - SRC-029 and SRC-032 share APQC lineage; they are not independent publishers.
 - SRC-030, SRC-034, SRC-035, SRC-037 and SRC-040 are separate standards but share the ISO issuing body. Their scopes are not independent empirical samples.
-- SRC-042–SRC-044 are identifiable enterprise annual-report observations, but they are large UK listed organizations; they do not represent the full sector or scale range.
+- SRC-042–SRC-044 and SRC-050 are identifiable enterprise annual-report observations, but they are large UK listed organizations; they do not represent the full sector or scale range.
 - SRC-045 is a government administrative collection dataset and does not establish customer billing equivalence.
 - SRC-046 is one international charity's annual report; it is not evidence of all non-profits.
 - A source observation is not itself a claim-grade. The context matrix records bounded support and remaining uncertainty; it does not renew E3/E4/E5.
@@ -100,7 +100,7 @@ The proposition concerns planning, recording, controlling and reporting financia
 ## 6. Batch A completion status
 
 - Ten-context states recorded: **10/10 capabilities (100/100 cells assigned a state)**.
-- Capability syntheses: **10/10 provisional WP-02 syntheses** (seven partial, three unresolved; Asset Management is partial with a broad-applicability hypothesis).
+- Capability syntheses: **10/10 provisional WP-02 syntheses** (seven partial, three unresolved; Asset Management is unresolved with a broad-applicability hypothesis).
 - Explicit unresolved/pending cells retained; no absence inference.
 - Four focus questions updated with evidence and remaining work.
 - Historical evidence grades renewed: **0**.
