@@ -1,6 +1,6 @@
 # Business Capability Catalogue Programme Roadmap
 
-**Status:** Active roadmap; 40/40 record-content reviews complete; population-wide evidence reconciliation active; CAND identity coverage mapped; normalization-reference integrity corrected under CR-DEA-BC-72; record-level semantic dispositions remain pending  
+**Status:** Active roadmap; 40/40 record-content reviews complete; WP-01 identity/reference integrity complete; WP-02 enterprise-generality refresh protocol established and evidence collection next; record-level semantic dispositions remain pending  
 **Baseline:** 40 canonical Business Capabilities; 3 preserved, closed investigation subtrees; 0 retired records  
 **Roadmap established:** 2026-12-24  
 **Current allocation:** OpenDEAM v0.9.3, projected and validated under CR-DEA-BC-71  
@@ -104,7 +104,7 @@ Each phase follows: inspect live source state → define/approve CR scope → as
 
 | Phase | Governing control | Status | Next action |
 |---|---|---|---|
-| 1. Canonical semantic review | CR-DEA-BC-70 | Content review complete 40/40; evidence baseline identifies historical matrix 31 candidate rows (count discrepancy reconciled), distinctness 27 candidates / 351 pairs, 30 sources and 29 normalization decisions; CAND identity coverage mapped; normalization-reference defects corrected under CR-DEA-BC-72; 37 questions; 0/40 dispositions | Refresh current-population generality evidence for 40 records; complete 780-pair distinctness review; reconcile 37 tranche questions; validate relationship assertions and constrained realizations |
+| 1. Canonical semantic review | CR-DEA-BC-70 | Content review complete 40/40; WP-01 identity crosswalk and CR-72 reference-integrity correction complete; WP-02 protocol established against verified main `d31847b37a12b0b912fff5979cf0a13f04fc3805`; 37 questions; 0/40 final dispositions | Execute WP-02 claim-level generality evidence refresh for all 40; then complete the 780-pair distinctness review, reconcile 37 questions, and validate relationship assertions and constrained realizations |
 | 2. Cross-catalogue relationship reconciliation | To be scoped after Phase 1 | Planned | Derive scope from Phase 1 findings and live upstream contracts |
 | 3. ECF and conformance reassessment | To be scoped after Phases 1–2 | Planned | Define revision-specific assessment and evidence set |
 | 4. Release readiness and publication | CR-DEA-BC-52 | Planned | Fresh readiness assessment and explicit authorization |
