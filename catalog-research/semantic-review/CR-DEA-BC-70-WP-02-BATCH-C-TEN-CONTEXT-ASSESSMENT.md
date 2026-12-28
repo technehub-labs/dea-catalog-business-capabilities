@@ -15,7 +15,7 @@ Cell states follow the governing protocol: strong (direct and clear evidence); m
 
 The initial scan's SRC-066–SRC-078 were validated against canonical boundaries. SRC-069 remains a third-party-hosted QinetiQ annual-report extraction, not confirmed issuer-primary retrieval. Order fulfilment is not the whole customer-order lifecycle; restructuring is not the whole organizational-design method; ordinary supplier relationships are not automatically peer partnerships; policy repositories do not prove the whole policy lifecycle; investment-company portfolios are not representative of all enterprise portfolios; consent is not the only lawful basis for processing; R&D is not the whole product-development lifecycle; ISO 37301 concerns broad compliance management, not regulation alone; cyber/information security is not the full people/assets/information security scope.
 
-Additional source records SRC-079–SRC-092 were added. They include direct issuer annual reports, SEC filings, Companies House filings and official UK government reports. The assessment uses only the bounded claims below.
+Additional source records SRC-079–SRC-093 were added. They include direct issuer annual reports, SEC filings, Companies House filings and official UK government reports. The assessment uses only the bounded claims below.
 
 ## 2. Ten-context cell register
 
@@ -96,7 +96,7 @@ Synthesis: normative applicability is broad, but no sufficiently diverse direct 
 Canonical proposition: identify, assess, treat and monitor exposures that could prevent enterprise outcomes, with ownership and treatment aligned to appetite.
 - Financial services: Aberdeen describes enterprise risk framework, Board oversight, appetite, accountability and ownership (SRC-074); Santander UK describes Board-approved appetite, limits, committee oversight, monitoring and corrective action (SRC-075). Separate issuers, shared UK financial-services regulatory context.
 - Infrastructure: National Grid describes principal/emerging risk identification, three-lines responsibilities, Board appetite and effectiveness review (SRC-082).
-- Healthcare/government: NHS England describes Board risk appetite, organizational risk profile, mitigation and Audit and Risk Assurance Committee oversight (SRC-089); an NHS Foundation Trust describes risk appetite, registers, scoring, escalation and local ownership (SRC-091).
+- Healthcare/government: NHS England describes Board risk appetite, organizational risk profile, mitigation and Audit and Risk Assurance Committee oversight (SRC-093); an NHS Foundation Trust describes risk appetite, registers, scoring, escalation and local ownership (SRC-091).
 - Commercial/professional services: Taylor Wimpey describes assigned risk ownership, mitigation and Board appetite (SRC-085); Mace describes project, business-unit, function and enterprise risk assessment and appetite aligned to strategy (SRC-084).
 Synthesis: the exposure-management cycle is evidenced across several materially different enterprise contexts, supporting partial generality. Do not infer identical taxonomies or maturity. Distinguish risk from regulatory conformance, legal work, independent assurance and security controls. Manufacturing, retail, technology and non-profit remain pending.
 
@@ -135,7 +135,7 @@ Open questions retained:
 ## 5. Completion status
 
 - Context states: **10/10 capabilities; 100/100 cells**.
-- Provisional syntheses: **10/10 (nine partial; one unresolved)**.
+- Provisional syntheses: **10/10 (eight partial; two unresolved)**.
 - Source additions: **SRC-079–SRC-093 (15 entries)**.
 - Historical E3/E4/E5 grades renewed: **0**.
 - Final CR-70 semantic dispositions: **0/40**.
