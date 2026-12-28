@@ -154,3 +154,15 @@ The [Batch B Ten-Context Assessment](../catalog-research/semantic-review/CR-DEA-
 The [Batch C Initial Evidence Scan](../catalog-research/semantic-review/CR-DEA-BC-70-WP-02-BATCH-C-EVIDENCE-SCAN.md) covers records 21–30 and registers SRC-066–SRC-078. The scan includes bounded issuer disclosures for order fulfilment, organizational restructuring, peer ecosystem partnerships, internal policy frameworks, investment portfolios, privacy permissions, product R&D, enterprise risk and security, plus the current ISO 37301 compliance-management scope. It records source lineage, retrieval mode and limitations, and deliberately assigns no context-cell strength.
 
 Batch C is at 10/10 initial source-scan coverage; ten-context assessments remain 0/10 (0/100 cells) and provisional syntheses remain 0/10. Next is source validation and the ten-context assessment, retaining all Batch A/B unresolved questions for later population-wide reconciliation. WP-02 cumulative assessed coverage remains 20/40 (200/400 cells); historical grades renewed 0; final CR-70 dispositions 0/40.
+
+
+### WP-02 Batch C ten-context assessment — 2026-12-28
+
+PR #146 was verified merged at ee453caa990a2e924edaa06b832e878a897a0192; main matched the merge commit, all seven merge-commit checks passed and all seven post-merge push workflows succeeded. The [Batch C Ten-Context Assessment](../catalog-research/semantic-review/CR-DEA-BC-70-WP-02-BATCH-C-TEN-CONTEXT-ASSESSMENT.md) completes records 21–30 and assigns explicit states to all 100 context cells. Fifteen further source records, SRC-079–SRC-093, supplement the initial scan. The assessment records source lineage, directness and limitations, and retains pending cells where evidence is insufficient.
+
+Batch C records ten provisional syntheses (eight partial and two unresolved). The principal open boundaries concern complete customer-order lifecycle evidence, policy lifecycle beyond policy artefacts, portfolio/investment forms across ordinary enterprises, privacy/consent scope and the Regulation Management / Compliance Management naming boundary. Security Management remains partial because available evidence is concentrated on information/cybersecurity and network-asset protection rather than the complete people/assets/information proposition.
+
+**WP-02 position:** Batch A 10/10; Batch B 10/10; Batch C 10/10 context assessments; total assessed 30/40 (300/400 cells); provisional syntheses 30/40; Batch D 0/10; historical grades renewed 0; final CR-70 dispositions 0/40. Batch A/B/C open questions remain for population-wide reconciliation.
+
+
+Batch C source-register correction: SRC-093 records NHS England's 2024/25 risk-governance disclosure, separating it from SRC-089 (Philips security). The register is version 0.14.0. Government annual-report entries SRC-081 and SRC-092 are classified as enterprise disclosures rather than government guidance. This correction changes no evidence judgment or canonical content.

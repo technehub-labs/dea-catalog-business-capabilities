@@ -1,8 +1,8 @@
-register_version: 0.12.0
+register_version: 0.14.0
 cr: "CR-DEA-BC-02 + CR-DEA-BC-13 (track A/B/C evidence stubs) + CR-DEA-BC-18 (Track A evidence seed) +\
   \ CR-DEA-BC-14 (Track A admission; CAND-036 admitted) + CR-DEA-BC-19 (Track B evidence seed; TER-EPM-001\
   \ evidence-pending \u2192 evidence-seeded; CAND-037 E1 \u2192 E3) + CR-DEA-BC-21 (Analytics and Intelligence recon; SRC-023/024/025 added; G11 added; recommendation V-A Insight Management)"
-compiled: "2026-12-26 (v0.12.0: CR-DEA-BC-70 WP-02 Batch C initial evidence scan; SRC-066–SRC-078 added)"
+compiled: "2026-12-28 (v0.14.0: CR-DEA-BC-70 WP-02 Batch C source-lineage correction; SRC-093 added)"
   \ CAND-037 E1 \u2192 E3 confirmed across SRC-020/021/022 three-source convergence); 2026-09-30 (v0.8: CR-DEA-BC-21 recon: SRC-023 (APQC PCF 7.4; cross-industry-process class), SRC-024 (Forrester Wave Enterprise Insight Platforms; BIZBOK v14; business-architecture class), SRC-025 (DMBOK 2nd ed.; OMG DMN; IIBA BABOK v3; standards-body class) added; G11 (BC-21 recon closure) appended; three-source convergence on insight noun-of-product supports V-A Insight Management); 2026-10-12 (v0.9: CR-DEA-BC-23 EPM admission; TER-EPM-001 evidence-seeded -> admitted; CAND-037 E3 confirmed at admission; cell strategy-direction x operate populated; 29th first-order canonical capability; direction loop closed per BC-SR-A001 §16)"
 compiled_by: Emmanuel A. Otchere
 status: active; Track A closed under CR-DEA-BC-14 (admission 2026-09-11); Track B admitted under
@@ -1376,6 +1376,183 @@ sources:
     supports:
     - capabilities:capability-portfolio-and-investment-management-m4kw72
   implication: 'Investment-company/venture portfolio example; not a general enterprise portfolio sample.'
+
+- id: SRC-079
+  name: WPP plc — Annual Report 2025
+  class: enterprise-disclosure
+  reference: https://www.sec.gov/Archives/edgar/data/806968/000162828026019652/wpp_annualxreportx2025.htm
+  retrieved: 2026-12-28
+  retrieval: direct (SEC-filed issuer annual report)
+  observations:
+  - observation: 'Describes strategic partnerships as a core business differentiator and development of new solutions alongside technology companies, with partners involved in product-development cycles.'
+    supports:
+    - capabilities:capability-partner-management-cp3vdb
+  implication: 'Professional-services enterprise example of peer ecosystem collaboration; not every third-party supplier relationship is a partnership.'
+- id: SRC-080
+  name: FCDO Services — Annual Report and Accounts 2025 to 2026
+  class: enterprise-disclosure
+  reference: https://assets.publishing.service.gov.uk/media/6a45143f8effd97622f53a6e/FCDO_Services_Annual_Report_and_Accounts_2025_to_2026.pdf
+  retrieved: 2026-12-28
+  retrieval: direct (UK government issuer annual report)
+  observations:
+  - observation: 'Describes NetCourier as an integrated end-to-end order-management and logistics platform with real-time shipment tracking and automated proof of delivery.'
+    supports:
+    - capabilities:capability-order-management-t6wm3h
+  implication: 'Government logistics-service manifestation; order execution is evidenced but full customer-order lifecycle and broader public-sector prevalence are not.'
+- id: SRC-081
+  name: Ministry of Justice — Annual Report and Accounts 2024 to 2025
+  class: enterprise-disclosure
+  reference: https://www.gov.uk/government/publications/ministry-of-justice-annual-report-and-accounts-2024-to-2025/annual-report-and-accounts-2024-25-accountability-html
+  retrieved: 2026-12-28
+  retrieval: direct (UK government annual report)
+  observations:
+  - observation: 'Describes a redesigned People and Capability Group, a new governance model and director-led sub-groups managing portfolios, policies and workforce capacity, capability and experience.'
+    supports:
+    - capabilities:capability-organizational-design-vanefq
+  - observation: 'Describes a Project Delivery Function Business Plan to control and monitor outcomes and benefits of a portfolio of major change projects.'
+    supports:
+    - capabilities:capability-portfolio-and-investment-management-m4kw72
+  implication: 'Direct government examples of structural redesign and change-portfolio oversight; neither proves the complete enterprise capability lifecycle.'
+- id: SRC-082
+  name: National Grid plc — Annual Report and Accounts 2025/26
+  class: enterprise-disclosure
+  reference: https://find-and-update.company-information.service.gov.uk/company/04031152/filing-history/MzUzNTE1NDI2OWFkaXF6a2N4/document
+  retrieved: 2026-12-28
+  retrieval: direct (official Companies House filing copy)
+  observations:
+  - observation: 'Describes an enterprise risk management framework covering principal and emerging risks, first/second/third-line responsibilities, Board risk appetite and periodic effectiveness review.'
+    supports:
+    - capabilities:capability-risk-management-h9uxdw
+  implication: 'Direct infrastructure-utility enterprise evidence; one issuer observation, not infrastructure-sector prevalence.'
+- id: SRC-083
+  name: NHS England — Annual Report and Accounts 2025 to 2026
+  class: enterprise-disclosure
+  reference: https://assets.publishing.service.gov.uk/media/6a992bc45a0c25165ae46825/nhs-england-annual-report-and-accounts-2025-2026.pdf
+  retrieved: 2026-12-28
+  retrieval: direct (UK public healthcare organization annual report)
+  observations:
+  - observation: 'Describes information-governance risk reduction, updated DPIA templates, data-breach response procedures, policies, standards, guidance, compliance monitoring and staff awareness.'
+    supports:
+    - capabilities:capability-privacy-and-consent-management-h3mw69
+    - capabilities:capability-policy-management-w5qb87
+    - capabilities:capability-security-management-wmzc7c
+  implication: 'One NHS England source lineage for bounded privacy, policy and information-security components; not complete consent lifecycle or people/physical-asset security.'
+- id: SRC-084
+  name: Mace Group — Annual Report and Accounts 2025
+  class: enterprise-disclosure
+  reference: https://resources.macegroup.com/hubfs/annual_reports/mace_group_2025_annual_report_and_accounts.pdf
+  retrieved: 2026-12-28
+  retrieval: direct (issuer-hosted annual report)
+  observations:
+  - observation: 'Describes a hierarchy of group frameworks, principal-risk frameworks, group-wide policies, standards and business processes/procedures.'
+    supports:
+    - capabilities:capability-policy-management-w5qb87
+  - observation: 'Describes risk assessment at project, business-unit, function and enterprise levels, with risk appetite aligned to business strategy.'
+    supports:
+    - capabilities:capability-risk-management-h9uxdw
+  implication: 'Direct project-delivery enterprise evidence; risk framework and policy hierarchy do not establish every lifecycle activity.'
+- id: SRC-085
+  name: Taylor Wimpey plc — Annual Report and Accounts 2025
+  class: enterprise-disclosure
+  reference: https://find-and-update.company-information.service.gov.uk/company/00296805/filing-history/MzUyNjIyODYyNmFkaXF6a2N4/document
+  retrieved: 2026-12-28
+  retrieval: direct (official Companies House filing copy)
+  observations:
+  - observation: 'Describes assigned risk ownership, review of control effectiveness, implementation and monitoring of mitigation plans, and Board-set risk appetite and tolerance.'
+    supports:
+    - capabilities:capability-risk-management-h9uxdw
+  implication: 'Direct commercial construction/development enterprise observation; not a manufacturing-sector sample.'
+- id: SRC-086
+  name: Sandvik AB — Annual Report 2025, Corporate Governance Model
+  class: enterprise-disclosure
+  reference: https://www.annualreport.sandvik/en/2025/directors-report/corporate-governance-report/corporate-governance-model.html
+  retrieved: 2026-12-28
+  retrieval: direct (issuer-hosted annual report)
+  observations:
+  - observation: 'Describes business areas, divisions and business units as the operating structure, with Group functions establishing enabling structures and processes common across the Group.'
+    supports:
+    - capabilities:capability-organizational-design-vanefq
+  implication: 'Direct manufacturing-enterprise structural model; a published structure is not the complete design method.'
+- id: SRC-087
+  name: ASML Holding N.V. — Annual Report 2025
+  class: enterprise-disclosure
+  reference: https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm
+  retrieved: 2026-12-28
+  retrieval: direct (SEC-filed issuer annual report)
+  observations:
+  - observation: 'Describes co-development with technology partners, universities and research institutes, including a five-year strategic partnership with imec.'
+    supports:
+    - capabilities:capability-partner-management-cp3vdb
+    - capabilities:capability-product-development-q9nv34
+  implication: 'One manufacturing/technology issuer lineage used for both claims; not independent observations.'
+- id: SRC-088
+  name: Johnson & Johnson — Annual Report 2025
+  class: enterprise-disclosure
+  reference: https://www.jnj.com/download/johnson-johnson-2025-annual-report
+  retrieved: 2026-12-28
+  retrieval: direct (issuer-hosted annual report)
+  observations:
+  - observation: 'Describes capital-allocation priorities, investment in research and development and strategic acquisitions/collaborations, alongside development of new product platforms.'
+    supports:
+    - capabilities:capability-portfolio-and-investment-management-m4kw72
+    - capabilities:capability-product-development-q9nv34
+  implication: 'Healthcare enterprise capital-allocation and R&D investment evidence; not by itself proof of a formal enterprise portfolio-management lifecycle.'
+- id: SRC-089
+  name: Philips — Annual Report 2025 / Form 20-F
+  class: enterprise-disclosure
+  reference: https://www.sec.gov/Archives/edgar/data/313216/000162828026009470/phg-20251231.htm
+  retrieved: 2026-12-28
+  retrieval: direct (SEC-filed issuer annual report)
+  observations:
+  - observation: 'Describes Group Security, a security management framework, cybersecurity policies, a Chief Information Security Officer and a global security operations centre.'
+    supports:
+    - capabilities:capability-security-management-wmzc7c
+  implication: 'Information/cybersecurity evidence only; does not establish the complete people, physical-asset and information protection proposition.'
+- id: SRC-090
+  name: Kyndryl Holdings, Inc. — Form 10-K 2026
+  class: enterprise-disclosure
+  reference: https://www.sec.gov/Archives/edgar/data/1867072/000110465926067881/kd-20260331x10k.htm
+  retrieved: 2026-12-28
+  retrieval: direct (SEC-filed issuer annual report)
+  observations:
+  - observation: 'Describes strategic partnerships, joint solution development and dedicated alliance activity with cloud and technology providers.'
+    supports:
+    - capabilities:capability-partner-management-cp3vdb
+  implication: 'Direct technology-services enterprise example; alliance examples are distinct from supplier transactions but not every partner form.'
+- id: SRC-091
+  name: Cumbria, Northumberland, Tyne and Wear NHS Foundation Trust — Annual Report 2024/25
+  class: enterprise-disclosure
+  reference: https://www.cntw.nhs.uk/about-us/trust/other-corporate-information/information-held-trust/annual-report
+  retrieved: 2026-12-28
+  retrieval: direct (NHS Foundation Trust annual report page)
+  observations:
+  - observation: 'Describes Board-approved risk appetite, risk registers, risk scoring, escalation and local risk ownership across a healthcare organization.'
+    supports:
+    - capabilities:capability-risk-management-h9uxdw
+  implication: 'Direct healthcare organization example; one Trust observation in the UK public-health context.'
+- id: SRC-092
+  name: National Data Guardian — Annual Report 2025 to 2026
+  class: enterprise-disclosure
+  reference: https://www.gov.uk/government/publications/national-data-guardian-2025-2026-report/national-data-guardian-2025-26-report
+  retrieved: 2026-12-28
+  retrieval: direct (UK statutory office annual report)
+  observations:
+  - observation: 'Describes the Data Security and Protection Toolkit as the principal assurance framework for health and care organizations to demonstrate information protection and manage cyber-security risks.'
+    supports:
+    - capabilities:capability-security-management-wmzc7c
+  implication: 'Health and care information-security evidence; does not establish personnel or physical-asset security.'
+
+- id: SRC-093
+  name: NHS England — Annual Report and Accounts 2024 to 2025
+  class: enterprise-disclosure
+  reference: https://assets.publishing.service.gov.uk/media/69036ef05c84b1206832a86f/nhs-england-annual-report-and-accounts-2024-to-2025.pdf
+  retrieved: 2026-12-28
+  retrieval: direct (UK public healthcare organization annual report)
+  observations:
+  - observation: 'Describes Board-approved organizational risk appetite, oversight of the organizational risk profile, mitigation activity and Audit and Risk Assurance Committee review of the risk-management framework.'
+    supports:
+    - capabilities:capability-risk-management-h9uxdw
+  implication: 'Direct NHS England risk-governance observation; distinct from the 2025/26 information-governance evidence in SRC-083 but within the same public-health enterprise lineage.'
 
 register_gaps:
 - id: G11

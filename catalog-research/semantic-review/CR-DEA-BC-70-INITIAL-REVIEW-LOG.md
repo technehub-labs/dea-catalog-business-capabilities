@@ -247,3 +247,19 @@ PR #145 completed the Batch B ten-context assessment and merged at `fa775d5de964
 The [Batch C Initial Evidence Scan](CR-DEA-BC-70-WP-02-BATCH-C-EVIDENCE-SCAN.md) now covers records 21–30 and registers SRC-066–SRC-078. It provides bounded source leads and capability-specific evidence questions, but does not assign context-cell strengths or capability syntheses. Source limitations are explicit, including the distinction between fulfilment and the full order lifecycle, policy artefacts and policy-management ability, R&D and the full product-development lifecycle, cyber/information security and the wider canonical security scope, and normative compliance applicability versus empirical prevalence.
 
 **WP-02 position:** Batch A context assessments 10/10; Batch B context assessments 10/10; Batch C initial evidence scan 10/10; cumulative assessed context coverage 20/40 (200/400 cells); Batch C ten-context assessments 0/10; provisional syntheses 20/40; historical grades renewed 0; final CR-70 dispositions 0/40. Next: validate Batch C source claims and complete its ten-context assessment.
+
+
+## 15. WP-02 Batch C merge verification and ten-context assessment — 2026-12-28
+
+PR #146 merged at ee453caa990a2e924edaa06b832e878a897a0192; main is the exact merge commit. All seven merge-commit check-runs and all seven post-merge push workflows completed successfully.
+
+The [Batch C Ten-Context Assessment](CR-DEA-BC-70-WP-02-BATCH-C-TEN-CONTEXT-ASSESSMENT.md) assesses records 21–30 and assigns explicit states to all 100 context cells. It registers SRC-079–SRC-093, adding annual-report and official government evidence for partner ecosystems, government logistics order management, organizational structure, policy frameworks, portfolio oversight, privacy/information governance, product development, risk management and security.
+
+The assessment preserves material limitations: order fulfilment is not the whole order lifecycle; restructuring is not the complete organizational-design method; suppliers are not automatically peer partners; policy repositories do not prove the full policy lifecycle; investment-company portfolios are not representative of all enterprise investment; consent is not the only lawful basis; R&D is not the whole product-development lifecycle; ISO 37301 does not settle Regulation Management's name; and cybersecurity is not the whole people/assets/information security scope.
+
+**Batch C context states:** 10/10 records; 100/100 cells assigned. **Batch C provisional syntheses:** 10/10 (eight partial, two unresolved). **WP-02 cumulative context assessments:** 30/40 records; 300/400 cells. **Historical grades renewed:** 0. **Final CR-70 dispositions:** 0/40. No canonical records, IDs, definitions, relationships, ECF coordinates, realizations, schemas, projections, versions or release tags changed.
+
+Next: Batch D records 31–40, while retaining all Batch A/B/C focused questions for population-wide reconciliation.
+
+
+Source-register integrity correction: SRC-093 now records the NHS England 2024/25 risk-governance source previously mis-referenced as SRC-089 in the assessment narrative; SRC-089 remains the Philips security disclosure. SRC-081 and SRC-092 are classified as enterprise disclosures. Evidence-register version 0.14.0. No assessment state or canonical record changed.
