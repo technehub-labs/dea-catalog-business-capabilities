@@ -1632,14 +1632,14 @@ sources:
 - id: SRC-100
   name: ServiceTitan, Inc. — Form 10-K for fiscal year ended 31 January 2026
   class: enterprise-disclosure
-  reference: https://www.sec.gov/Archives/edgar/data/1638826/000119312526068598/zeta-20251231.htm
+  reference: https://www.sec.gov/Archives/edgar/data/1638826/000163882626000028/ttan-20260131.htm
   retrieved: 2026-12-28
-  retrieval: direct (SEC-filed issuer disclosure; confirm accession/document identity before claim use)
+  retrieval: direct (SEC-filed ServiceTitan, Inc. Form 10-K for fiscal year ended 2026-01-31)
   observations:
-  - observation: 'The search-indexed filing describes tiered recurring subscriptions, contract terms, renewal arrangements and subscription revenue recognition for a cloud software platform.'
+  - observation: 'Describes tiered subscription plans, annual/multi-year and month-to-month terms, automatic renewal of monthly subscriptions unless cancelled, service access commencement, subscription expansion, onboarding and usage-based add-ons.'
     supports:
     - capabilities:capability-subscription-and-service-management-p3n8rt
-  implication: 'Secondary lead only: the returned filing URL/title metadata is not yet reconciled to ServiceTitan identity and must not be relied on as a validated claim until corrected or excluded.'
+  implication: 'Direct trades-software enterprise disclosure; subscription contract and service-access evidence does not establish the full subscriber/service-instance lifecycle across activation, suspension and retirement.'
 - id: SRC-101
   name: Ofcom — Are you in or out of contract?
   class: regulatory-guidance
