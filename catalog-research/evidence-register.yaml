@@ -1,8 +1,8 @@
-register_version: 0.14.0
+register_version: 0.15.0
 cr: "CR-DEA-BC-02 + CR-DEA-BC-13 (track A/B/C evidence stubs) + CR-DEA-BC-18 (Track A evidence seed) +\
   \ CR-DEA-BC-14 (Track A admission; CAND-036 admitted) + CR-DEA-BC-19 (Track B evidence seed; TER-EPM-001\
   \ evidence-pending \u2192 evidence-seeded; CAND-037 E1 \u2192 E3) + CR-DEA-BC-21 (Analytics and Intelligence recon; SRC-023/024/025 added; G11 added; recommendation V-A Insight Management)"
-compiled: "2026-12-28 (v0.14.0: CR-DEA-BC-70 WP-02 Batch C source-lineage correction; SRC-093 added)"
+compiled: "2026-12-28 (v0.15.0: CR-DEA-BC-70 WP-02 Batch D initial evidence scan; SRC-094–SRC-111 added)"
   \ CAND-037 E1 \u2192 E3 confirmed across SRC-020/021/022 three-source convergence); 2026-09-30 (v0.8: CR-DEA-BC-21 recon: SRC-023 (APQC PCF 7.4; cross-industry-process class), SRC-024 (Forrester Wave Enterprise Insight Platforms; BIZBOK v14; business-architecture class), SRC-025 (DMBOK 2nd ed.; OMG DMN; IIBA BABOK v3; standards-body class) added; G11 (BC-21 recon closure) appended; three-source convergence on insight noun-of-product supports V-A Insight Management); 2026-10-12 (v0.9: CR-DEA-BC-23 EPM admission; TER-EPM-001 evidence-seeded -> admitted; CAND-037 E3 confirmed at admission; cell strategy-direction x operate populated; 29th first-order canonical capability; direction loop closed per BC-SR-A001 §16)"
 compiled_by: Emmanuel A. Otchere
 status: active; Track A closed under CR-DEA-BC-14 (admission 2026-09-11); Track B admitted under
@@ -1553,6 +1553,227 @@ sources:
     supports:
     - capabilities:capability-risk-management-h9uxdw
   implication: 'Direct NHS England risk-governance observation; distinct from the 2025/26 information-governance evidence in SRC-083 but within the same public-health enterprise lineage.'
+
+
+
+- id: SRC-094
+  name: Derbyshire County Council — Procurement Strategy
+  class: government-guidance
+  reference: https://www.derbyshire.gov.uk/business/procurement/procurement-strategy/procurement-strategy.aspx
+  retrieved: 2026-12-28
+  retrieval: direct (local-government procurement strategy)
+  observations:
+  - observation: 'Separates the strategic source-to-contract lifecycle (category planning, sourcing strategy, market engagement, contract and supplier relationship management) from the transactional procure-to-pay process (requisition, purchase order, fulfilment and payment).'
+    supports:
+    - capabilities:capability-sourcing-and-procurement-esucp4
+    - capabilities:capability-supplier-management-d6fuj4
+  implication: 'Useful boundary evidence for acquisition execution versus supplier-relationship stewardship; one local-government procurement model, not an enterprise prevalence sample.'
+- id: SRC-095
+  name: Government Commercial Agency — Supplier relationship management: a guide for public sector buyers
+  class: government-guidance
+  reference: https://www.gca.gov.uk/news/procurement-essentials-supplier-relationship-management-how-to-manage-supplier-relationships-effectively
+  retrieved: 2026-12-28
+  retrieval: direct (UK Government Commercial Agency guidance; published 2025-10-17, updated 2026-12-16)
+  observations:
+  - observation: 'Defines supplier relationship management as managing supplier relationships to improve performance and long-term value through communication, shared objectives, segmentation, tailored engagement, contract governance, performance reviews and joint problem-solving.'
+    supports:
+    - capabilities:capability-supplier-management-d6fuj4
+  implication: 'Strong normative description of the supplier-relationship discipline; guidance is not an independent enterprise implementation observation.'
+- id: SRC-096
+  name: Environment Agency — FCRM investment programme and asset management commercial strategy: 2025 to 2035
+  class: government-strategy
+  reference: https://www.gov.uk/government/publications/fcrm-investment-programme-and-asset-management-commercial-strategy-2025-to-2035/fcrm-investment-programme-and-asset-management-commercial-strategy-2025-to-2035
+  retrieved: 2026-12-28
+  retrieval: direct (UK government corporate strategy; published 2025-12-17)
+  observations:
+  - observation: 'Sets a ten-year plan for procurement, contract management and supplier engagement, with a structured strategic model and capability-building pathway across varied procurements.'
+    supports:
+    - capabilities:capability-sourcing-and-procurement-esucp4
+    - capabilities:capability-supplier-management-d6fuj4
+  - observation: 'Frames a multi-year flood and coastal risk management investment programme and associated asset-management commercial strategy.'
+    supports:
+    - capabilities:capability-portfolio-and-investment-management-m4kw72
+  implication: 'Direct government programme and commercial strategy evidence; the source does not establish a general enterprise portfolio-management method or prove that procurement and supplier management are the same capability.'
+- id: SRC-097
+  name: J Sainsbury plc — Annual Report and Financial Statements 2025
+  class: enterprise-disclosure
+  reference: https://find-and-update.company-information.service.gov.uk/company/05676364/filing-history/MzUwNDAyMTQ0MWFkaXF6a2N4/document
+  retrieved: 2026-12-28
+  retrieval: direct (UK Companies House filing; issuer annual report)
+  observations:
+  - observation: 'Describes a multi-year Core Commercial systems transformation and a Supplier Working Group with representatives across categories, involving suppliers in the design and testing of new processes and systems.'
+    supports:
+    - capabilities:capability-supplier-management-d6fuj4
+    - capabilities:capability-sourcing-and-procurement-esucp4
+  implication: 'Direct retail-enterprise evidence of supplier engagement in procurement-system transformation; not a complete supplier lifecycle account.'
+- id: SRC-098
+  name: Marks and Spencer Group plc — Annual Report and Accounts 2025
+  class: enterprise-disclosure
+  reference: https://find-and-update.company-information.service.gov.uk/company/14970667/filing-history/MzU0Nzc3MjY1NWFkaXF6a2N4/document
+  retrieved: 2026-12-28
+  retrieval: direct (UK Companies House filing; issuer annual report)
+  observations:
+  - observation: 'Describes standardized vendor selection, RFP/RFI, supplier due diligence, vendor-base reviews, formal contracting, high-value supplier business cases, supplier-management training, managed terminations, negotiations and service improvements.'
+    supports:
+    - capabilities:capability-sourcing-and-procurement-esucp4
+    - capabilities:capability-supplier-management-d6fuj4
+  implication: 'Direct retail-enterprise evidence spanning supplier selection and ongoing vendor stewardship; it is one issuer and does not independently establish prevalence.'
+- id: SRC-099
+  name: HubSpot, Inc. — Form 10-K for year ended 31 December 2025
+  class: enterprise-disclosure
+  reference: https://www.sec.gov/Archives/edgar/data/1404655/000119312526046646/hubs-20251231.htm
+  retrieved: 2026-12-28
+  retrieval: direct (SEC-filed issuer Form 10-K)
+  observations:
+  - observation: 'Describes a cloud customer platform sold primarily through subscriptions, renewal rates, subscription tiers, seats and add-on applications; subscription revenue represented 98 percent of 2025 revenue, and most subscriptions were one year or less.'
+    supports:
+    - capabilities:capability-subscription-and-service-management-p3n8rt
+  implication: 'Direct SaaS subscription lifecycle and renewal evidence; the disclosure is commercial-contract focused and does not establish the full subscriber/service-instance lifecycle in the canonical definition.'
+- id: SRC-100
+  name: ServiceTitan, Inc. — Form 10-K for fiscal year ended 31 January 2026
+  class: enterprise-disclosure
+  reference: https://www.sec.gov/Archives/edgar/data/1638826/000119312526068598/zeta-20251231.htm
+  retrieved: 2026-12-28
+  retrieval: direct (SEC-filed issuer disclosure; confirm accession/document identity before claim use)
+  observations:
+  - observation: 'The search-indexed filing describes tiered recurring subscriptions, contract terms, renewal arrangements and subscription revenue recognition for a cloud software platform.'
+    supports:
+    - capabilities:capability-subscription-and-service-management-p3n8rt
+  implication: 'Secondary lead only: the returned filing URL/title metadata is not yet reconciled to ServiceTitan identity and must not be relied on as a validated claim until corrected or excluded.'
+- id: SRC-101
+  name: Ofcom — Are you in or out of contract?
+  class: regulatory-guidance
+  reference: https://www.ofcom.org.uk/phones-and-broadband/saving-money/in-or-out
+  retrieved: 2026-12-28
+  retrieval: direct (UK communications regulator guidance; updated 2026-07-17)
+  observations:
+  - observation: 'Explains minimum contract terms, early termination charges, contract-end notifications, notice periods and provider obligations to communicate contract status and available deals.'
+    supports:
+    - capabilities:capability-subscription-and-service-management-p3n8rt
+  implication: 'Regulatory consumer-contract lifecycle evidence in communications services; it does not demonstrate the provider internal capability end-to-end or service-instance provisioning and activation.'
+- id: SRC-102
+  name: Cabinet Office — Annual Report and Accounts 2025 to 2026
+  class: enterprise-disclosure
+  reference: https://assets.publishing.service.gov.uk/media/6b005dfb13d2d60fe05e3c1a/46.36_CO_ARA_25-26_v10b_FINAL_WEB_v2_201126.pdf
+  retrieved: 2026-12-28
+  retrieval: direct (UK central-government department annual report)
+  observations:
+  - observation: 'Describes development of a Strategic Plan to 2028/29, a strategic workforce plan to 2030, and long-term workforce planning.'
+    supports:
+    - capabilities:capability-strategy-formulation-sf7q2x
+    - capabilities:capability-strategic-planning-k3rz7a
+    - capabilities:capability-workforce-planning-b43rhm
+  - observation: 'Describes improved portfolio governance and central change tracking to sequence concurrent changes and monitor interdependencies.'
+    supports:
+    - capabilities:capability-portfolio-and-investment-management-m4kw72
+  implication: 'Direct central-government evidence of strategic direction/planning, workforce planning and change-portfolio governance; it does not alone evidence investment allocation or a general commercial portfolio discipline.'
+- id: SRC-103
+  name: Health and Safety Executive — Annual Report and Accounts 2025 to 2026
+  class: enterprise-disclosure
+  reference: https://assets.publishing.service.gov.uk/media/6ae9e86b4bd624c77e5d6885/HSE_Annual_Report_and_Accounts_2025_to_2026_print-ready.pdf
+  retrieved: 2026-12-28
+  retrieval: direct (UK non-ministerial government department annual report)
+  observations:
+  - observation: 'Describes a strategic workforce plan for future capability, consolidated workforce data, a baseline of workforce capacity and structure, capability-gap analysis and assessment of future workforce requirements.'
+    supports:
+    - capabilities:capability-workforce-planning-b43rhm
+  implication: 'Direct government-enterprise planning evidence; the report describes development of an organization-wide planning approach rather than a mature end-state plan.'
+- id: SRC-104
+  name: FCDO Services — Annual Report and Accounts 2025 to 2026
+  class: enterprise-disclosure
+  reference: https://assets.publishing.service.gov.uk/media/6a4644bcd200ca05e289e385/FCDO_Services_Annual_Report_and_Accounts_2025_to_2026__Print_version_.pdf
+  retrieved: 2026-12-28
+  retrieval: direct (UK government trading fund annual report)
+  observations:
+  - observation: 'Describes workforce rebalancing against a Strategic Workforce Plan, recruitment, retention, talent pipelines, succession planning, and long-term investment in leadership, management, business-specific and technical skills.'
+    supports:
+    - capabilities:capability-workforce-planning-b43rhm
+    - capabilities:capability-talent-management-v2qw9c
+    - capabilities:capability-workforce-management-9e8d8s
+  implication: 'Direct professional-services and government-service enterprise evidence; the human workforce example does not establish the canonical human-and-artificial scope.'
+- id: SRC-105
+  name: Assurant, Inc. — Form 10-K for year ended 31 December 2025
+  class: enterprise-disclosure
+  reference: https://www.sec.gov/Archives/edgar/data/1267238/000126723826000010/aiz-20251231.htm
+  retrieved: 2026-12-28
+  retrieval: direct (SEC-filed issuer Form 10-K)
+  observations:
+  - observation: 'Describes talent reviews, assessment of performance and potential, successor identification, leadership pipelines, targeted development plans and annual board-committee review of senior succession plans.'
+    supports:
+    - capabilities:capability-talent-management-v2qw9c
+  implication: 'Direct insurance-enterprise evidence of employee talent and succession stewardship; the disclosure is weighted toward leadership talent and does not represent the entire employee lifecycle.'
+- id: SRC-106
+  name: Student Loans Company — Annual Report and Accounts 2024 to 2025
+  class: enterprise-disclosure
+  reference: https://www.gov.uk/government/publications/slc-annual-report-and-accounts-2024-to-2025/slc-annual-report-and-accounts-2024-to-2025
+  retrieved: 2026-12-28
+  retrieval: direct (UK government-owned company annual report)
+  observations:
+  - observation: 'Describes a strategic workforce-planning methodology aligned to the Civil Service Workforce Framework, intended to align business strategy and future workforce requirements, baseline current skills, identify gaps and plan future skills development.'
+    supports:
+    - capabilities:capability-workforce-planning-b43rhm
+    - capabilities:capability-talent-management-v2qw9c
+  implication: 'Direct public-service enterprise evidence; it is a planning-method development report and should not be double-counted as an independent sector context from other UK public sources.'
+- id: SRC-107
+  name: Ministry of Defence — Annual Report and Accounts 2024 to 2025
+  class: enterprise-disclosure
+  reference: https://assets.publishing.service.gov.uk/media/6909c86b14b040dfe829220f/Ministry_of_Defence_annual_report_and_accounts_2024_to_2025.pdf
+  retrieved: 2026-12-28
+  retrieval: direct (UK central-government department annual report)
+  observations:
+  - observation: 'Describes whole-force strategic workforce planning across Regulars, Reserves and Civil Servants, with workforce design within cost envelopes, skills-based recruitment and retention, and future capability planning.'
+    supports:
+    - capabilities:capability-workforce-planning-b43rhm
+    - capabilities:capability-workforce-management-9e8d8s
+  implication: 'Direct defence/government example of workforce planning and provisioning; the whole-force model includes multiple human employment/service arrangements but not artificial agents.'
+- id: SRC-108
+  name: Oxfordshire County Council — Delivering the Future Together: Data, Digital and Technology Strategy 2025–2028
+  class: government-strategy
+  reference: https://mycouncil.oxfordshire.gov.uk/documents/s77866/CA160925R8%20Digital%20Data%20and%20Technology%20DDaT%20Strategy.pdf
+  retrieved: 2026-12-28
+  retrieval: direct (local-government cabinet paper and strategy)
+  observations:
+  - observation: 'Sets objectives to simplify and secure the technology estate, improve digital access, maximize effective use of tools and drive innovation through partnerships; deliverables include IT consolidation, a digital experience platform and cybersecurity upgrades.'
+    supports:
+    - capabilities:capability-technology-management-maus5n
+  implication: 'Direct public-sector technology-estate strategy evidence; strategy text is dated September 2025 with a version note of November 2024 and should be treated as a strategy artifact, not operational service-delivery evidence.'
+- id: SRC-109
+  name: Microsoft Corporation — Form 10-K for fiscal year ended 30 June 2026
+  class: enterprise-disclosure
+  reference: https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm
+  retrieved: 2026-12-28
+  retrieval: direct (SEC-filed issuer Form 10-K)
+  observations:
+  - observation: 'Describes Azure cloud services for compute, networking, storage, application deployment and management; global datacenter operations; a global operations service center supporting customer lifecycle, AI/cloud operations, contract/order processing, billing and vendor management; and continuing infrastructure capacity investment.'
+    supports:
+    - capabilities:capability-technology-enablement-y6nkws
+    - capabilities:capability-technology-management-maus5n
+  implication: 'Direct technology-provider disclosure of both operating technology services and stewarding/investing in infrastructure. The provider combines customer-facing cloud services and its own technology estate; distinguish these claims rather than treating them as one undifferentiated capability.'
+- id: SRC-110
+  name: International Paper Company — Form 10-K for year ended 31 December 2025
+  class: enterprise-disclosure
+  reference: https://www.sec.gov/Archives/edgar/data/51434/000005143426000055/ip-20251231.htm
+  retrieved: 2026-12-28
+  retrieval: direct (SEC-filed issuer Form 10-K)
+  observations:
+  - observation: 'Describes a strategy and operating model built around simplification, segmentation, resourcing and growth, including core-business choices, portfolio exits, investment and capital allocation, organizational simplification and talent investment.'
+    supports:
+    - capabilities:capability-strategy-formulation-sf7q2x
+    - capabilities:capability-strategic-planning-k3rz7a
+    - capabilities:capability-portfolio-and-investment-management-m4kw72
+  implication: 'Direct manufacturing-enterprise strategy disclosure; strategic choices, planning and capital allocation appear together but are not semantically identical.'
+- id: SRC-111
+  name: Gloucester City Council — Corporate Plan 2025 to 2028
+  class: government-strategy
+  reference: https://www.gloucester.gov.uk/about-the-council/strategies-plans-policies/corporate-plan-2025-to-2028/
+  retrieved: 2026-12-28
+  retrieval: direct (local-government corporate strategy)
+  observations:
+  - observation: 'States an enterprise vision and strategic priorities for the next four years, linking intended direction to priorities, key projects, actions, resource direction and regular performance reporting.'
+    supports:
+    - capabilities:capability-strategy-formulation-sf7q2x
+    - capabilities:capability-strategic-planning-k3rz7a
+  implication: 'Direct public-sector strategy artifact; strategy formulation and its planning/execution mechanisms are presented together and must be analytically separated.'
 
 register_gaps:
 - id: G11
