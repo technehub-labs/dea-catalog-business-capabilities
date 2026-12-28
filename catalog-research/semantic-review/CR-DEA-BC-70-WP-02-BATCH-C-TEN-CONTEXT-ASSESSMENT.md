@@ -117,7 +117,7 @@ Source-lineage controls:
 - SRC-071 Vodafone is one source lineage reused for privacy, policy and security.
 - SRC-073 is normative and not an empirical sample.
 - SRC-074 Aberdeen and SRC-075 Santander are separate issuers in a shared UK financial-services context.
-- SRC-083 NHS England, SRC-089 NHS England and SRC-091 the NHS Foundation Trust are distinct documents/organizations but share UK public-health context.
+- SRC-083 NHS England, SRC-093 NHS England and SRC-091 the NHS Foundation Trust are distinct documents/organizations but share UK public-health context.
 - SRC-069 remains indirect third-party retrieval.
 
 Open questions retained:
@@ -136,7 +136,7 @@ Open questions retained:
 
 - Context states: **10/10 capabilities; 100/100 cells**.
 - Provisional syntheses: **10/10 (nine partial; one unresolved)**.
-- Source additions: **SRC-079–SRC-092 (14 entries)**.
+- Source additions: **SRC-079–SRC-093 (15 entries)**.
 - Historical E3/E4/E5 grades renewed: **0**.
 - Final CR-70 semantic dispositions: **0/40**.
 - Canonical records, IDs, definitions, relationships, ECF coordinates, realizations, schemas, projections, versions and release tags changed: **none**.
