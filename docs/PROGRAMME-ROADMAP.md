@@ -166,3 +166,16 @@ Batch C records ten provisional syntheses (eight partial and two unresolved). Th
 
 
 Batch C source-register correction: SRC-093 records NHS England's 2024/25 risk-governance disclosure, separating it from SRC-089 (Philips security). The register is version 0.14.0. Government annual-report entries SRC-081 and SRC-092 are classified as enterprise disclosures rather than government guidance. This correction changes no evidence judgment or canonical content.
+
+
+### WP-02 Batch C merge verification and report reconciliation — 2026-12-28
+
+PR #147 was verified merged at \`1290efe3a0a4b546144a5c808d6434aeb4479a10\`; all seven merge-commit checks and all seven post-merge push workflows completed successfully. The post-merge audit identified three report-level inconsistencies (source range, NHS England risk source reference, and the partial/unresolved synthesis count). PR #148 corrected the report; it merged at \`0cd72a5f8687f38334c6b900cf4069f08eef429e\`, which is the exact \`main\` SHA. All seven merge-commit checks and all seven post-merge push workflows completed successfully.
+
+### WP-02 Batch D initial evidence scan — 2026-12-28
+
+The [Batch D Initial Evidence Scan](../catalog-research/semantic-review/CR-DEA-BC-70-WP-02-BATCH-D-EVIDENCE-SCAN.md) covers records 31–40 and registers SRC-094–SRC-111 (18 entries). The scan includes public procurement and supplier-management material; retail enterprise disclosures; SEC-filed subscription and technology-provider disclosures; government strategy, workforce and annual-report material; and corporate strategy evidence. It records capability-specific scope questions and explicit source limitations.
+
+One indexed ServiceTitan Form 10-K lead (SRC-100) has a URL/title identity mismatch and is quarantined as unvalidated; it is not eligible for context-cell assignment unless corrected. Batch D remains at 10/10 initial source-scan coverage, 0/100 context cells and 0/10 provisional syntheses at this stage.
+
+**WP-02 position:** Batch A 10/10, Batch B 10/10, Batch C 10/10 and Batch D initial source scan 10/10; context assessments A/B/C total 30/40 (300/400 cells); Batch D context assessment 0/10; provisional syntheses 30/40; historical grades renewed 0; final CR-70 dispositions 0/40. No canonical record, relationship, ECF coordinate, realization, schema, projection, version or release tag changed.
