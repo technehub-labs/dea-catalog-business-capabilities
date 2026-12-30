@@ -263,3 +263,14 @@ Next: Batch D records 31–40, while retaining all Batch A/B/C focused questions
 
 
 Source-register integrity correction: SRC-093 now records the NHS England 2024/25 risk-governance source previously mis-referenced as SRC-089 in the assessment narrative; SRC-089 remains the Philips security disclosure. SRC-081 and SRC-092 are classified as enterprise disclosures. Evidence-register version 0.14.0. No assessment state or canonical record changed.
+
+
+## 16. WP-02 Batch C merge verification and Batch D initial evidence scan — 2026-12-28
+
+PR #147 was verified merged at \`1290efe3a0a4b546144a5c808d6434aeb4479a10\`; all seven merge-commit checks and all seven post-merge push workflows completed successfully. The post-merge report audit found three documentation inconsistencies. PR #148 corrected the Batch C report's source range, Risk Management source reference and synthesis count. PR #148 merged at \`0cd72a5f8687f38334c6b900cf4069f08eef429e\`; \`main\` matched the merge commit, all seven merge-commit checks passed and all seven post-merge push workflows completed successfully.
+
+The [Batch D Initial Evidence Scan](CR-DEA-BC-70-WP-02-BATCH-D-EVIDENCE-SCAN.md) now covers records 31–40 and adds SRC-094–SRC-111. Eighteen entries cover sourcing/procurement, supplier relationship management, subscription contracts, enterprise strategy, portfolio governance, talent, workforce planning/management and technology estate/service operations. The scan includes bounded capability-specific observations, retrieval modes, context and limitations.
+
+SRC-100 is quarantined: the search-indexed ServiceTitan filing URL/title metadata is inconsistent with the named issuer. It must be corrected or excluded before it can support an assessment cell. No cell state is assigned by the initial scan.
+
+**WP-02 position:** Batch A/B/C ten-context assessments 30/40 (300/400 cells); Batch D initial scan 10/10; Batch D ten-context assessment 0/10; provisional syntheses 30/40; historical grades renewed 0; final CR-70 dispositions 0/40. All A/B/C questions remain open for population-wide reconciliation. No canonical content changed.
